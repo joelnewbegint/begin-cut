@@ -1,0 +1,122 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.733,
+      "text": "Monday morning: time to conquer the inbox!",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Monday",
+          "start": 0.3,
+          "end": 0.933
+        },
+        {
+          "text": "morning:",
+          "start": 0.933,
+          "end": 1.567
+        },
+        {
+          "text": "time",
+          "start": 1.567,
+          "end": 2.2
+        },
+        {
+          "text": "to",
+          "start": 2.2,
+          "end": 2.833
+        },
+        {
+          "text": "conquer",
+          "start": 2.833,
+          "end": 3.467
+        },
+        {
+          "text": "the",
+          "start": 3.467,
+          "end": 4.1
+        },
+        {
+          "text": "inbox!",
+          "start": 4.1,
+          "end": 4.733
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.793,
+      "end": 9.227,
+      "text": "Wait... why are there 412 unread messages?",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Wait...",
+          "start": 4.793,
+          "end": 5.427
+        },
+        {
+          "text": "why",
+          "start": 5.427,
+          "end": 6.06
+        },
+        {
+          "text": "are",
+          "start": 6.06,
+          "end": 6.693
+        },
+        {
+          "text": "there",
+          "start": 6.693,
+          "end": 7.327
+        },
+        {
+          "text": "412",
+          "start": 7.327,
+          "end": 7.96
+        },
+        {
+          "text": "unread",
+          "start": 7.96,
+          "end": 8.593
+        },
+        {
+          "text": "messages?",
+          "start": 8.593,
+          "end": 9.227
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 9.287,
+      "end": 11.82,
+      "text": "Coffee activated. Strategy aborted!",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Coffee",
+          "start": 9.287,
+          "end": 9.92
+        },
+        {
+          "text": "activated.",
+          "start": 9.92,
+          "end": 10.553
+        },
+        {
+          "text": "Strategy",
+          "start": 10.553,
+          "end": 11.187
+        },
+        {
+          "text": "aborted!",
+          "start": 11.187,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

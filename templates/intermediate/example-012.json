@@ -1,0 +1,19 @@
+{
+  "id": "example-012",
+  "title": "Hand-Drawn Cartoon Animation",
+  "category": "Animation",
+  "style_id": "hand-drawn-animation",
+  "prompt": "Warm hand-drawn children story animation with gentle waves",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "natural_daylight",
+    "bgm_style": "playful_bounce"
+  }
+}

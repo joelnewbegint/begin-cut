@@ -1,0 +1,82 @@
+{
+  "title": "YouTube Shorts",
+  "language": "en",
+  "style": {
+    "id": "manga-inspired-animation",
+    "num": 17,
+    "name": "Manga-Inspired Animation",
+    "category": "animation",
+    "palette": [
+      "#F8F8F5",
+      "#111111",
+      "#DC2626",
+      "#52525B"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "black_and_white",
+    "bgm_style": "suspense_pulse",
+    "camera": "tracking_shot",
+    "transition": "cinematic_shutter",
+    "lighting": "speedline_ink",
+    "motif": "manga",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Three editing tricks pros love!",
+      "narration": "Three editing tricks pros love!",
+      "duration": 3.333,
+      "motif": "manga",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#F8F8F5",
+        "#111111",
+        "#DC2626",
+        "#52525B"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "J-cuts, smooth zoom, sound risers.",
+      "narration": "J-cuts, smooth zoom, sound risers.",
+      "duration": 3.333,
+      "motif": "manga",
+      "camera": "pan",
+      "transition_in": "cinematic_shutter",
+      "palette": [
+        "#F8F8F5",
+        "#111111",
+        "#DC2626",
+        "#52525B"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Try them all inside BEGIN CUT.",
+      "narration": "Try them all inside BEGIN CUT.",
+      "duration": 3.334,
+      "motif": "manga",
+      "camera": "push_in",
+      "transition_in": "cinematic_shutter",
+      "palette": [
+        "#F8F8F5",
+        "#111111",
+        "#DC2626",
+        "#52525B"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

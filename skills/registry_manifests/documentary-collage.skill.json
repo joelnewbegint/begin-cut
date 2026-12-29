@@ -1,0 +1,40 @@
+{
+  "id": "documentary-collage",
+  "name": "Documentary, Paper Collage & Vox Engine",
+  "category": "documentary_collage",
+  "version": "1.0.0",
+  "capabilities": [
+    "documentary",
+    "paper_collage",
+    "newspaper_collage",
+    "crime_investigation",
+    "historical",
+    "animated_maps",
+    "evidence_board"
+  ],
+  "inputs": [
+    "prompt",
+    "script",
+    "images"
+  ],
+  "outputs": [
+    "mp4",
+    "timeline"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish",
+    "hi"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 91,
+  "fallback": "creative-director",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

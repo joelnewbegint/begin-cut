@@ -1,0 +1,19 @@
+{
+  "id": "example-023",
+  "title": "Automobile Commercial",
+  "category": "Professional Editing",
+  "style_id": "cyberpunk",
+  "prompt": "High-contrast nocturnal automobile commercial sweep",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal"
+  }
+}

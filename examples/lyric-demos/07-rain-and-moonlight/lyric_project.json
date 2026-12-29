@@ -1,0 +1,72 @@
+{
+  "title": "07-rain-and-moonlight",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 50.0,
+  "beats_detected": 4,
+  "typography_preset": "water-reflection-lyrics",
+  "handwriting": false,
+  "colour_preset": "rainy_night",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "நிலவின் ஒளியில் மழைத்துளிகள் மின்னுகின்றன.",
+      "concept": "rain",
+      "visual_direction": "Scene 1: Atmospheric rain visual composition using railway_mystery motif, smooth slow_push_in, selective rain overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "rain"
+      ],
+      "color_preset": "rainy_night",
+      "camera": "slow_push_in",
+      "transition": "rain_glass_transition"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "ஜன்னல் ஓரம் உன் குரல் கேட்கிறது.",
+      "concept": "waiting",
+      "visual_direction": "Scene 2: Atmospheric waiting visual composition using railway_mystery motif, smooth slow_push_in, selective mist, bokeh overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "mist",
+        "bokeh"
+      ],
+      "color_preset": "moody_blue",
+      "camera": "slow_push_in",
+      "transition": "lens_blur"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 4.472,
+      "text": "நிலவின் ஒளியில் மழைத்துளிகள் மின்னுகின்றன.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 4.472,
+      "end_s": 9.75,
+      "text": "ஜன்னல் ஓரம் உன் குரல் கேட்கிறது.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/07-rain-and-moonlight/07-rain-and-moonlight.mp4"
+}

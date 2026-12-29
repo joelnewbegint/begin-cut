@@ -1,0 +1,137 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.1,
+      "text": "Room B — 3D spatial reconstruction active.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Room",
+          "start": 0.3,
+          "end": 0.843
+        },
+        {
+          "text": "B",
+          "start": 0.843,
+          "end": 1.386
+        },
+        {
+          "text": "—",
+          "start": 1.386,
+          "end": 1.929
+        },
+        {
+          "text": "3D",
+          "start": 1.929,
+          "end": 2.471
+        },
+        {
+          "text": "spatial",
+          "start": 2.471,
+          "end": 3.014
+        },
+        {
+          "text": "reconstruction",
+          "start": 3.014,
+          "end": 3.557
+        },
+        {
+          "text": "active.",
+          "start": 3.557,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.16,
+      "end": 7.96,
+      "text": "Measure the corridor angle and tower height.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Measure",
+          "start": 4.16,
+          "end": 4.703
+        },
+        {
+          "text": "the",
+          "start": 4.703,
+          "end": 5.246
+        },
+        {
+          "text": "corridor",
+          "start": 5.246,
+          "end": 5.789
+        },
+        {
+          "text": "angle",
+          "start": 5.789,
+          "end": 6.331
+        },
+        {
+          "text": "and",
+          "start": 6.331,
+          "end": 6.874
+        },
+        {
+          "text": "tower",
+          "start": 6.874,
+          "end": 7.417
+        },
+        {
+          "text": "height.",
+          "start": 7.417,
+          "end": 7.96
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 8.02,
+      "end": 11.82,
+      "text": "Every trajectory aligns to the final clue.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Every",
+          "start": 8.02,
+          "end": 8.563
+        },
+        {
+          "text": "trajectory",
+          "start": 8.563,
+          "end": 9.106
+        },
+        {
+          "text": "aligns",
+          "start": 9.106,
+          "end": 9.649
+        },
+        {
+          "text": "to",
+          "start": 9.649,
+          "end": 10.191
+        },
+        {
+          "text": "the",
+          "start": 10.191,
+          "end": 10.734
+        },
+        {
+          "text": "final",
+          "start": 10.734,
+          "end": 11.277
+        },
+        {
+          "text": "clue.",
+          "start": 11.277,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

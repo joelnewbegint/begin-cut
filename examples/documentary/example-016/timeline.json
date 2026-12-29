@@ -1,0 +1,197 @@
+{
+  "id": "tl-example-016",
+  "title": "Newspaper Documentary",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "torn-newspaper",
+  "color_preset": "vintage_film",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "EXTRA! Front page archive unlocked.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "newspaper",
+        "narration": "EXTRA! Front page archive unlocked.",
+        "palette": [
+          "#E8DEC3",
+          "#1A1A1A",
+          "#B91C1C",
+          "#4B5563"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Follow the print trail across decades.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "newspaper_transition"
+      },
+      "metadata": {
+        "motif": "newspaper",
+        "narration": "Follow the print trail across decades.",
+        "palette": [
+          "#E8DEC3",
+          "#1A1A1A",
+          "#B91C1C",
+          "#4B5563"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Every headline hides a second story.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "newspaper_transition"
+      },
+      "metadata": {
+        "motif": "newspaper",
+        "narration": "Every headline hides a second story.",
+        "palette": [
+          "#E8DEC3",
+          "#1A1A1A",
+          "#B91C1C",
+          "#4B5563"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.065,
+      "text": "EXTRA! Front page archive unlocked.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "EXTRA!",
+          "start": 0.3,
+          "end": 0.853
+        },
+        {
+          "text": "Front",
+          "start": 0.853,
+          "end": 1.406
+        },
+        {
+          "text": "page",
+          "start": 1.406,
+          "end": 1.959
+        },
+        {
+          "text": "archive",
+          "start": 1.959,
+          "end": 2.512
+        },
+        {
+          "text": "unlocked.",
+          "start": 2.512,
+          "end": 3.065
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.125,
+      "end": 6.442,
+      "text": "Follow the print trail across decades.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Follow",
+          "start": 3.125,
+          "end": 3.678
+        },
+        {
+          "text": "the",
+          "start": 3.678,
+          "end": 4.231
+        },
+        {
+          "text": "print",
+          "start": 4.231,
+          "end": 4.784
+        },
+        {
+          "text": "trail",
+          "start": 4.784,
+          "end": 5.336
+        },
+        {
+          "text": "across",
+          "start": 5.336,
+          "end": 5.889
+        },
+        {
+          "text": "decades.",
+          "start": 5.889,
+          "end": 6.442
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.502,
+      "end": 9.82,
+      "text": "Every headline hides a second story.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Every",
+          "start": 6.502,
+          "end": 7.055
+        },
+        {
+          "text": "headline",
+          "start": 7.055,
+          "end": 7.608
+        },
+        {
+          "text": "hides",
+          "start": 7.608,
+          "end": 8.161
+        },
+        {
+          "text": "a",
+          "start": 8.161,
+          "end": 8.714
+        },
+        {
+          "text": "second",
+          "start": 8.714,
+          "end": 9.267
+        },
+        {
+          "text": "story.",
+          "start": 9.267,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

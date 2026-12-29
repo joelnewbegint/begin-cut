@@ -1,0 +1,82 @@
+{
+  "title": "Shadow Puppet Animation",
+  "language": "ta",
+  "style": {
+    "id": "shadow-puppetry",
+    "num": 28,
+    "name": "Shadow Puppetry",
+    "category": "cultural",
+    "palette": [
+      "#2A1205",
+      "#FFBA49",
+      "#120703",
+      "#FDE68A"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "traditional_indian_cinema",
+    "bgm_style": "warm_drone",
+    "camera": "dolly_in",
+    "transition": "smoke_reveal",
+    "lighting": "oil_lamp_screen",
+    "motif": "shadow_puppet",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "விளக்கொளியில் நிழல்கள் உயிர்பெறும் நேரம்.",
+      "narration": "விளக்கொளியில் நிழல்கள் உயிர்பெறும் நேரம்.",
+      "duration": 3.333,
+      "motif": "shadow_puppet",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#2A1205",
+        "#FFBA49",
+        "#120703",
+        "#FDE68A"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "பழங்கதைகள் மீண்டும் திரையில் ஆடும்.",
+      "narration": "பழங்கதைகள் மீண்டும் திரையில் ஆடும்.",
+      "duration": 3.333,
+      "motif": "shadow_puppet",
+      "camera": "pan",
+      "transition_in": "smoke_reveal",
+      "palette": [
+        "#2A1205",
+        "#FFBA49",
+        "#120703",
+        "#FDE68A"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "தமிழர் கலையின் அழியாத பாரம்பரியம்.",
+      "narration": "தமிழர் கலையின் அழியாத பாரம்பரியம்.",
+      "duration": 3.334,
+      "motif": "shadow_puppet",
+      "camera": "push_in",
+      "transition_in": "smoke_reveal",
+      "palette": [
+        "#2A1205",
+        "#FFBA49",
+        "#120703",
+        "#FDE68A"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0",
+  "packs": [
+    {
+      "id": "starter-pack",
+      "name": "Starter Pack",
+      "items": [
+        "example-001",
+        "example-002",
+        "example-003",
+        "example-004",
+        "example-005",
+        "example-006"
+      ],
+      "checksum_sha256": "ed97a7769c4f3257d55abfb78c6eedbe2d0452cb446dd770cda8a53cea3ae379"
+    },
+    {
+      "id": "animation-pack",
+      "name": "Animation Pack",
+      "items": [
+        "example-007",
+        "example-008",
+        "example-009",
+        "example-010",
+        "example-011",
+        "example-012",
+        "example-013",
+        "example-014",
+        "example-015"
+      ],
+      "checksum_sha256": "2668265b4d7593a22661c14c9a78e72422438b8ce1b68ad72060fe2664a41e2d"
+    },
+    {
+      "id": "cinematic-pack",
+      "name": "Cinematic Pack",
+      "items": [
+        "example-001",
+        "example-002",
+        "example-003",
+        "example-004",
+        "example-005",
+        "example-006"
+      ],
+      "checksum_sha256": "ed97a7769c4f3257d55abfb78c6eedbe2d0452cb446dd770cda8a53cea3ae379"
+    },
+    {
+      "id": "tamil-storytelling-pack",
+      "name": "Tamil Storytelling Pack",
+      "items": [
+        "example-001",
+        "example-006",
+        "example-014",
+        "example-029"
+      ],
+      "checksum_sha256": "0f494254415d0cbb90b627e2d2e77c20abbe553ecccb7aeeb31d9fc0da72e1d0"
+    },
+    {
+      "id": "documentary-pack",
+      "name": "Documentary Pack",
+      "items": [
+        "example-016",
+        "example-017",
+        "example-018",
+        "example-019",
+        "example-020"
+      ],
+      "checksum_sha256": "ad3bef7b5a64f5ea1bad9d28e5e9edb3104dcbf0fdbff28f37d55049dd4c48cb"
+    },
+    {
+      "id": "professional-editing-pack",
+      "name": "Professional Editing Pack",
+      "items": [
+        "ba-01",
+        "ba-02",
+        "ba-03",
+        "ba-04",
+        "ba-05",
+        "ba-06",
+        "ba-07",
+        "ba-08",
+        "ba-09",
+        "ba-10",
+        "ba-11",
+        "ba-12",
+        "ba-13",
+        "ba-14",
+        "ba-15",
+        "ba-16",
+        "ba-17",
+        "ba-18",
+        "ba-19",
+        "ba-20"
+      ],
+      "checksum_sha256": "3f4eb539a4680d8482e9d5a6b3a04f71900b720e9ff3cc18e9797d1c75e91183"
+    },
+    {
+      "id": "transition-pack",
+      "name": "Transition Pack",
+      "items": [
+        "3d_rotation",
+        "camera_shake",
+        "cinematic_shutter",
+        "circular_reveal",
+        "cross_dissolve",
+        "fade",
+        "film_burn",
+        "flash_transition",
+        "glitch",
+        "ink_spread",
+        "lens_blur",
+        "light_leak",
+        "mask_wipe",
+        "match_cut",
+        "newspaper_transition",
+        "page_turn",
+        "paper_tear",
+        "parallax_reveal",
+        "slide_transition",
+        "smoke_reveal",
+        "split_screen",
+        "watercolor_reveal",
+        "whip_pan",
+        "zoom_in",
+        "zoom_out"
+      ],
+      "checksum_sha256": "f960fe885265dd5613cea7bed4887c30a5deb1256867d8585832161d7954fa22"
+    },
+    {
+      "id": "visual-effects-pack",
+      "name": "Visual Effects Pack",
+      "items": [
+        "bokeh",
+        "cinematic_black_bars",
+        "depth_of_field",
+        "dust",
+        "film_scratches",
+        "fire_particles",
+        "fog",
+        "glass_effects",
+        "golden_particles",
+        "lens_flare",
+        "light_rays",
+        "neon_glow",
+        "paper_texture",
+        "rain",
+        "shadow_animation",
+        "smoke",
+        "snow",
+        "vhs_distortion",
+        "vintage_grain",
+        "watercolor_texture"
+      ],
+      "checksum_sha256": "9c3a7f5b1d91e63ed86f6050067c582eb18cf0bf9c3143b17252f0ab5cb663a3"
+    },
+    {
+      "id": "typography-pack",
+      "name": "Typography Pack",
+      "items": [
+        "typo-01",
+        "typo-02",
+        "typo-03",
+        "typo-04",
+        "typo-05",
+        "typo-06",
+        "typo-07",
+        "typo-08",
+        "typo-09",
+        "typo-10",
+        "typo-11",
+        "typo-12",
+        "typo-13",
+        "typo-14",
+        "typo-15",
+        "typo-16"
+      ],
+      "checksum_sha256": "a554855a47ff3b9a7eed9ef86be179c0e09f9b3e66eb29951c28a44618aad0d9"
+    },
+    {
+      "id": "complete-example-library",
+      "name": "Complete Example Library",
+      "items": [
+        "all"
+      ],
+      "checksum_sha256": "bea0e3ec4c32132ca0641ce9a12dd75c620a9fc89ccc91c8a6bca8432f1bc24f"
+    }
+  ]
+}

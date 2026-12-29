@@ -1,0 +1,82 @@
+{
+  "title": "Mobile Application Advertisement",
+  "language": "en",
+  "style": {
+    "id": "social-media-motion-graphics",
+    "num": 39,
+    "name": "Social Media Motion Graphics",
+    "category": "social",
+    "palette": [
+      "#0F0F14",
+      "#F5C842",
+      "#FB7185",
+      "#22D3EE"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "teal_and_orange",
+    "bgm_style": "playful_bounce",
+    "camera": "push_in",
+    "transition": "whip_pan",
+    "lighting": "punchy_pop",
+    "motif": "social_pop",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Edit stories in your pocket.",
+      "narration": "Edit stories in your pocket.",
+      "duration": 3.333,
+      "motif": "social_pop",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0F0F14",
+        "#F5C842",
+        "#FB7185",
+        "#22D3EE"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Auto Tamil & English captions.",
+      "narration": "Auto Tamil & English captions.",
+      "duration": 3.333,
+      "motif": "social_pop",
+      "camera": "pan",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#0F0F14",
+        "#F5C842",
+        "#FB7185",
+        "#22D3EE"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Export crisp 1080p anywhere.",
+      "narration": "Export crisp 1080p anywhere.",
+      "duration": 3.334,
+      "motif": "social_pop",
+      "camera": "push_in",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#0F0F14",
+        "#F5C842",
+        "#FB7185",
+        "#22D3EE"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

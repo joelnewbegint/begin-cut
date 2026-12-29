@@ -1,0 +1,19 @@
+{
+  "id": "example-030",
+  "title": "Cinematic Logo Reveal",
+  "category": "Social Media",
+  "style_id": "cinematic-title-sequence",
+  "prompt": "Epic matte-black and gold cinematic logo reveal for BEGIN CUT",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cinematic_warm",
+    "bgm_style": "suspense_pulse"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "tl-example-020",
+  "title": "Animated Statistical Visualization",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "animated-infographics",
+  "color_preset": "natural_daylight",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Local CPU pipelines run at zero API cost.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "infographic",
+        "narration": "Local CPU pipelines run at zero API cost.",
+        "palette": [
+          "#111827",
+          "#F8FAFC",
+          "#10B981",
+          "#F59E0B"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Render times drop sharply with smart cachi",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "slide_transition"
+      },
+      "metadata": {
+        "motif": "infographic",
+        "narration": "Render times drop sharply with smart caching.",
+        "palette": [
+          "#111827",
+          "#F8FAFC",
+          "#10B981",
+          "#F59E0B"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Six distinct formats ship from one timelin",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "slide_transition"
+      },
+      "metadata": {
+        "motif": "infographic",
+        "narration": "Six distinct formats ship from one timeline.",
+        "palette": [
+          "#111827",
+          "#F8FAFC",
+          "#10B981",
+          "#F59E0B"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.718,
+      "text": "Local CPU pipelines run at zero API cost.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Local",
+          "start": 0.3,
+          "end": 0.727
+        },
+        {
+          "text": "CPU",
+          "start": 0.727,
+          "end": 1.155
+        },
+        {
+          "text": "pipelines",
+          "start": 1.155,
+          "end": 1.582
+        },
+        {
+          "text": "run",
+          "start": 1.582,
+          "end": 2.009
+        },
+        {
+          "text": "at",
+          "start": 2.009,
+          "end": 2.436
+        },
+        {
+          "text": "zero",
+          "start": 2.436,
+          "end": 2.864
+        },
+        {
+          "text": "API",
+          "start": 2.864,
+          "end": 3.291
+        },
+        {
+          "text": "cost.",
+          "start": 3.291,
+          "end": 3.718
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.778,
+      "end": 6.769,
+      "text": "Render times drop sharply with smart caching.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Render",
+          "start": 3.778,
+          "end": 4.205
+        },
+        {
+          "text": "times",
+          "start": 4.205,
+          "end": 4.633
+        },
+        {
+          "text": "drop",
+          "start": 4.633,
+          "end": 5.06
+        },
+        {
+          "text": "sharply",
+          "start": 5.06,
+          "end": 5.487
+        },
+        {
+          "text": "with",
+          "start": 5.487,
+          "end": 5.915
+        },
+        {
+          "text": "smart",
+          "start": 5.915,
+          "end": 6.342
+        },
+        {
+          "text": "caching.",
+          "start": 6.342,
+          "end": 6.769
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.829,
+      "end": 9.82,
+      "text": "Six distinct formats ship from one timeline.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Six",
+          "start": 6.829,
+          "end": 7.256
+        },
+        {
+          "text": "distinct",
+          "start": 7.256,
+          "end": 7.684
+        },
+        {
+          "text": "formats",
+          "start": 7.684,
+          "end": 8.111
+        },
+        {
+          "text": "ship",
+          "start": 8.111,
+          "end": 8.538
+        },
+        {
+          "text": "from",
+          "start": 8.538,
+          "end": 8.965
+        },
+        {
+          "text": "one",
+          "start": 8.965,
+          "end": 9.393
+        },
+        {
+          "text": "timeline.",
+          "start": 9.393,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

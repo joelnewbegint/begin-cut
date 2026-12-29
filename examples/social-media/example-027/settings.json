@@ -1,0 +1,9 @@
+{
+  "aspect": "9:16",
+  "color_preset": "teal_and_orange",
+  "bgm_style": "playful_bounce",
+  "effects": [
+    "bokeh"
+  ],
+  "engine": "python_procedural"
+}

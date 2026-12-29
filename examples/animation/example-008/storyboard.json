@@ -1,0 +1,83 @@
+{
+  "title": "Paper Collage Animation",
+  "language": "en",
+  "style": {
+    "id": "paper-collage",
+    "num": 1,
+    "name": "Paper Collage",
+    "category": "collage",
+    "palette": [
+      "#F2EAD6",
+      "#1F2937",
+      "#D97706",
+      "#B91C1C"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "vintage_film",
+    "bgm_style": "editorial_pulse",
+    "camera": "parallax_movement",
+    "transition": "paper_tear",
+    "lighting": "soft_studio",
+    "motif": "collage",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "ffmpeg"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "How did one tiny postcard travel across fi",
+      "narration": "How did one tiny postcard travel across five seas?",
+      "duration": 4.0,
+      "motif": "collage",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#F2EAD6",
+        "#1F2937",
+        "#D97706",
+        "#B91C1C"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Cut, paste, trace every stamp and border.",
+      "narration": "Cut, paste, trace every stamp and border.",
+      "duration": 4.0,
+      "motif": "collage",
+      "camera": "pan",
+      "transition_in": "paper_tear",
+      "palette": [
+        "#F2EAD6",
+        "#1F2937",
+        "#D97706",
+        "#B91C1C"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "History hides in the margins of ordinary p",
+      "narration": "History hides in the margins of ordinary paper.",
+      "duration": 4.0,
+      "motif": "collage",
+      "camera": "push_in",
+      "transition_in": "paper_tear",
+      "palette": [
+        "#F2EAD6",
+        "#1F2937",
+        "#D97706",
+        "#B91C1C"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

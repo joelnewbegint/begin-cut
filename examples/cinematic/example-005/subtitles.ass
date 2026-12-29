@@ -1,0 +1,17 @@
+[Script Info]
+Title: BEGIN CUT Subtitles
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,32,&H00E8F4F8,&H0042C8F5,&H000A0A0E,&HAA0A0A0E,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,72,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.76,Default,,0,0,0,,{\k50}Never {\k49}knock {\k50}twice {\k49}after {\k50}the {\k49}wind {\k50}stops.
+Dialogue: 0,0:00:03.82,0:00:06.30,Default,,0,0,0,,{\k49}The {\k50}hallway {\k49}remembers {\k49}every {\k50}footstep.
+Dialogue: 0,0:00:06.36,0:00:09.82,Default,,0,0,0,,{\k50}Turn {\k49}around {\k50}before {\k50}the {\k49}lamp {\k49}goes {\k50}out.

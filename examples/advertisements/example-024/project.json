@@ -1,0 +1,19 @@
+{
+  "id": "example-024",
+  "title": "Fashion Promotional Video",
+  "category": "Professional Editing",
+  "style_id": "mixed-media-animation",
+  "prompt": "Mixed-media fashion promo with collage layers and soft bokeh",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cinematic_warm",
+    "bgm_style": "editorial_pulse"
+  }
+}

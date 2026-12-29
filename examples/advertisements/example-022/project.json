@@ -1,0 +1,19 @@
+{
+  "id": "example-022",
+  "title": "Product Advertisement",
+  "category": "Professional Editing",
+  "style_id": "product-commercial",
+  "prompt": "Sleek minimalist studio product commercial reveal",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal"
+  }
+}

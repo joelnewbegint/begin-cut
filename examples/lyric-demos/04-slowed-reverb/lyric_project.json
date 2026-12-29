@@ -1,0 +1,79 @@
+{
+  "title": "04-slowed-reverb",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 12.073,
+  "bpm": 172.3,
+  "beats_detected": 31,
+  "typography_preset": "dreamy-floating-text",
+  "handwriting": false,
+  "colour_preset": "moody_blue",
+  "audio_fx_preset": "slowed_reverb",
+  "audio_fx_info": {
+    "preset": "slowed_reverb",
+    "source_preserved": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/original_music.wav",
+    "output": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/audio_slowed_reverb.wav",
+    "orig_duration_s": 10.0,
+    "new_duration_s": 12.073,
+    "timestamp_scale": 1.2073
+  },
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "Soft lights echo through the midnight rain.",
+      "concept": "rain",
+      "visual_direction": "Scene 1: Atmospheric rain visual composition using railway_mystery motif, smooth slow_push_in, selective rain overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "rain"
+      ],
+      "color_preset": "rainy_night",
+      "camera": "slow_push_in",
+      "transition": "rain_glass_transition"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "Time slows down inside this quiet frame.",
+      "concept": "waiting",
+      "visual_direction": "Scene 2: Atmospheric waiting visual composition using railway_mystery motif, smooth slow_push_in, selective mist, bokeh overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "mist",
+        "bokeh"
+      ],
+      "color_preset": "moody_blue",
+      "camera": "slow_push_in",
+      "transition": "lens_blur"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 6.037,
+      "text": "Soft lights echo through the midnight rain.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 6.084,
+      "end_s": 11.823,
+      "text": "Time slows down inside this quiet frame.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/04-slowed-reverb/04-slowed-reverb.mp4"
+}

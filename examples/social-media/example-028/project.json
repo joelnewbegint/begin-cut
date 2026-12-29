@@ -1,0 +1,19 @@
+{
+  "id": "example-028",
+  "title": "YouTube Shorts",
+  "category": "Social Media",
+  "style_id": "manga-inspired-animation",
+  "prompt": "High-energy YouTube Shorts vertical action story",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 540,
+      "height": 960,
+      "fps": 20
+    },
+    "color_preset": "black_and_white",
+    "bgm_style": "suspense_pulse"
+  }
+}

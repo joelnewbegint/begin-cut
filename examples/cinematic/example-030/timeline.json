@@ -1,0 +1,142 @@
+{
+  "id": "tl-example-030",
+  "title": "Cinematic Logo Reveal",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "cinematic-title-sequence",
+  "color_preset": "cinematic_warm",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "ONE SKILL",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "title_sequence",
+        "narration": "ONE SKILL",
+        "palette": [
+          "#070709",
+          "#F5C842",
+          "#F4EFE2",
+          "#5C471E"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "EVERY STORY",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "cinematic_shutter"
+      },
+      "metadata": {
+        "motif": "title_sequence",
+        "narration": "EVERY STORY",
+        "palette": [
+          "#070709",
+          "#F5C842",
+          "#F4EFE2",
+          "#5C471E"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "BEGIN CUT",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "cinematic_shutter"
+      },
+      "metadata": {
+        "motif": "title_sequence",
+        "narration": "BEGIN CUT",
+        "palette": [
+          "#070709",
+          "#F5C842",
+          "#F4EFE2",
+          "#5C471E"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.433,
+      "text": "ONE SKILL",
+      "lang": "en",
+      "words": [
+        {
+          "text": "ONE",
+          "start": 0.3,
+          "end": 1.867
+        },
+        {
+          "text": "SKILL",
+          "start": 1.867,
+          "end": 3.433
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.493,
+      "end": 6.627,
+      "text": "EVERY STORY",
+      "lang": "en",
+      "words": [
+        {
+          "text": "EVERY",
+          "start": 3.493,
+          "end": 5.06
+        },
+        {
+          "text": "STORY",
+          "start": 5.06,
+          "end": 6.627
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.687,
+      "end": 9.82,
+      "text": "BEGIN CUT",
+      "lang": "en",
+      "words": [
+        {
+          "text": "BEGIN",
+          "start": 6.687,
+          "end": 8.253
+        },
+        {
+          "text": "CUT",
+          "start": 8.253,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

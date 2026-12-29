@@ -1,0 +1,83 @@
+{
+  "title": "Fashion Promotional Video",
+  "language": "en",
+  "style": {
+    "id": "mixed-media-animation",
+    "num": 40,
+    "name": "Mixed-Media Animation",
+    "category": "collage",
+    "palette": [
+      "#F3EAD7",
+      "#111827",
+      "#E11D48",
+      "#0EA5E9"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "cinematic_warm",
+    "bgm_style": "editorial_pulse",
+    "camera": "parallax_movement",
+    "transition": "paper_tear",
+    "lighting": "studio_collage",
+    "motif": "collage",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "ffmpeg"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Autumn textures meet bold geometry.",
+      "narration": "Autumn textures meet bold geometry.",
+      "duration": 3.333,
+      "motif": "collage",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#F3EAD7",
+        "#111827",
+        "#E11D48",
+        "#0EA5E9"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Layered silhouettes in golden motion.",
+      "narration": "Layered silhouettes in golden motion.",
+      "duration": 3.333,
+      "motif": "collage",
+      "camera": "pan",
+      "transition_in": "paper_tear",
+      "palette": [
+        "#F3EAD7",
+        "#111827",
+        "#E11D48",
+        "#0EA5E9"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Wear the story you want to tell.",
+      "narration": "Wear the story you want to tell.",
+      "duration": 3.334,
+      "motif": "collage",
+      "camera": "push_in",
+      "transition_in": "paper_tear",
+      "palette": [
+        "#F3EAD7",
+        "#111827",
+        "#E11D48",
+        "#0EA5E9"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

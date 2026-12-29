@@ -1,0 +1,19 @@
+{
+  "id": "example-026",
+  "title": "Mobile Application Advertisement",
+  "category": "Professional Editing",
+  "style_id": "social-media-motion-graphics",
+  "prompt": "Vertical 9:16 mobile app advertisement with crisp motion graphics",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 540,
+      "height": 960,
+      "fps": 20
+    },
+    "color_preset": "teal_and_orange",
+    "bgm_style": "playful_bounce"
+  }
+}

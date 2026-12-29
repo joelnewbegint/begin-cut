@@ -1,0 +1,62 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.433,
+      "text": "ONE SKILL",
+      "lang": "en",
+      "words": [
+        {
+          "text": "ONE",
+          "start": 0.3,
+          "end": 1.867
+        },
+        {
+          "text": "SKILL",
+          "start": 1.867,
+          "end": 3.433
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.493,
+      "end": 6.627,
+      "text": "EVERY STORY",
+      "lang": "en",
+      "words": [
+        {
+          "text": "EVERY",
+          "start": 3.493,
+          "end": 5.06
+        },
+        {
+          "text": "STORY",
+          "start": 5.06,
+          "end": 6.627
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.687,
+      "end": 9.82,
+      "text": "BEGIN CUT",
+      "lang": "en",
+      "words": [
+        {
+          "text": "BEGIN",
+          "start": 6.687,
+          "end": 8.253
+        },
+        {
+          "text": "CUT",
+          "start": 8.253,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

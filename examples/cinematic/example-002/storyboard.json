@@ -1,0 +1,83 @@
+{
+  "title": "Historical Crime Investigation",
+  "language": "en",
+  "style": {
+    "id": "crime-investigation",
+    "num": 4,
+    "name": "Crime Investigation",
+    "category": "cinematic",
+    "palette": [
+      "#0B1018",
+      "#CBD5E1",
+      "#EF4444",
+      "#F5C842"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "dark_crime",
+    "bgm_style": "suspense_pulse",
+    "camera": "push_in",
+    "transition": "glitch",
+    "lighting": "noir_spot",
+    "motif": "crime_board",
+    "engines": [
+      "python_procedural",
+      "threejs",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Case file 1947 reopened after seventy year",
+      "narration": "Case file 1947 reopened after seventy years.",
+      "duration": 4.0,
+      "motif": "crime_board",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0B1018",
+        "#CBD5E1",
+        "#EF4444",
+        "#F5C842"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Three clues linked a quiet harbor to the v",
+      "narration": "Three clues linked a quiet harbor to the vault.",
+      "duration": 4.0,
+      "motif": "crime_board",
+      "camera": "pan",
+      "transition_in": "glitch",
+      "palette": [
+        "#0B1018",
+        "#CBD5E1",
+        "#EF4444",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "One torn ledger exposed the mastermind.",
+      "narration": "One torn ledger exposed the mastermind.",
+      "duration": 4.0,
+      "motif": "crime_board",
+      "camera": "push_in",
+      "transition_in": "glitch",
+      "palette": [
+        "#0B1018",
+        "#CBD5E1",
+        "#EF4444",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

@@ -1,0 +1,10 @@
+{
+  "aspect": "16:9",
+  "color_preset": "vintage_film",
+  "bgm_style": "warm_drone",
+  "effects": [
+    "lens_flare",
+    "light_rays"
+  ],
+  "engine": "python_procedural"
+}

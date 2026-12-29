@@ -1,0 +1,128 @@
+{
+  "brand": "BEGIN CUT",
+  "skill_id": "begin-cut",
+  "version": "1.0.0",
+  "creator": "Joel New Begin T",
+  "audited_at": "2026-12-29",
+  "upstream_sources": [
+    {
+      "id": "doorless",
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video.git",
+      "commit": "be559f988bb6f46134d199ba865d2df65f42a708",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Crazy Mei (@CrazyKaomei / github.com/kaomei)",
+      "redistributable": true,
+      "code_copied": false,
+      "integration_mode": "metadata_adapter_and_local_bridge",
+      "license_notice": "licenses/doorless-explainer-video-MIT.txt"
+    },
+    {
+      "id": "tamil_collage",
+      "name": "stickman-updates-tamil/collage-explainer-video",
+      "url": "https://github.com/stickman-updates-tamil/collage-explainer-video.git",
+      "commit": "315c8a55f62f291349131974237928e89fb7fd4c",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Stickman Updates Tamil",
+      "redistributable": true,
+      "code_copied": false,
+      "assets_bundled": ["fonts/*.woff2 (SIL OFL / Apache-2.0, licenses preserved in fonts/licenses/)"],
+      "integration_mode": "adapter_and_bundled_ofl_fonts",
+      "license_notice": "licenses/tamil-collage-MIT.txt"
+    },
+    {
+      "id": "vox_collage",
+      "name": "sadekxD/vox-style-collage-video-skill",
+      "url": "https://github.com/sadekxD/vox-style-collage-video-skill.git",
+      "commit": "70e9571df4ffbd84f02db0508b94a4f2f2e506bc",
+      "license": "NONE (All Rights Reserved by default)",
+      "redistributable": false,
+      "code_copied": false,
+      "integration_mode": "independent_original_implementation_plus_optional_unsora_mcp_adapter",
+      "notes": "No source code or assets redistributed. BEGIN CUT implements its own local paper-collage engine."
+    },
+    {
+      "id": "omni_animate",
+      "name": "omnieditxstudio-IT/antigravity-animation-skill",
+      "url": "https://github.com/omnieditxstudio-IT/antigravity-animation-skill.git",
+      "commit": "0d2d9efe794cd9c2694448f665a1349e6813c1ed",
+      "license": "RESTRICTED USE LICENSE (All Rights Reserved)",
+      "redistributable": false,
+      "code_copied": false,
+      "integration_mode": "independent_original_implementation_plus_optional_local_detector",
+      "notes": "Zero code, assets, or derivatives copied due to restricted-use license."
+    },
+    {
+      "id": "awesome_editing",
+      "name": "Supersynergy/awesome-ai-video-editing",
+      "url": "https://github.com/Supersynergy/awesome-ai-video-editing.git",
+      "commit": "a916cf4c29f06d18074f88984103322bf7921b61",
+      "license": "CC0-1.0",
+      "redistributable": true,
+      "code_copied": false,
+      "integration_mode": "discovery_catalog_reference",
+      "license_notice": "licenses/awesome-ai-video-editing-CC0.txt"
+    },
+    {
+      "id": "edge_tts_rany2",
+      "name": "rany2/edge-tts",
+      "url": "https://github.com/rany2/edge-tts.git",
+      "commit": "e16d3e712235f4a295cfed139b92ae4d1edd877f",
+      "license": "LGPL-3.0 (srt.py MIT)",
+      "redistributable": false,
+      "code_copied": false,
+      "integration_mode": "installed_python_dependency_api"
+    },
+    {
+      "id": "edge_tts_framefutura",
+      "name": "framefutura/Edge-tts",
+      "url": "https://github.com/framefutura/Edge-tts.git",
+      "commit": "34218aa9ca122c59f520c78193c963db535fb157",
+      "license": "MIT",
+      "redistributable": true,
+      "code_copied": false,
+      "integration_mode": "cli_pattern_reference"
+    },
+    {
+      "id": "indic_parler_tts",
+      "name": "ai4bharat/indic-parler-tts",
+      "url": "https://huggingface.co/ai4bharat/indic-parler-tts",
+      "commit": "gated:auto",
+      "license": "Apache-2.0",
+      "redistributable": true,
+      "code_copied": false,
+      "integration_mode": "optional_local_lazy_adapter"
+    },
+    {
+      "id": "indic_tts",
+      "name": "AI4Bharat/Indic-TTS",
+      "url": "https://github.com/AI4Bharat/Indic-TTS.git",
+      "commit": "ad2461c22c373f89a140c5d9fb617b101219bdad",
+      "license": "MIT",
+      "redistributable": true,
+      "code_copied": false,
+      "integration_mode": "optional_local_fallback_adapter"
+    },
+    {
+      "id": "comfyui_edgetts",
+      "name": "1038lab/ComfyUI-EdgeTTS",
+      "url": "https://github.com/1038lab/ComfyUI-EdgeTTS.git",
+      "commit": "f29ff3a2d19405743dc6da65b84fbb6b6eba17c8",
+      "license": "GPL-3.0",
+      "redistributable": false,
+      "code_copied": false,
+      "integration_mode": "independent_original_implementation"
+    },
+    {
+      "id": "elevenlabs_plugin",
+      "name": "elevenlabs/plugin",
+      "url": "https://github.com/elevenlabs/plugin.git",
+      "commit": "f94b624e8dcfab89a500651fe1963b9122098882",
+      "license": "NONE (no root LICENSE file)",
+      "redistributable": false,
+      "code_copied": false,
+      "integration_mode": "optional_paid_rest_adapter_gated"
+    }
+  ],
+  "bundled_assets_policy": "All demo videos, raw sample clips, thumbnails, textures, SVG graphics, character rigs, and synthesized audio in BEGIN CUT are originally generated procedurally by BEGIN CUT code and licensed under MIT."
+}

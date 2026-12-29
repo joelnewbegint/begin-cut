@@ -1,0 +1,17 @@
+[Script Info]
+Title: BEGIN CUT Subtitles
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans Tamil,32,&H00E8F4F8,&H0042C8F5,&H000A0A0E,&HAA0A0A0E,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,72,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.43,Default,,0,0,0,,{\k78}விளக்கொளியில் {\k78}நிழல்கள் {\k78}உயிர்பெறும் {\k78}நேரம்.
+Dialogue: 0,0:00:03.49,0:00:06.63,Default,,0,0,0,,{\k78}பழங்கதைகள் {\k78}மீண்டும் {\k78}திரையில் {\k78}ஆடும்.
+Dialogue: 0,0:00:06.69,0:00:09.82,Default,,0,0,0,,{\k78}தமிழர் {\k78}கலையின் {\k78}அழியாத {\k78}பாரம்பரியம்.

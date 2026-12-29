@@ -1,0 +1,37 @@
+{
+  "id": "visual-effects-suite",
+  "name": "Cinematic VFX & Colour Grading",
+  "category": "visual_effects",
+  "version": "1.0.0",
+  "capabilities": [
+    "particles",
+    "rain",
+    "fog",
+    "light_leak",
+    "bokeh",
+    "film_grain",
+    "color_grading",
+    "compositing"
+  ],
+  "inputs": [
+    "video",
+    "images"
+  ],
+  "outputs": [
+    "frames",
+    "mp4"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 85,
+  "fallback": null,
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

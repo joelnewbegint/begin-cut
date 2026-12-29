@@ -1,0 +1,83 @@
+{
+  "title": "Product Advertisement",
+  "language": "en",
+  "style": {
+    "id": "product-commercial",
+    "num": 31,
+    "name": "Product Commercial",
+    "category": "commercial",
+    "palette": [
+      "#0A0A0E",
+      "#F5C842",
+      "#FFFFFF",
+      "#334155"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal",
+    "camera": "orbit",
+    "transition": "light_leak",
+    "lighting": "studio_sweep",
+    "motif": "product",
+    "engines": [
+      "python_procedural",
+      "threejs",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Engineered for effortless precision.",
+      "narration": "Engineered for effortless precision.",
+      "duration": 3.333,
+      "motif": "product",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0A0A0E",
+        "#F5C842",
+        "#FFFFFF",
+        "#334155"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Crafted in matte obsidian and brushed gold",
+      "narration": "Crafted in matte obsidian and brushed gold.",
+      "duration": 3.333,
+      "motif": "product",
+      "camera": "pan",
+      "transition_in": "light_leak",
+      "palette": [
+        "#0A0A0E",
+        "#F5C842",
+        "#FFFFFF",
+        "#334155"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "BEGIN CUT. Create beyond limits.",
+      "narration": "BEGIN CUT. Create beyond limits.",
+      "duration": 3.334,
+      "motif": "product",
+      "camera": "push_in",
+      "transition_in": "light_leak",
+      "palette": [
+        "#0A0A0E",
+        "#F5C842",
+        "#FFFFFF",
+        "#334155"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

@@ -1,0 +1,72 @@
+{
+  "title": "12-animated-storytelling",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 112.3,
+  "beats_detected": 18,
+  "typography_preset": "word-by-word-reveal",
+  "handwriting": false,
+  "colour_preset": "warm_sunset",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "ஒரு சிறிய நண்பன் பெரிய கனவு கண்டான்.",
+      "concept": "friendship",
+      "visual_direction": "Scene 1: Atmospheric friendship visual composition using stickman motif, smooth tracking_shot, selective light_rays overlay.",
+      "motif": "stickman",
+      "effects": [
+        "light_rays"
+      ],
+      "color_preset": "rich_natural_colours",
+      "camera": "tracking_shot",
+      "transition": "cross_dissolve"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "நம்பிக்கை ஒளியில் பயணம் தொடர்ந்தது.",
+      "concept": "hope",
+      "visual_direction": "Scene 2: Atmospheric hope visual composition using title_sequence motif, smooth crane_shot, selective light_rays, golden_particles overlay.",
+      "motif": "title_sequence",
+      "effects": [
+        "light_rays",
+        "golden_particles"
+      ],
+      "color_preset": "golden_hour",
+      "camera": "crane_shot",
+      "transition": "golden_light_sweep"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 5.95,
+      "text": "ஒரு சிறிய நண்பன் பெரிய கனவு கண்டான்.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 5.921,
+      "end_s": 9.75,
+      "text": "நம்பிக்கை ஒளியில் பயணம் தொடர்ந்தது.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/12-animated-storytelling/12-animated-storytelling.mp4"
+}

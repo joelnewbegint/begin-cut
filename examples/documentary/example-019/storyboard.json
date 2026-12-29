@@ -1,0 +1,82 @@
+{
+  "title": "Technology Explainer",
+  "language": "en",
+  "style": {
+    "id": "technology-explainer",
+    "num": 32,
+    "name": "Technology Explainer",
+    "category": "educational",
+    "palette": [
+      "#09111E",
+      "#38BDF8",
+      "#F8FAFC",
+      "#A855F7"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "cool_thriller",
+    "bgm_style": "tech_minimal",
+    "camera": "dolly_in",
+    "transition": "slide_transition",
+    "lighting": "digital_clean",
+    "motif": "tech",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "One prompt triggers intent detection.",
+      "narration": "One prompt triggers intent detection.",
+      "duration": 3.333,
+      "motif": "tech",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#09111E",
+        "#38BDF8",
+        "#F8FAFC",
+        "#A855F7"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Modular engines render scenes in sequence.",
+      "narration": "Modular engines render scenes in sequence.",
+      "duration": 3.333,
+      "motif": "tech",
+      "camera": "pan",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#09111E",
+        "#38BDF8",
+        "#F8FAFC",
+        "#A855F7"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Automated QA verifies every exported frame",
+      "narration": "Automated QA verifies every exported frame.",
+      "duration": 3.334,
+      "motif": "tech",
+      "camera": "push_in",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#09111E",
+        "#38BDF8",
+        "#F8FAFC",
+        "#A855F7"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

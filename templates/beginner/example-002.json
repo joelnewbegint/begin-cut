@@ -1,0 +1,19 @@
+{
+  "id": "example-002",
+  "title": "Historical Crime Investigation",
+  "category": "Cinematic Storytelling",
+  "style_id": "crime-investigation",
+  "prompt": "Historical crime investigation dossier with red strings and noir spotlights",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "dark_crime",
+    "bgm_style": "suspense_pulse"
+  }
+}

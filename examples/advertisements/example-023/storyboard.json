@@ -1,0 +1,82 @@
+{
+  "title": "Automobile Commercial",
+  "language": "en",
+  "style": {
+    "id": "cyberpunk",
+    "num": 22,
+    "name": "Cyberpunk",
+    "category": "stylized",
+    "palette": [
+      "#09031A",
+      "#00F5D4",
+      "#FF006E",
+      "#FEE440"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal",
+    "camera": "tracking_shot",
+    "transition": "glitch",
+    "lighting": "neon_rain",
+    "motif": "cyberpunk",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Silence meets electric torque.",
+      "narration": "Silence meets electric torque.",
+      "duration": 3.333,
+      "motif": "cyberpunk",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#09031A",
+        "#00F5D4",
+        "#FF006E",
+        "#FEE440"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Built to carve midnight highways.",
+      "narration": "Built to carve midnight highways.",
+      "duration": 3.333,
+      "motif": "cyberpunk",
+      "camera": "pan",
+      "transition_in": "glitch",
+      "palette": [
+        "#09031A",
+        "#00F5D4",
+        "#FF006E",
+        "#FEE440"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Arrive before the echo fades.",
+      "narration": "Arrive before the echo fades.",
+      "duration": 3.334,
+      "motif": "cyberpunk",
+      "camera": "push_in",
+      "transition_in": "glitch",
+      "palette": [
+        "#09031A",
+        "#00F5D4",
+        "#FF006E",
+        "#FEE440"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

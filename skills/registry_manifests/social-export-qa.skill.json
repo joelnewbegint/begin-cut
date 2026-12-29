@@ -1,0 +1,35 @@
+{
+  "id": "social-export-qa",
+  "name": "Social Export, Safe Margins & QA",
+  "category": "social_export",
+  "version": "1.0.0",
+  "capabilities": [
+    "instagram_reel",
+    "youtube_shorts",
+    "youtube_landscape",
+    "whatsapp_status",
+    "mp4_export",
+    "qa_validation"
+  ],
+  "inputs": [
+    "mp4",
+    "timeline"
+  ],
+  "outputs": [
+    "mp4",
+    "qa_report"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 96,
+  "fallback": null,
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

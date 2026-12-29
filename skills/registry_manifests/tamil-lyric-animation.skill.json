@@ -1,0 +1,40 @@
+{
+  "id": "tamil-lyric-animation",
+  "name": "Cinematic Tamil Lyric Video Studio",
+  "category": "lyrics",
+  "version": "1.0.0",
+  "capabilities": [
+    "tamil_typography",
+    "lyric_synchronization",
+    "golden_text_animation",
+    "handwriting_reveal",
+    "karaoke",
+    "reference_analysis"
+  ],
+  "inputs": [
+    "audio",
+    "lyrics",
+    "timeline"
+  ],
+  "outputs": [
+    "mp4",
+    "animated_overlay",
+    "subtitle_track",
+    "lrc"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 94,
+  "fallback": "unicode-text-animation",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

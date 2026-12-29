@@ -1,0 +1,82 @@
+{
+  "title": "Website Showcase",
+  "language": "en",
+  "style": {
+    "id": "minimal-vector-animation",
+    "num": 18,
+    "name": "Minimal Vector Animation",
+    "category": "educational",
+    "palette": [
+      "#0F172A",
+      "#F8FAFC",
+      "#38BDF8",
+      "#F5C842"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "natural_daylight",
+    "bgm_style": "tech_minimal",
+    "camera": "dolly_in",
+    "transition": "slide_transition",
+    "lighting": "clean_flat",
+    "motif": "vector",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Fast, responsive, and built for creators.",
+      "narration": "Fast, responsive, and built for creators.",
+      "duration": 3.333,
+      "motif": "vector",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0F172A",
+        "#F8FAFC",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Drag clips, remix scenes, export MP4.",
+      "narration": "Drag clips, remix scenes, export MP4.",
+      "duration": 3.333,
+      "motif": "vector",
+      "camera": "pan",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#0F172A",
+        "#F8FAFC",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Launch your vision in one workspace.",
+      "narration": "Launch your vision in one workspace.",
+      "duration": 3.334,
+      "motif": "vector",
+      "camera": "push_in",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#0F172A",
+        "#F8FAFC",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

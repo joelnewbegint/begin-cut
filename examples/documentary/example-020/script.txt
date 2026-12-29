@@ -1,0 +1,3 @@
+Local CPU pipelines run at zero API cost.
+Render times drop sharply with smart caching.
+Six distinct formats ship from one timeline.

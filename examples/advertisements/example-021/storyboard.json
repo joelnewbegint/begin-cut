@@ -1,0 +1,82 @@
+{
+  "title": "Cinematic Travel Montage",
+  "language": "en",
+  "style": {
+    "id": "retro-film",
+    "num": 25,
+    "name": "Retro Film",
+    "category": "stylized",
+    "palette": [
+      "#231B16",
+      "#F0DFC2",
+      "#D96B43",
+      "#64887A"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "vintage_film",
+    "bgm_style": "warm_drone",
+    "camera": "handheld",
+    "transition": "film_burn",
+    "lighting": "kodak_warm",
+    "motif": "retro",
+    "engines": [
+      "python_procedural",
+      "ffmpeg"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Chasing sunrise over misty ridges.",
+      "narration": "Chasing sunrise over misty ridges.",
+      "duration": 3.333,
+      "motif": "retro",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#231B16",
+        "#F0DFC2",
+        "#D96B43",
+        "#64887A"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Roads unwind toward quiet coastal towns.",
+      "narration": "Roads unwind toward quiet coastal towns.",
+      "duration": 3.333,
+      "motif": "retro",
+      "camera": "pan",
+      "transition_in": "film_burn",
+      "palette": [
+        "#231B16",
+        "#F0DFC2",
+        "#D96B43",
+        "#64887A"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Collect frames, not just miles.",
+      "narration": "Collect frames, not just miles.",
+      "duration": 3.334,
+      "motif": "retro",
+      "camera": "push_in",
+      "transition_in": "film_burn",
+      "palette": [
+        "#231B16",
+        "#F0DFC2",
+        "#D96B43",
+        "#64887A"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

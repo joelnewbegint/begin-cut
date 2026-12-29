@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:04,290
+1920: Silent reels flickered in crowded halls.
+
+2
+00:00:04,350 --> 00:00:07,770
+1985: Digital nonlinear editing changed cinema.
+
+3
+00:00:07,830 --> 00:00:11,820
+2026: One skill directs every frame locally.

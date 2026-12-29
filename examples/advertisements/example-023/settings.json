@@ -1,0 +1,9 @@
+{
+  "aspect": "16:9",
+  "color_preset": "teal_and_orange",
+  "bgm_style": "tech_minimal",
+  "effects": [
+    "cinematic_black_bars"
+  ],
+  "engine": "python_procedural"
+}

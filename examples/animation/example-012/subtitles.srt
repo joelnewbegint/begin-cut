@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:04,329
+Once upon a sunny hill stood a paper tree.
+
+2
+00:00:04,389 --> 00:00:07,074
+Two curious friends followed the melody.
+
+3
+00:00:07,134 --> 00:00:09,820
+Laughter echoed across the painted sky.

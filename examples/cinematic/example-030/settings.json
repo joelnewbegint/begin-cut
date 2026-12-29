@@ -1,0 +1,10 @@
+{
+  "aspect": "16:9",
+  "color_preset": "cinematic_warm",
+  "bgm_style": "suspense_pulse",
+  "effects": [
+    "lens_flare",
+    "golden_particles"
+  ],
+  "engine": "python_procedural"
+}

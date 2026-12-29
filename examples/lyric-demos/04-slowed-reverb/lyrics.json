@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.25,
+      "end": 6.037,
+      "text": "Soft lights echo through the midnight rain.",
+      "lang": "ta"
+    },
+    {
+      "index": 2,
+      "start": 6.084,
+      "end": 11.823,
+      "text": "Time slows down inside this quiet frame.",
+      "lang": "ta"
+    }
+  ]
+}

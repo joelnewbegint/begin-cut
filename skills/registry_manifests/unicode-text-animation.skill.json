@@ -1,0 +1,34 @@
+{
+  "id": "unicode-text-animation",
+  "name": "HarfBuzz Unicode Text Fallback",
+  "category": "motion_graphics",
+  "version": "1.0.0",
+  "capabilities": [
+    "tamil_typography",
+    "subtitles",
+    "unicode_shaping"
+  ],
+  "inputs": [
+    "text"
+  ],
+  "outputs": [
+    "overlay",
+    "srt"
+  ],
+  "dependencies": [],
+  "supported_languages": [
+    "ta",
+    "en",
+    "hi",
+    "te",
+    "ml",
+    "kn"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 70,
+  "fallback": null,
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

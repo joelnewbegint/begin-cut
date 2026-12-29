@@ -1,0 +1,35 @@
+{
+  "id": "music-beat-sync",
+  "name": "Music Analysis & Audio Engineering",
+  "category": "music_audio",
+  "version": "1.0.0",
+  "capabilities": [
+    "beat_detection",
+    "bpm_analysis",
+    "audio_sync",
+    "audio_fx",
+    "audio_normalization",
+    "sound_design",
+    "stem_fallback"
+  ],
+  "inputs": [
+    "audio"
+  ],
+  "outputs": [
+    "wav",
+    "beat_map"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 92,
+  "fallback": "ffmpeg",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

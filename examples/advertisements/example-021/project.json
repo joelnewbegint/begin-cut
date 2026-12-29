@@ -1,0 +1,19 @@
+{
+  "id": "example-021",
+  "title": "Cinematic Travel Montage",
+  "category": "Professional Editing",
+  "style_id": "retro-film",
+  "prompt": "Warm retro film travel montage with sunlit rays",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "vintage_film",
+    "bgm_style": "warm_drone"
+  }
+}

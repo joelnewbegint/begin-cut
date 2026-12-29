@@ -1,0 +1,172 @@
+{
+  "id": "tl-example-029",
+  "title": "Animated Tamil Typography",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "golden-kinetic-typography",
+  "color_preset": "golden_hour",
+  "language": "ta",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "கனவுகளுக்கு உருவம் கொடுப்போம்",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "golden_type",
+        "narration": "கனவுகளுக்கு உருவம் கொடுப்போம்",
+        "palette": [
+          "#0C0A08",
+          "#F5C842",
+          "#FBF3DC",
+          "#9A6B16"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "ஒவ்வொரு சொல்லும் ஒரு காட்சி",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "light_leak"
+      },
+      "metadata": {
+        "motif": "golden_type",
+        "narration": "ஒவ்வொரு சொல்லும் ஒரு காட்சி",
+        "palette": [
+          "#0C0A08",
+          "#F5C842",
+          "#FBF3DC",
+          "#9A6B16"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "பிகின் கட் — எல்லையில்லா படைப்பு",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "light_leak"
+      },
+      "metadata": {
+        "motif": "golden_type",
+        "narration": "பிகின் கட் — எல்லையில்லா படைப்பு",
+        "palette": [
+          "#0C0A08",
+          "#F5C842",
+          "#FBF3DC",
+          "#9A6B16"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.15,
+      "text": "கனவுகளுக்கு உருவம் கொடுப்போம்",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "கனவுகளுக்கு",
+          "start": 0.3,
+          "end": 1.25
+        },
+        {
+          "text": "உருவம்",
+          "start": 1.25,
+          "end": 2.2
+        },
+        {
+          "text": "கொடுப்போம்",
+          "start": 2.2,
+          "end": 3.15
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.21,
+      "end": 7.01,
+      "text": "ஒவ்வொரு சொல்லும் ஒரு காட்சி",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "ஒவ்வொரு",
+          "start": 3.21,
+          "end": 4.16
+        },
+        {
+          "text": "சொல்லும்",
+          "start": 4.16,
+          "end": 5.11
+        },
+        {
+          "text": "ஒரு",
+          "start": 5.11,
+          "end": 6.06
+        },
+        {
+          "text": "காட்சி",
+          "start": 6.06,
+          "end": 7.01
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.07,
+      "end": 11.82,
+      "text": "பிகின் கட் — எல்லையில்லா படைப்பு",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "பிகின்",
+          "start": 7.07,
+          "end": 8.02
+        },
+        {
+          "text": "கட்",
+          "start": 8.02,
+          "end": 8.97
+        },
+        {
+          "text": "—",
+          "start": 8.97,
+          "end": 9.92
+        },
+        {
+          "text": "எல்லையில்லா",
+          "start": 9.92,
+          "end": 10.87
+        },
+        {
+          "text": "படைப்பு",
+          "start": 10.87,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

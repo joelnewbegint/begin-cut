@@ -1,0 +1,28 @@
+{
+  "category": "commercial",
+  "lighting": "product_studio",
+  "ground_color": [
+    24,
+    24,
+    30
+  ],
+  "props": [
+    "pedestal",
+    "perfume_bottle"
+  ],
+  "id": "luxury_studio",
+  "lighting_cfg": {
+    "key_dir": [
+      0.7,
+      0.85,
+      0.55
+    ],
+    "key_color": [
+      1.0,
+      0.94,
+      0.82
+    ],
+    "ambient": 0.25,
+    "bg": "#0a0a10"
+  }
+}

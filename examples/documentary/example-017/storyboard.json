@@ -1,0 +1,83 @@
+{
+  "title": "Animated Geographical Map",
+  "language": "en",
+  "style": {
+    "id": "cinematic-map-animation",
+    "num": 21,
+    "name": "Cinematic Map Animation",
+    "category": "documentary",
+    "palette": [
+      "#0E1F2F",
+      "#E6D7B4",
+      "#F59E0B",
+      "#38BDF8"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "muted_documentary",
+    "bgm_style": "docu_ambient",
+    "camera": "aerial_reveal",
+    "transition": "zoom_in",
+    "lighting": "atlas_relief",
+    "motif": "map",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "threejs"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "From Madras to Madurai and beyond.",
+      "narration": "From Madras to Madurai and beyond.",
+      "duration": 4.0,
+      "motif": "map",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0E1F2F",
+        "#E6D7B4",
+        "#F59E0B",
+        "#38BDF8"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Trace the ancient trade arc across coastli",
+      "narration": "Trace the ancient trade arc across coastlines.",
+      "duration": 4.0,
+      "motif": "map",
+      "camera": "pan",
+      "transition_in": "zoom_in",
+      "palette": [
+        "#0E1F2F",
+        "#E6D7B4",
+        "#F59E0B",
+        "#38BDF8"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Geography shapes every turning point.",
+      "narration": "Geography shapes every turning point.",
+      "duration": 4.0,
+      "motif": "map",
+      "camera": "push_in",
+      "transition_in": "zoom_in",
+      "palette": [
+        "#0E1F2F",
+        "#E6D7B4",
+        "#F59E0B",
+        "#38BDF8"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

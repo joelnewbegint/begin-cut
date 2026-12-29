@@ -1,0 +1,182 @@
+{
+  "id": "tl-example-026",
+  "title": "Mobile Application Advertisement",
+  "width": 540,
+  "height": 960,
+  "fps": 20,
+  "aspect": "9:16",
+  "style_id": "social-media-motion-graphics",
+  "color_preset": "teal_and_orange",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Edit stories in your pocket.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "Edit stories in your pocket.",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Auto Tamil & English captions.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "Auto Tamil & English captions.",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Export crisp 1080p anywhere.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "Export crisp 1080p anywhere.",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.657,
+      "text": "Edit stories in your pocket.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Edit",
+          "start": 0.3,
+          "end": 0.971
+        },
+        {
+          "text": "stories",
+          "start": 0.971,
+          "end": 1.643
+        },
+        {
+          "text": "in",
+          "start": 1.643,
+          "end": 2.314
+        },
+        {
+          "text": "your",
+          "start": 2.314,
+          "end": 2.986
+        },
+        {
+          "text": "pocket.",
+          "start": 2.986,
+          "end": 3.657
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.717,
+      "end": 7.074,
+      "text": "Auto Tamil & English captions.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Auto",
+          "start": 3.717,
+          "end": 4.389
+        },
+        {
+          "text": "Tamil",
+          "start": 4.389,
+          "end": 5.06
+        },
+        {
+          "text": "&",
+          "start": 5.06,
+          "end": 5.731
+        },
+        {
+          "text": "English",
+          "start": 5.731,
+          "end": 6.403
+        },
+        {
+          "text": "captions.",
+          "start": 6.403,
+          "end": 7.074
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.134,
+      "end": 9.82,
+      "text": "Export crisp 1080p anywhere.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Export",
+          "start": 7.134,
+          "end": 7.806
+        },
+        {
+          "text": "crisp",
+          "start": 7.806,
+          "end": 8.477
+        },
+        {
+          "text": "1080p",
+          "start": 8.477,
+          "end": 9.149
+        },
+        {
+          "text": "anywhere.",
+          "start": 9.149,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

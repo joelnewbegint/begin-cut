@@ -1,0 +1,19 @@
+{
+  "id": "example-010",
+  "title": "2.5D Parallax Storytelling",
+  "category": "Animation",
+  "style_id": "2-5d-parallax",
+  "prompt": "Immersive 2.5D multi-layer parallax camera drift",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cinematic_warm",
+    "bgm_style": "editorial_pulse"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "raw-video-editor",
+  "name": "Non-Destructive Video Editor",
+  "category": "video_editing",
+  "version": "1.0.0",
+  "capabilities": [
+    "video_editing",
+    "smart_trim",
+    "scene_detection",
+    "color_grading",
+    "aspect_reframe",
+    "stabilization",
+    "transitions",
+    "footage_edit"
+  ],
+  "inputs": [
+    "video"
+  ],
+  "outputs": [
+    "mp4",
+    "timeline"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 92,
+  "fallback": "ffmpeg",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

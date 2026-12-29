@@ -1,0 +1,82 @@
+{
+  "title": "Comic Book Animation",
+  "language": "en",
+  "style": {
+    "id": "comic-book-animation",
+    "num": 16,
+    "name": "Comic Book Animation",
+    "category": "animation",
+    "palette": [
+      "#FFDB26",
+      "#111827",
+      "#EF4444",
+      "#2563EB"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "golden_hour",
+    "bgm_style": "playful_bounce",
+    "camera": "push_in",
+    "transition": "whip_pan",
+    "lighting": "halftone_pop",
+    "motif": "comic",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "BOOM! The signal broke through the clouds!",
+      "narration": "BOOM! The signal broke through the clouds!",
+      "duration": 3.333,
+      "motif": "comic",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#FFDB26",
+        "#111827",
+        "#EF4444",
+        "#2563EB"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Zoom straight into panel two.",
+      "narration": "Zoom straight into panel two.",
+      "duration": 3.333,
+      "motif": "comic",
+      "camera": "pan",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#FFDB26",
+        "#111827",
+        "#EF4444",
+        "#2563EB"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Action bursts beyond the ink border.",
+      "narration": "Action bursts beyond the ink border.",
+      "duration": 3.334,
+      "motif": "comic",
+      "camera": "push_in",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#FFDB26",
+        "#111827",
+        "#EF4444",
+        "#2563EB"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

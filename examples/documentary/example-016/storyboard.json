@@ -1,0 +1,83 @@
+{
+  "title": "Newspaper Documentary",
+  "language": "en",
+  "style": {
+    "id": "torn-newspaper",
+    "num": 2,
+    "name": "Torn Newspaper",
+    "category": "documentary",
+    "palette": [
+      "#E8DEC3",
+      "#1A1A1A",
+      "#B91C1C",
+      "#4B5563"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "vintage_film",
+    "bgm_style": "docu_ambient",
+    "camera": "pan",
+    "transition": "newspaper_transition",
+    "lighting": "editorial_flat",
+    "motif": "newspaper",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "ffmpeg"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "EXTRA! Front page archive unlocked.",
+      "narration": "EXTRA! Front page archive unlocked.",
+      "duration": 3.333,
+      "motif": "newspaper",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#E8DEC3",
+        "#1A1A1A",
+        "#B91C1C",
+        "#4B5563"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Follow the print trail across decades.",
+      "narration": "Follow the print trail across decades.",
+      "duration": 3.333,
+      "motif": "newspaper",
+      "camera": "pan",
+      "transition_in": "newspaper_transition",
+      "palette": [
+        "#E8DEC3",
+        "#1A1A1A",
+        "#B91C1C",
+        "#4B5563"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Every headline hides a second story.",
+      "narration": "Every headline hides a second story.",
+      "duration": 3.334,
+      "motif": "newspaper",
+      "camera": "push_in",
+      "transition_in": "newspaper_transition",
+      "palette": [
+        "#E8DEC3",
+        "#1A1A1A",
+        "#B91C1C",
+        "#4B5563"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

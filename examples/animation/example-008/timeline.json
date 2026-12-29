@@ -1,0 +1,232 @@
+{
+  "id": "tl-example-008",
+  "title": "Paper Collage Animation",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "paper-collage",
+  "color_preset": "vintage_film",
+  "language": "en",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "How did one tiny postcard travel across fi",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "How did one tiny postcard travel across five seas?",
+        "palette": [
+          "#F2EAD6",
+          "#1F2937",
+          "#D97706",
+          "#B91C1C"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Cut, paste, trace every stamp and border.",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "paper_tear"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "Cut, paste, trace every stamp and border.",
+        "palette": [
+          "#F2EAD6",
+          "#1F2937",
+          "#D97706",
+          "#B91C1C"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "History hides in the margins of ordinary p",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "paper_tear"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "History hides in the margins of ordinary paper.",
+        "palette": [
+          "#F2EAD6",
+          "#1F2937",
+          "#D97706",
+          "#B91C1C"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.575,
+      "text": "How did one tiny postcard travel across five seas?",
+      "lang": "en",
+      "words": [
+        {
+          "text": "How",
+          "start": 0.3,
+          "end": 0.775
+        },
+        {
+          "text": "did",
+          "start": 0.775,
+          "end": 1.25
+        },
+        {
+          "text": "one",
+          "start": 1.25,
+          "end": 1.725
+        },
+        {
+          "text": "tiny",
+          "start": 1.725,
+          "end": 2.2
+        },
+        {
+          "text": "postcard",
+          "start": 2.2,
+          "end": 2.675
+        },
+        {
+          "text": "travel",
+          "start": 2.675,
+          "end": 3.15
+        },
+        {
+          "text": "across",
+          "start": 3.15,
+          "end": 3.625
+        },
+        {
+          "text": "five",
+          "start": 3.625,
+          "end": 4.1
+        },
+        {
+          "text": "seas?",
+          "start": 4.1,
+          "end": 4.575
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.635,
+      "end": 7.96,
+      "text": "Cut, paste, trace every stamp and border.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Cut,",
+          "start": 4.635,
+          "end": 5.11
+        },
+        {
+          "text": "paste,",
+          "start": 5.11,
+          "end": 5.585
+        },
+        {
+          "text": "trace",
+          "start": 5.585,
+          "end": 6.06
+        },
+        {
+          "text": "every",
+          "start": 6.06,
+          "end": 6.535
+        },
+        {
+          "text": "stamp",
+          "start": 6.535,
+          "end": 7.01
+        },
+        {
+          "text": "and",
+          "start": 7.01,
+          "end": 7.485
+        },
+        {
+          "text": "border.",
+          "start": 7.485,
+          "end": 7.96
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 8.02,
+      "end": 11.82,
+      "text": "History hides in the margins of ordinary paper.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "History",
+          "start": 8.02,
+          "end": 8.495
+        },
+        {
+          "text": "hides",
+          "start": 8.495,
+          "end": 8.97
+        },
+        {
+          "text": "in",
+          "start": 8.97,
+          "end": 9.445
+        },
+        {
+          "text": "the",
+          "start": 9.445,
+          "end": 9.92
+        },
+        {
+          "text": "margins",
+          "start": 9.92,
+          "end": 10.395
+        },
+        {
+          "text": "of",
+          "start": 10.395,
+          "end": 10.87
+        },
+        {
+          "text": "ordinary",
+          "start": 10.87,
+          "end": 11.345
+        },
+        {
+          "text": "paper.",
+          "start": 11.345,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

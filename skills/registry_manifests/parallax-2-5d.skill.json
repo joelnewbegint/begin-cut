@@ -1,0 +1,33 @@
+{
+  "id": "parallax-2-5d",
+  "name": "2.5D Parallax & Watercolour Animation",
+  "category": "animation_2_5d",
+  "version": "1.0.0",
+  "capabilities": [
+    "parallax_2_5d",
+    "watercolor",
+    "depth_layers",
+    "camera_motion",
+    "romantic_animation"
+  ],
+  "inputs": [
+    "images",
+    "prompt"
+  ],
+  "outputs": [
+    "mp4"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 88,
+  "fallback": "creative-director",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

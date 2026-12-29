@@ -1,0 +1,72 @@
+{
+  "title": "06-cinema-photo-montage",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 200.0,
+  "beats_detected": 30,
+  "typography_preset": "vintage-film-typography",
+  "handwriting": false,
+  "colour_preset": "warm_film_photography",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "Torn paper frames hold golden evenings.",
+      "concept": "poetic",
+      "visual_direction": "Scene 1: Atmospheric poetic visual composition using dream motif, smooth dolly_in, selective golden_particles overlay.",
+      "motif": "dream",
+      "effects": [
+        "golden_particles"
+      ],
+      "color_preset": "dark_poetic",
+      "camera": "dolly_in",
+      "transition": "cross_dissolve"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "Every photograph whispers yesterday.",
+      "concept": "memories",
+      "visual_direction": "Scene 2: Atmospheric memories visual composition using collage motif, smooth parallax_movement, selective dust, film_scratches overlay.",
+      "motif": "collage",
+      "effects": [
+        "dust",
+        "film_scratches"
+      ],
+      "color_preset": "vintage_tamil_cinema",
+      "camera": "parallax_movement",
+      "transition": "photo_flip"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 5.95,
+      "text": "Torn paper frames hold golden evenings.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 6.084,
+      "end_s": 9.75,
+      "text": "Every photograph whispers yesterday.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/06-cinema-photo-montage/06-cinema-photo-montage.mp4"
+}

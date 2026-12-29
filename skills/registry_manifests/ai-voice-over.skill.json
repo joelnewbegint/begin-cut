@@ -1,0 +1,44 @@
+{
+  "id": "ai-voice-over",
+  "name": "Multilingual AI Voice Over Studio",
+  "category": "voice_language",
+  "version": "1.0.0",
+  "capabilities": [
+    "voice_over",
+    "tamil_tts",
+    "multilingual_tts",
+    "tanglish_conversion",
+    "voice_director",
+    "dialogue",
+    "dubbing",
+    "lip_sync",
+    "subtitles"
+  ],
+  "inputs": [
+    "script",
+    "text"
+  ],
+  "outputs": [
+    "wav",
+    "mp3",
+    "srt",
+    "ass"
+  ],
+  "dependencies": [],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish",
+    "hi",
+    "te",
+    "ml",
+    "kn"
+  ],
+  "execution_mode": "hybrid_free_online_or_local",
+  "requires_gpu": false,
+  "priority": 93,
+  "fallback": "unicode-text-animation",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

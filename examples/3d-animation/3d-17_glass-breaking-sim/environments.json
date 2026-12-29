@@ -1,0 +1,30 @@
+{
+  "category": "tamil",
+  "lighting": "golden_hour",
+  "ground_color": [
+    92,
+    118,
+    66
+  ],
+  "props": [
+    "house_tiled_tamil",
+    "temple_gopuram",
+    "tree",
+    "paddy_field"
+  ],
+  "id": "tamil_village_morning",
+  "lighting_cfg": {
+    "key_dir": [
+      0.9,
+      0.42,
+      0.3
+    ],
+    "key_color": [
+      1.0,
+      0.78,
+      0.45
+    ],
+    "ambient": 0.26,
+    "bg": "#241712"
+  }
+}

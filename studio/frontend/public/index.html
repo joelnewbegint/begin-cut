@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BEGIN CUT STUDIO — One Skill. Every Story. Endless Creativity.</title>
+  <style>
+    :root {
+      --bg: #0a0a0d;
+      --bg-elev: #121218;
+      --bg-card: #17171f;
+      --border: #2a2a36;
+      --cream: #f3ece0;
+      --muted: #9c9589;
+      --gold: #f5c842;
+      --gold-dim: rgba(245, 200, 66, 0.16);
+      --danger: #ef4444;
+      --ok: #22c55e;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      background: var(--bg); color: var(--cream);
+      font-family: "Noto Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .app { display: grid; grid-template-columns: 256px 1fr; min-height: 100vh; }
+    .sidebar {
+      background: var(--bg-elev); border-right: 1px solid var(--border);
+      padding: 20px 14px; display: flex; flex-direction: column; gap: 6px;
+      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    }
+    .brand { padding: 4px 10px 16px; border-bottom: 1px solid var(--border); margin-bottom: 8px; }
+    .brand h1 { margin: 0; font-size: 20px; letter-spacing: 2px; color: var(--gold); }
+    .brand p { margin: 4px 0 0; font-size: 11px; color: var(--muted); }
+    .nav-group { font-size: 10px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); padding: 12px 10px 4px; }
+    .nav-btn {
+      width: 100%; text-align: left; background: transparent; border: 1px solid transparent;
+      color: var(--cream); padding: 9px 12px; border-radius: 10px; cursor: pointer;
+      font-size: 13px; display: flex; align-items: center; justify-content: space-between;
+      transition: all 0.16s ease;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.04); }
+    .nav-btn.active { background: var(--gold-dim); border-color: rgba(245,200,66,0.45); color: var(--gold); font-weight: 600; }
+    .badge { font-size: 10px; padding: 2px 7px; border-radius: 99px; background: #23232e; color: var(--muted); }
+    main { padding: 26px 32px 60px; overflow-x: hidden; }
+    .topbar {
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+      margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    .topbar h2 { margin: 0; font-size: 26px; font-weight: 700; }
+    .search-box {
+      display: flex; gap: 8px; align-items: center;
+    }
+    input, textarea, select {
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--cream);
+      border-radius: 10px; padding: 9px 13px; font-size: 13px; outline: none;
+    }
+    input:focus, textarea:focus, select:focus { border-color: var(--gold); }
+    .btn {
+      background: var(--gold); color: #111114; border: none; border-radius: 10px;
+      padding: 9px 16px; font-weight: 700; font-size: 13px; cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-ghost {
+      background: var(--bg-card); color: var(--cream); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 13px; font-size: 12px; cursor: pointer;
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .hero {
+      background: radial-gradient(circle at top right, rgba(245,200,66,0.16), transparent 55%), var(--bg-elev);
+      border: 1px solid var(--border); border-radius: 18px; padding: 28px; margin-bottom: 24px;
+    }
+    .hero h3 { margin: 0 0 8px; font-size: 22px; color: var(--gold); }
+    .hero p { margin: 0 0 18px; color: var(--muted); max-width: 720px; line-height: 1.55; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .card:hover { border-color: rgba(245,200,66,0.55); transform: translateY(-2px); }
+    .thumb-wrap { position: relative; aspect-ratio: 16/9; background: #050507; overflow: hidden; cursor: pointer; }
+    .thumb-wrap img, .thumb-wrap video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pill {
+      position: absolute; bottom: 8px; right: 8px; background: rgba(10,10,14,0.84);
+      color: var(--gold); font-size: 11px; padding: 3px 8px; border-radius: 6px; border: 1px solid rgba(245,200,66,0.35);
+    }
+    .card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+    .card-title { font-weight: 700; font-size: 15px; margin: 0; }
+    .meta { font-size: 11px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; }
+    .panel {
+      background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 18px;
+    }
+    .ba-slider {
+      position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 12px; background: #000;
+    }
+    .ba-slider video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ba-after { clip-path: inset(0 0 0 50%); }
+    .ba-range { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 4; }
+    .ba-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--gold); z-index: 3; pointer-events: none; }
+    .modal {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.84); display: none; align-items: center; justify-content: center; z-index: 50; padding: 20px;
+    }
+    .modal.open { display: flex; }
+    .modal-inner {
+      background: var(--bg-elev); border: 1px solid var(--gold); border-radius: 16px;
+      width: min(960px, 96vw); max-height: 92vh; overflow-y: auto; padding: 20px;
+    }
+    .progress-bar { height: 10px; background: #22222c; border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--gold); transition: width 0.2s ease; }
+    pre { background: #0d0d12; padding: 12px; border-radius: 10px; border: 1px solid var(--border); overflow-x: auto; font-size: 12px; color: #dcd4c4; }
+    .stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .stat { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .stat .num { font-size: 26px; font-weight: 800; color: var(--gold); }
+    .stat .lbl { font-size: 11px; color: var(--muted); }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: var(--gold); color: #111;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700; display: none; z-index: 90;
+    }
+    @media (max-width: 860px) {
+      .app { grid-template-columns: 1fr; }
+      .sidebar { position: static; height: auto; flex-direction: row; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <h1>BEGIN CUT</h1>
+      <p>One Skill. Every Story. Endless Creativity.</p>
+    </div>
+    <div class="nav-group">Workspace</div>
+    <button class="nav-btn active" data-view="welcome">Welcome &amp; Discover</button>
+    <button class="nav-btn" data-view="create">New Project / Create</button>
+    <button class="nav-btn" data-view="voice">AI Voice Over Studio <span class="badge" id="cnt-vp">30</span></button>
+    <button class="nav-btn" data-view="lyric">Lyric Video Studio <span class="badge">12</span></button>
+    <button class="nav-btn" data-view="chat">AI Director Chat</button>
+    <button class="nav-btn" data-view="projects">My Projects &amp; History <span class="badge" id="cnt-proj">0</span></button>
+    <button class="nav-btn" data-view="queue">Render Queue <span class="badge" id="cnt-jobs">0</span></button>
+    <div class="nav-group">Example Gallery</div>
+    <button class="nav-btn" data-view="examples">All Examples <span class="badge" id="cnt-ex">0</span></button>
+    <button class="nav-btn" data-view="styles">40 Visual Styles <span class="badge" id="cnt-st">40</span></button>
+    <button class="nav-btn" data-view="before-after">Before &amp; After <span class="badge" id="cnt-ba">0</span></button>
+    <button class="nav-btn" data-view="transitions">Transitions <span class="badge" id="cnt-tr">0</span></button>
+    <button class="nav-btn" data-view="effects">Visual Effects <span class="badge" id="cnt-fx">0</span></button>
+    <button class="nav-btn" data-view="typography">Typography &amp; Tamil <span class="badge" id="cnt-ty">0</span></button>
+    <button class="nav-btn" data-view="raw-clips">Raw Sample Clips <span class="badge" id="cnt-rc">0</span></button>
+    <button class="nav-btn" data-view="favorites">Favorites <span class="badge" id="cnt-fav">0</span></button>
+    <div class="nav-group">Editors &amp; System</div>
+    <button class="nav-btn" data-view="timeline">Timeline &amp; Subtitles</button>
+    <button class="nav-btn" data-view="settings">Hardware &amp; Settings</button>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <h2 id="view-title">Welcome to BEGIN CUT STUDIO</h2>
+      <div class="search-box">
+        <input id="global-search" type="search" placeholder="Search examples, Tamil, styles..." style="width:240px" />
+        <button class="btn" onclick="switchView('create')">+ Create Video</button>
+      </div>
+    </div>
+    <div id="view-root"></div>
+  </main>
+</div>
+
+<div class="modal" id="preview-modal" onclick="if(event.target===this) closeModal()">
+  <div class="modal-inner">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <strong id="modal-title" style="font-size:18px;color:var(--gold)"></strong>
+      <button class="btn-ghost" onclick="closeModal()">Close</button>
+    </div>
+    <video id="modal-video" controls autoplay loop style="width:100%;max-height:60vh;border-radius:10px;background:#000"></video>
+    <div id="modal-meta" style="margin-top:12px;font-size:13px;color:var(--muted)"></div>
+    <div id="modal-actions" class="actions" style="margin-top:12px"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let STATE = {
+  view: "welcome",
+  info: null,
+  styles: [],
+  gallery: { examples: [], raw_clips: [], before_after: [], transitions: [], effects: [], typography: [], favorites: [], trending: [] },
+  projects: [],
+  jobs: [],
+  search: "",
+  ws: null,
+};
+
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.display = "block";
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => { el.style.display = "none"; }, 2600);
+}
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+}
+
+async function fetchAll() {
+  const [info, styles, gallery, projects, jobs] = await Promise.all([
+    fetch("/api/info").then(r => r.json()),
+    fetch("/api/styles").then(r => r.json()),
+    fetch("/api/gallery").then(r => r.json()),
+    fetch("/api/projects").then(r => r.json()),
+    fetch("/api/jobs").then(r => r.json()),
+  ]);
+  STATE.info = info;
+  STATE.styles = styles.styles || [];
+  STATE.gallery = gallery;
+  STATE.projects = projects.projects || [];
+  STATE.jobs = jobs.jobs || [];
+
+  document.getElementById("cnt-ex").textContent = (gallery.examples || []).length;
+  document.getElementById("cnt-st").textContent = STATE.styles.length;
+  document.getElementById("cnt-ba").textContent = (gallery.before_after || []).length;
+  document.getElementById("cnt-tr").textContent = (gallery.transitions || []).length;
+  document.getElementById("cnt-fx").textContent = (gallery.effects || []).length;
+  document.getElementById("cnt-ty").textContent = (gallery.typography || []).length;
+  document.getElementById("cnt-rc").textContent = (gallery.raw_clips || []).length;
+  document.getElementById("cnt-fav").textContent = (gallery.favorites || []).length;
+  document.getElementById("cnt-proj").textContent = STATE.projects.length;
+  document.getElementById("cnt-jobs").textContent = STATE.jobs.length;
+  renderView();
+}
+
+function openVideo(title, src, extraHtml = "", actionsHtml = "") {
+  document.getElementById("modal-title").textContent = title;
+  const v = document.getElementById("modal-video");
+  v.src = src;
+  v.load();
+  document.getElementById("modal-meta").innerHTML = extraHtml;
+  document.getElementById("modal-actions").innerHTML = actionsHtml;
+  document.getElementById("preview-modal").classList.add("open");
+}
+
+function closeModal() {
+  const v = document.getElementById("modal-video");
+  v.pause();
+  v.src = "";
+  document.getElementById("preview-modal").classList.remove("open");
+}
+
+async function toggleFav(id, kind = "example") {
+  await fetch("/api/favorites", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ item_id: id, kind }) });
+  toast("Updated Favorites");
+  fetchAll();
+}
+
+async function remixExample(id) {
+  const title = prompt("New project title for remix:", `Remix of ${id}`);
+  if (title === null) return;
+  const res = await fetch("/api/remix", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ example_id: id, title }) }).then(r => r.json());
+  toast(`Remixed into ${res.id}`);
+  fetchAll();
+}
+
+function copyPrompt(txt) {
+  navigator.clipboard?.writeText(txt);
+  toast("Prompt copied!");
+}
+
+function exampleCard(e) {
+  const fav = (STATE.gallery.favorites || []).includes(e.id);
+  const src = `/media/${e.preview}`;
+  const thumb = `/media/${e.thumbnail}`;
+  return `
+    <div class="card">
+      <div class="thumb-wrap" onclick="openVideo('${esc(e.title)}','${src}','<b>${esc(e.style_id)}</b> · ${esc(e.resolution)} · ${e.duration}s · ${esc(e.difficulty)}<br>${esc(e.prompt)}')">
+        <img loading="lazy" src="${thumb}" alt="${esc(e.title)}" />
+        <span class="pill">${e.duration}s · ${esc(e.aspect)}</span>
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">${esc(e.title)}</h4>
+        <div class="meta"><span>${esc(e.category)}</span><span>${esc(e.language).toUpperCase()}</span><span>${esc(e.resolution)}</span><span>Local \$0</span></div>
+        <div class="actions">
+          <button class="btn" style="padding:6px 10px;font-size:12px" onclick="openVideo('${esc(e.title)}','${src}','${esc(e.prompt)}')">Play</button>
+          <button class="btn-ghost" onclick="remixExample('${esc(e.id)}')">Use Template</button>
+          <button class="btn-ghost" onclick="copyPrompt('${esc(e.prompt).replace(/'/g,"\\'")}')">Prompt</button>
+          <button class="btn-ghost" onclick="toggleFav('${esc(e.id)}','example')">${fav ? "★" : "☆"}</button>
+        </div>
+      </div>
+    </div>`;
+}
+
+function mediaCard(item, label) {
+  const src = `/media/${item.preview}`;
+  const thumb = `/media/${item.thumbnail}`;
+  return `
+    <div class="card">
+      <div class="thumb-wrap" onclick="openVideo('${esc(item.title || item.name)}','${src}','${esc(label)}')">
+        <img loading="lazy" src="${thumb}" alt="${esc(item.title || item.name)}" />
+        <span class="pill">${item.duration || 3}s</span>
+      </div>
+      <div class="card-body">
+        <h4 class="card-title">${esc(item.title || item.name)}</h4>
+        <div class="meta"><span>${esc(item.category || label)}</span>${item.aspect ? `<span>${esc(item.aspect)}</span>` : ""}</div>
+        <div class="actions">
+          <button class="btn-ghost" onclick="openVideo('${esc(item.title || item.name)}','${src}','${esc(item.sample_text || label)}')">Play Preview</button>
+          <a class="btn-ghost" style="text-decoration:none" href="${src}" download>Download</a>
+        </div>
+      </div>
+    </div>`;
+}
+
+function switchView(v) {
+  STATE.view = v;
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === v));
+  renderView();
+}
+
+function renderView() {
+  const root = document.getElementById("view-root");
+  const titleEl = document.getElementById("view-title");
+  const q = STATE.search.toLowerCase();
+  const filt = arr => !q ? arr : arr.filter(x => JSON.stringify(x).toLowerCase().includes(q));
+
+  if (STATE.view === "welcome") {
+    titleEl.textContent = "Welcome to BEGIN CUT STUDIO";
+    const g = STATE.gallery;
+    root.innerHTML = `
+      <div class="hero">
+        <h3>One Skill. Every Story. Endless Creativity.</h3>
+        <p>Local-first AI video creation &amp; editing studio by <b>Joel New Begin T</b>. Zero mandatory paid APIs. Tamil Unicode HarfBuzz shaping, paper collage, stickman 2-bone IK, 3D isometric scenes, 25 transitions, 20 visual effects, and FFprobe-verified MP4 export.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" onclick="switchView('create')">Create New Video</button>
+          <button class="btn-ghost" onclick="switchView('examples')">Browse Example Library</button>
+          <button class="btn-ghost" onclick="switchView('before-after')">Before &amp; After Gallery</button>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><div class="num">${(g.examples||[]).length}</div><div class="lbl">Example Videos</div></div>
+        <div class="stat"><div class="num">${STATE.styles.length}</div><div class="lbl">Visual Styles</div></div>
+        <div class="stat"><div class="num">${(g.raw_clips||[]).length}</div><div class="lbl">Raw Sample Clips</div></div>
+        <div class="stat"><div class="num">${(g.before_after||[]).length}</div><div class="lbl">Before / After Demos</div></div>
+        <div class="stat"><div class="num">${(g.transitions||[]).length}</div><div class="lbl">Transitions</div></div>
+        <div class="stat"><div class="num">${(g.effects||[]).length}</div><div class="lbl">Visual Effects</div></div>
+      </div>
+      <h3 style="margin:0 0 12px">Featured Examples</h3>
+      <div class="grid">${(g.examples||[]).slice(0,6).map(exampleCard).join("")}</div>`;
+    return;
+  }
+
+  if (STATE.view === "examples" || STATE.view === "favorites") {
+    const base = STATE.view === "favorites"
+      ? (STATE.gallery.examples||[]).filter(e => (STATE.gallery.favorites||[]).includes(e.id))
+      : (STATE.gallery.examples||[]);
+    const list = filt(base);
+    titleEl.textContent = STATE.view === "favorites" ? "Favorites" : `Example Video Library (${list.length})`;
+    root.innerHTML = list.length ? `<div class="grid">${list.map(exampleCard).join("")}</div>` : `<div class="panel">No items matched yet.</div>`;
+    return;
+  }
+
+  if (STATE.view === "styles") {
+    const list = filt(STATE.styles);
+    titleEl.textContent = `Visual Style Library (${list.length} styles)`;
+    root.innerHTML = `<div class="grid">${list.map(s => `
+      <div class="card">
+        <div class="thumb-wrap"><img loading="lazy" src="/media/styles/previews/${esc(s.id)}.webp" alt="${esc(s.name)}" /><span class="pill">#${s.num}</span></div>
+        <div class="card-body">
+          <h4 class="card-title">${esc(s.name)}</h4>
+          <div class="meta"><span>${esc(s.id)}</span><span>${esc(s.category)}</span><span>${esc(s.perf)}</span></div>
+          <div style="display:flex;gap:6px">${(s.palette||[]).map(c => `<span style="width:18px;height:18px;border-radius:4px;background:${c};border:1px solid #444"></span>`).join("")}</div>
+          <button class="btn-ghost" onclick="switchView('create');setTimeout(()=>{document.getElementById('cr-style').value='${esc(s.id)}';},50)">Use Style</button>
+        </div>
+      </div>`).join("")}</div>`;
+    return;
+  }
+
+  if (STATE.view === "before-after") {
+    const list = filt(STATE.gallery.before_after || []);
+    titleEl.textContent = `Before & After Editing Gallery (${list.length})`;
+    root.innerHTML = list.map((b, i) => `
+      <div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+          <strong style="font-size:16px">${esc(b.title)}</strong>
+          <span class="badge">${esc(b.effect)}</span>
+        </div>
+        <div class="grid" style="grid-template-columns:1.4fr 1fr">
+          <div class="ba-slider">
+            <video src="/media/${b.raw}" autoplay muted loop playsinline></video>
+            <video id="ba-a-${i}" class="ba-after" src="/media/${b.edited}" autoplay muted loop playsinline></video>
+            <div id="ba-l-${i}" class="ba-line"></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" oninput="document.getElementById('ba-a-${i}').style.clipPath='inset(0 0 0 '+this.value+'%)';document.getElementById('ba-l-${i}').style.left=this.value+'%';" />
+          </div>
+          <div>
+            <p style="font-size:13px;color:var(--muted);margin-top:0">Drag slider to compare RAW vs EDITED live, or play the synchronized side-by-side MP4.</p>
+            <div class="actions">
+              <button class="btn" onclick="openVideo('${esc(b.title)} (Side-by-Side)','/media/${b.preview}','Synchronized raw vs edited comparison')">Open Fullscreen</button>
+              <a class="btn-ghost" style="text-decoration:none" href="/media/${b.preview}" download>Download Compare MP4</a>
+            </div>
+          </div>
+        </div>
+      </div>`).join("");
+    return;
+  }
+
+  if (["transitions", "effects", "typography", "raw-clips"].includes(STATE.view)) {
+    const key = STATE.view.replace("-", "_");
+    const list = filt(STATE.gallery[key] || []);
+    titleEl.textContent = `${STATE.view.replace("-", " ").toUpperCase()} (${list.length})`;
+    root.innerHTML = `<div class="grid">${list.map(x => mediaCard(x, STATE.view)).join("")}</div>`;
+    return;
+  }
+
+  if (STATE.view === "create") {
+    titleEl.textContent = "Create New Video Project";
+    root.innerHTML = `
+      <div class="panel">
+        <label style="font-size:12px;color:var(--muted)">Prompt or Tamil/English Script</label>
+        <textarea id="cr-prompt" rows="4" style="width:100%;margin:6px 0 14px" placeholder="Create a 15-second Tamil thriller story with paper collage animation, rain, camera movement, and Tamil subtitles"></textarea>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+          <div><label style="font-size:12px;color:var(--muted)">Style</label><select id="cr-style" style="width:100%;margin-top:4px">${STATE.styles.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("")}</select></div>
+          <div><label style="font-size:12px;color:var(--muted)">Language</label><select id="cr-lang" style="width:100%;margin-top:4px"><option value="en">English</option><option value="ta">Tamil (தமிழ்)</option><option value="tanglish">Tanglish</option><option value="hi">Hindi</option></select></div>
+          <div><label style="font-size:12px;color:var(--muted)">Aspect</label><select id="cr-aspect" style="width:100%;margin-top:4px"><option value="16:9">16:9 YouTube</option><option value="9:16">9:16 Reel/Shorts</option><option value="1:1">1:1 Square</option><option value="4:5">4:5 Feed</option></select></div>
+          <div><label style="font-size:12px;color:var(--muted)">Duration (s)</label><input id="cr-dur" type="number" min="4" max="120" value="12" style="width:100%;margin-top:4px" /></div>
+          <div><label style="font-size:12px;color:var(--muted)">Mode</label><select id="cr-mode" style="width:100%;margin-top:4px"><option value="ECO">ECO (720p CPU-fast)</option><option value="BALANCED">BALANCED (1080p)</option><option value="CINEMATIC">CINEMATIC (High)</option></select></div>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px">
+          <button class="btn" onclick="submitRender()">Render MP4 Locally (\$0)</button>
+          <button class="btn-ghost" onclick="previewPlan()">Preview AI Director Plan</button>
+        </div>
+        <pre id="plan-out" style="display:none;margin-top:14px"></pre>
+      </div>`;
+    return;
+  }
+
+  if (STATE.view === "voice") {
+    titleEl.textContent = "AI Voice Over Studio (Multilingual)";
+    root.innerHTML = `<div class="panel"><div id="voice-root">Loading voice studio...</div></div>`;
+    Promise.all([
+      fetch("/api/voice/engines").then(r => r.json()),
+      fetch("/api/voice/presets").then(r => r.json()),
+      fetch("/api/voice/samples").then(r => r.json()),
+      fetch("/api/voice/characters").then(r => r.json()),
+    ]).then(([engines, presets, samples, chars]) => {
+      const pList = presets.presets || [];
+      const sMap = {};
+      (samples.preset_samples || []).forEach(s => { sMap[s.id] = `/media/voices/samples/${s.file.split('/').pop()}`; });
+      document.getElementById("voice-root").innerHTML = `
+        <h3 style="margin-top:0;color:var(--gold)">Generate Voice Over (₹0 Edge TTS Default)</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+          <input id="vs-text" style="flex:1;min-width:260px" placeholder="Type Tamil, English, Tanglish, Hindi, Telugu..." value="கடந்த இரவின் மர்மம். அந்த அறையில் ஒரு நிழல் நகர்ந்தது." />
+          <select id="vs-preset">${pList.map(p=>`<option value="${esc(p.id)}">${p.num}. ${esc(p.name)} (${p.language})</option>`).join("")}</select>
+          <button class="btn" onclick="speakNow()">Generate Audio</button>
+        </div>
+        <div id="vs-player" style="margin-bottom:16px"></div>
+        <div class="stats-row">
+          ${Object.entries(engines).map(([k,v])=>`<div class="stat"><div class="num" style="font-size:15px">${esc(k)}</div><div class="lbl">${v.available ? "AVAILABLE" : "OPTIONAL"} · ${v.is_paid ? "PAID (GATED)" : "FREE"}</div></div>`).join("")}
+        </div>
+        <h3>30 Cinematic Voice Presets (Sample Playback)</h3>
+        <div class="grid">${pList.map(p => `
+          <div class="card"><div class="card-body">
+            <h4 class="card-title">${p.num}. ${esc(p.name)}</h4>
+            <div class="meta"><span>${esc(p.language).toUpperCase()}</span><span>${esc(p.gender)}</span><span>${esc(p.rate)} / ${esc(p.pitch)}</span><span>${esc(p.emotion_mode)}</span></div>
+            ${sMap[p.id] ? `<audio controls preload="none" style="width:100%;height:34px" src="${sMap[p.id]}"></audio>` : `<span class="meta">Sample pending</span>`}
+          </div></div>`).join("")}</div>
+        <h3 style="margin-top:20px">Persistent Character Profiles</h3>
+        <pre>${esc(JSON.stringify(chars.characters, null, 2))}</pre>
+        ${(samples.examples || []).length ? `<h3 style="margin-top:20px">Voice-Synchronized Demo Videos</h3><div class="grid">${samples.examples.map(e => `<div class="card"><div class="card-body"><h4 class="card-title">${esc(e.id)}</h4><div class="meta"><span>${e.duration_s}s</span><span>${esc(e.voice_id)}</span><span>QA=${e.qa_passed}</span></div><button class="btn" onclick="openVideo('${esc(e.id)}','/media/output/rendered/${e.video.split('/').pop()}','Voice-synced MP4 · Authentic WordBoundary timestamps: ${e.authentic_timestamps}')">Watch Video</button></div></div>`).join("")}</div>` : ""}`;
+    });
+    return;
+  }
+
+  if (STATE.view === "lyric") {
+    titleEl.textContent = "Cinematic Lyric Video Studio (10-Engine Layer)";
+    root.innerHTML = `<div class="panel"><div id="lyric-root">Loading Lyric Video Studio...</div></div>`;
+    fetch("/api/lyric/overview").then(r => r.json()).then(d => {
+      const demos = (d.report?.demos || []);
+      const engs = Object.values(d.engines || {});
+      document.getElementById("lyric-root").innerHTML = `
+        <h3 style="margin-top:0;color:var(--gold)">10-Repository Engine Integration</h3>
+        <div class="stats-row">${engs.map(e => `<div class="stat"><div class="num" style="font-size:15px">${esc(e.engine)}</div><div class="lbl">${e.installed ? "ACTIVE" : (e.mode ? "SCAFFOLD" : "OPTIONAL")} · ${esc(e.version || e.license || "")}</div></div>`).join("")}</div>
+        <h3>Registered Reference Profiles (Pending Local MP4 Import)</h3>
+        <div class="grid">${(d.references||[]).map(r => `<div class="card"><div class="card-body"><h4 class="card-title">${esc(r.ref_id)}</h4><div class="meta"><span>${esc(r.status)}</span><span>confidence: ${r.confidence}</span></div><div style="font-size:11px;color:var(--muted);word-break:break-all">${esc(r.url || "")}</div></div></div>`).join("")}</div>
+        <h3 style="margin-top:20px">Lyric Demo Videos (${demos.length})</h3>
+        <div class="grid">${demos.map(m => `<div class="card"><div class="card-body"><h4 class="card-title">${esc(m.id)}</h4><div class="meta"><span>${esc(m.resolution || "")}</span><span>${m.duration_s || ""}s</span><span>BPM: ${m.bpm || "—"}</span></div><button class="btn" onclick="openVideo('${esc(m.id)}','/media/${esc(m.video)}','Lyric demo · LRC: ${esc(m.lrc || "")}')">Play Demo</button></div></div>`).join("")}</div>
+        ${d.report?.fullhd_9x16_test ? `<h3 style="margin-top:20px">9:16 Full HD Test (1080×1920)</h3><button class="btn" onclick="openVideo('9:16 Full HD Tamil Lyric Reel','/media/${esc(d.report.fullhd_9x16_test.video)}','1080x1920 Full HD Reels/Shorts')">Play 9:16 Full HD Reel</button>` : ""}
+        ${d.report?.combined_showcase ? `<button class="btn-ghost" style="margin-left:10px" onclick="openVideo('Combined 10-Engine Showcase','/media/${esc(d.report.combined_showcase.video)}','MoviePy 2.x multi-clip showcase')">Play Combined Showcase</button>` : ""}
+      `;
+    });
+    return;
+  }
+
+  if (STATE.view === "chat") {
+    titleEl.textContent = "AI Director Chat";
+    root.innerHTML = `
+      <div class="panel">
+        <p style="margin-top:0;color:var(--muted)">Describe your story in English, Tamil, or Tanglish to inspect the automatic workflow plan (modules, engine, cameras, color preset, transitions).</p>
+        <div style="display:flex;gap:8px">
+          <input id="chat-in" style="flex:1" placeholder="e.g. Create a Tamil mystery documentary with paper collage and rain" />
+          <button class="btn" onclick="runChatPlan()">Plan Workflow</button>
+        </div>
+        <pre id="chat-out" style="margin-top:14px;min-height:120px">Waiting for prompt...</pre>
+      </div>`;
+    return;
+  }
+
+  if (STATE.view === "projects") {
+    titleEl.textContent = `My Projects & History (${STATE.projects.length})`;
+    root.innerHTML = STATE.projects.length
+      ? `<div class="grid">${STATE.projects.map(p => `
+          <div class="card"><div class="card-body">
+            <h4 class="card-title">${esc(p.title)}</h4>
+            <div class="meta"><span>${esc(p.status)}</span><span>${esc(p.updated_at)}</span></div>
+            <div style="font-size:11px;color:var(--muted);word-break:break-all">${esc(p.path)}</div>
+          </div></div>`).join("")}</div>`
+      : `<div class="panel">No projects yet. Create one or remix an example!</div>`;
+    return;
+  }
+
+  if (STATE.view === "queue") {
+    titleEl.textContent = "Render Queue (Live WebSocket)";
+    root.innerHTML = STATE.jobs.length
+      ? STATE.jobs.map(j => `
+          <div class="panel">
+            <div style="display:flex;justify-content:space-between;margin-bottom:8px">
+              <strong>${esc(j.prompt).slice(0,70)}</strong>
+              <span class="badge">${esc(j.status)} · ${j.progress}%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:${j.progress}%"></div></div>
+            <div style="font-size:12px;color:var(--muted);margin-top:6px">${esc(j.message)}</div>
+            ${j.output_video ? `<div style="margin-top:10px"><button class="btn" onclick="openVideo('Rendered Video','${esc(j.output_video)}','Completed render')">Watch MP4</button></div>` : ""}
+          </div>`).join("")
+      : `<div class="panel">Queue is empty. Start a render from Create New Video.</div>`;
+    return;
+  }
+
+  if (STATE.view === "timeline") {
+    titleEl.textContent = "Non-Destructive Timeline & Subtitle Spec";
+    root.innerHTML = `<div class="panel"><p style="margin-top:0;color:var(--muted)">Every BEGIN CUT project saves an editable <code>timeline.json</code>, <code>storyboard.json</code>, <code>subtitles.srt</code>, <code>subtitles.ass</code>, and <code>subtitles.vtt</code> without modifying original footage.</p><pre>Color Presets: ${(STATE.info?.color_presets||[]).join(", ")}\nCamera Moves (19): ${(STATE.info?.camera_movements||[]).join(", ")}\nTransitions (25): ${(STATE.info?.transition_names||[]).join(", ")}</pre></div>`;
+    return;
+  }
+
+  if (STATE.view === "settings") {
+    titleEl.textContent = "Hardware & System Diagnostics";
+    root.innerHTML = `<div class="panel"><pre>${esc(JSON.stringify(STATE.info?.hardware || {}, null, 2))}</pre></div>
+      <div class="panel"><h4 style="margin-top:0">Engine Readiness</h4><pre>${esc(JSON.stringify(STATE.info?.dependencies?.engines || {}, null, 2))}</pre></div>`;
+    return;
+  }
+}
+
+async function previewPlan() {
+  const prompt = document.getElementById("cr-prompt").value;
+  if (!prompt.trim()) return toast("Enter a prompt first.");
+  const res = await fetch("/api/chat/plan", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ message: prompt }) }).then(r => r.json());
+  const out = document.getElementById("plan-out");
+  out.style.display = "block";
+  out.textContent = JSON.stringify(res.workflow, null, 2);
+}
+
+async function submitRender() {
+  const prompt = document.getElementById("cr-prompt").value;
+  if (!prompt.trim()) return toast("Enter a prompt first.");
+  const body = {
+    prompt,
+    style_id: document.getElementById("cr-style").value,
+    language: document.getElementById("cr-lang").value,
+    aspect: document.getElementById("cr-aspect").value,
+    duration: Number(document.getElementById("cr-dur").value || 12),
+    mode: document.getElementById("cr-mode").value,
+  };
+  await fetch("/api/render", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify(body) });
+  toast("Render queued!");
+  switchView("queue");
+  fetchAll();
+}
+
+async function speakNow() {
+  const text = document.getElementById("vs-text").value;
+  const preset_id = document.getElementById("vs-preset").value;
+  if (!text.trim()) return;
+  document.getElementById("vs-player").innerHTML = "Synthesizing...";
+  const res = await fetch("/api/voice/speak", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ text, preset_id }) }).then(r => r.json());
+  document.getElementById("vs-player").innerHTML = `<audio controls autoplay style="width:100%" src="${esc(res.url)}"></audio><div class="meta" style="margin-top:6px"><span>Engine: ${esc(res.engine)}</span><span>Voice: ${esc(res.voice_id)}</span><span>Duration: ${res.duration_s}s</span><span>Authentic Word Timestamps: ${res.timestamps_authentic} (${(res.words||[]).length} words)</span></div>`;
+  toast("Voice audio ready!");
+}
+
+async function runChatPlan() {
+  const message = document.getElementById("chat-in").value;
+  if (!message.trim()) return;
+  const res = await fetch("/api/chat/plan", { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify({ message }) }).then(r => r.json());
+  document.getElementById("chat-out").textContent = JSON.stringify(res, null, 2);
+}
+
+document.querySelectorAll(".nav-btn").forEach(btn => btn.addEventListener("click", () => switchView(btn.dataset.view)));
+document.getElementById("global-search").addEventListener("input", e => { STATE.search = e.target.value; renderView(); });
+
+function connectWS() {
+  try {
+    const proto = location.protocol === "https:" ? "wss" : "ws";
+    const ws = new WebSocket(`${proto}://${location.host}/ws/progress`);
+    ws.onmessage = () => fetchAll();
+    ws.onclose = () => setTimeout(connectWS, 3000);
+    STATE.ws = ws;
+  } catch (_) {}
+}
+
+fetchAll();
+connectWS();
+</script>
+</body>
+</html>

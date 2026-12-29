@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-12-29T15:29:28Z",
+  "demos": [
+    {
+      "id": "01-tamil-romantic",
+      "video": "examples/lyric-demos/01-tamil-romantic/01-tamil-romantic.mp4",
+      "gif": "examples/lyric-demos/01-tamil-romantic/01-tamil-romantic.gif",
+      "duration_s": 10.0,
+      "bpm": 123.0,
+      "resolution": "1280x720",
+      "lrc": "examples/lyric-demos/01-tamil-romantic/lyrics.lrc",
+      "qa_passed": true
+    },
+    {
+      "id": "02-emotional-heartbreak",
+      "video": "examples/lyric-demos/02-emotional-heartbreak/02-emotional-heartbreak.mp4",
+      "cached": true
+    },
+    {
+      "id": "03-golden-handwriting",
+      "video": "examples/lyric-demos/03-golden-handwriting/03-golden-handwriting.mp4",
+      "gif": "examples/lyric-demos/03-golden-handwriting/03-golden-handwriting.gif",
+      "duration_s": 11.0,
+      "bpm": 123.0,
+      "resolution": "1280x720",
+      "lrc": "examples/lyric-demos/03-golden-handwriting/lyrics.lrc",
+      "qa_passed": true
+    },
+    {
+      "id": "04-slowed-reverb",
+      "video": "examples/lyric-demos/04-slowed-reverb/04-slowed-reverb.mp4",
+      "cached": true
+    },
+    {
+      "id": "05-watercolour-animation",
+      "video": "examples/lyric-demos/05-watercolour-animation/05-watercolour-animation.mp4",
+      "gif": null,
+      "duration_s": 10.0,
+      "bpm": 123.0,
+      "resolution": "1280x720",
+      "lrc": "examples/lyric-demos/05-watercolour-animation/lyrics.lrc",
+      "qa_passed": true
+    },
+    {
+      "id": "06-cinema-photo-montage",
+      "video": "examples/lyric-demos/06-cinema-photo-montage/06-cinema-photo-montage.mp4",
+      "cached": true
+    },
+    {
+      "id": "07-rain-and-moonlight",
+      "video": "examples/lyric-demos/07-rain-and-moonlight/07-rain-and-moonlight.mp4",
+      "cached": true
+    },
+    {
+      "id": "08-3d-parallax-lyric",
+      "video": "examples/lyric-demos/08-3d-parallax-lyric/08-3d-parallax-lyric.mp4",
+      "cached": true
+    },
+    {
+      "id": "09-bilingual-tamil-english",
+      "video": "examples/lyric-demos/09-bilingual-tamil-english/09-bilingual-tamil-english.mp4",
+      "cached": true
+    },
+    {
+      "id": "10-wedding-lyrical",
+      "video": "examples/lyric-demos/10-wedding-lyrical/10-wedding-lyrical.mp4",
+      "cached": true
+    },
+    {
+      "id": "11-minimal-aesthetic",
+      "video": "examples/lyric-demos/11-minimal-aesthetic/11-minimal-aesthetic.mp4",
+      "cached": true
+    },
+    {
+      "id": "12-animated-storytelling",
+      "video": "examples/lyric-demos/12-animated-storytelling/12-animated-storytelling.mp4",
+      "cached": true
+    }
+  ],
+  "engine_tests": {
+    "remotion_scaffold": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/engine-scaffolds/BeginCutLyric.tsx",
+    "manim_scaffold": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/engine-scaffolds/begin_cut_scene.py",
+    "motion_canvas_scaffold": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/engine-scaffolds/beginCutScene.ts",
+    "opencv_motion": {
+      "samples": 16,
+      "motion_mean": 2.917,
+      "motion_max": 5.808
+    },
+    "scenedetect_shots": [],
+    "demucs_fallback_stems": {
+      "method": "ffmpeg_mid_side_fallback",
+      "quality_note": "Approximate stereo center extraction (install optional `demucs` for neural stem separation).",
+      "instrumental": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/stem_fallback_demo/instrumental_approx.wav",
+      "vocals": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/stem_fallback_demo/vocals_approx.wav"
+    }
+  },
+  "fullhd_9x16_test": {
+    "video": "examples/lyric-demos/13-reel-9x16-fullhd/tamil_lyric_reel_1080x1920.mp4",
+    "resolution": "1080x1920",
+    "duration_s": 8.0,
+    "qa_passed": true
+  },
+  "combined_showcase": {
+    "video": "examples/lyric-demos/combined_10_engine_showcase.mp4",
+    "size_bytes": 5370458
+  },
+  "local_ref_analyzer_test": {
+    "status": "analyzed_local_mp4",
+    "bpm": 166.7,
+    "palette": [
+      "#0E0C14",
+      "#673936",
+      "#C5A379",
+      "#F3DD3E",
+      "#E75256"
+    ],
+    "motion": 2.168
+  },
+  "ten_engines": {
+    "remotion": {
+      "engine": "remotion",
+      "repo": "https://github.com/remotion-dev/remotion.git",
+      "license": "Custom Remotion License (free for individuals/teams <=3)",
+      "node_available": true,
+      "installed": false,
+      "mode": "template_generator_and_optional_render"
+    },
+    "manim": {
+      "engine": "manim",
+      "repo": "https://github.com/ManimCommunity/manim.git",
+      "license": "MIT",
+      "installed": false,
+      "mode": "scene_script_generator_and_optional_cli"
+    },
+    "motion_canvas": {
+      "engine": "motion_canvas",
+      "repo": "https://github.com/motion-canvas/motion-canvas.git",
+      "license": "MIT",
+      "node_available": true,
+      "installed": false,
+      "mode": "scene_script_generator"
+    },
+    "librosa": {
+      "engine": "librosa",
+      "repo": "https://github.com/librosa/librosa.git",
+      "license": "ISC",
+      "installed": true,
+      "version": "1.0.1"
+    },
+    "whisperx": {
+      "engine": "whisperx",
+      "repo": "https://github.com/m-bain/whisperX.git",
+      "license": "BSD-2-Clause",
+      "installed": false,
+      "note": "Optional heavy GPU dependency (not auto-installed to protect 6GB VRAM/disk). Edge TTS WordBoundary or line-level alignment active."
+    },
+    "demucs": {
+      "engine": "demucs",
+      "repo": "https://github.com/facebookresearch/demucs.git",
+      "license": "MIT",
+      "installed": false,
+      "fallback": "ffmpeg_mid_side_fallback (active)",
+      "note": "Optional heavy PyTorch dependency (not auto-installed). Mid/side vocal/karaoke fallback works immediately at ₹0."
+    },
+    "scenedetect": {
+      "engine": "scenedetect",
+      "repo": "https://github.com/Breakthrough/PySceneDetect.git",
+      "license": "BSD-3-Clause",
+      "installed": true,
+      "version": "0.7.4"
+    },
+    "moviepy": {
+      "engine": "moviepy",
+      "repo": "https://github.com/Zulko/moviepy.git",
+      "license": "MIT",
+      "installed": true,
+      "version": "2.1.2"
+    },
+    "opencv": {
+      "engine": "opencv",
+      "repo": "https://github.com/opencv/opencv.git",
+      "license": "Apache-2.0",
+      "installed": true,
+      "version": "5.1.0"
+    },
+    "ffmpeg": {
+      "engine": "ffmpeg",
+      "repo": "https://github.com/FFmpeg/FFmpeg.git",
+      "license": "LGPL/GPL (CLI binary)",
+      "installed": true
+    }
+  },
+  "elapsed_s": 289.8
+}

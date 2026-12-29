@@ -1,0 +1,72 @@
+{
+  "title": "11-minimal-aesthetic",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 9.0,
+  "bpm": 198.8,
+  "beats_detected": 27,
+  "typography_preset": "minimal-lowercase-english",
+  "handwriting": false,
+  "colour_preset": "soft_pastel",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "quiet coffee. soft morning light.",
+      "concept": "hope",
+      "visual_direction": "Scene 1: Atmospheric hope visual composition using title_sequence motif, smooth crane_shot, selective light_rays, golden_particles overlay.",
+      "motif": "title_sequence",
+      "effects": [
+        "light_rays",
+        "golden_particles"
+      ],
+      "color_preset": "golden_hour",
+      "camera": "crane_shot",
+      "transition": "golden_light_sweep"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "just stay right here for a moment.",
+      "concept": "poetic",
+      "visual_direction": "Scene 2: Atmospheric poetic visual composition using dream motif, smooth dolly_in, selective golden_particles overlay.",
+      "motif": "dream",
+      "effects": [
+        "golden_particles"
+      ],
+      "color_preset": "dark_poetic",
+      "camera": "dolly_in",
+      "transition": "cross_dissolve"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 3.792,
+      "text": "quiet coffee. soft morning light.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 3.924,
+      "end_s": 8.75,
+      "text": "just stay right here for a moment.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/11-minimal-aesthetic/11-minimal-aesthetic.mp4"
+}

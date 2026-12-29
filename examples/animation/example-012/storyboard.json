@@ -1,0 +1,82 @@
+{
+  "title": "Hand-Drawn Cartoon Animation",
+  "language": "en",
+  "style": {
+    "id": "hand-drawn-animation",
+    "num": 8,
+    "name": "Hand-Drawn Animation",
+    "category": "animation",
+    "palette": [
+      "#FFFDF5",
+      "#27272A",
+      "#F97316",
+      "#0D9488"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "natural_daylight",
+    "bgm_style": "playful_bounce",
+    "camera": "pan",
+    "transition": "page_turn",
+    "lighting": "warm_paper",
+    "motif": "sketch",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Once upon a sunny hill stood a paper tree.",
+      "narration": "Once upon a sunny hill stood a paper tree.",
+      "duration": 3.333,
+      "motif": "sketch",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#FFFDF5",
+        "#27272A",
+        "#F97316",
+        "#0D9488"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Two curious friends followed the melody.",
+      "narration": "Two curious friends followed the melody.",
+      "duration": 3.333,
+      "motif": "sketch",
+      "camera": "pan",
+      "transition_in": "page_turn",
+      "palette": [
+        "#FFFDF5",
+        "#27272A",
+        "#F97316",
+        "#0D9488"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Laughter echoed across the painted sky.",
+      "narration": "Laughter echoed across the painted sky.",
+      "duration": 3.334,
+      "motif": "sketch",
+      "camera": "push_in",
+      "transition_in": "page_turn",
+      "palette": [
+        "#FFFDF5",
+        "#27272A",
+        "#F97316",
+        "#0D9488"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

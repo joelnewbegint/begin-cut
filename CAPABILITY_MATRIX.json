@@ -1,0 +1,381 @@
+{
+  "generated_at": "2026-12-29T17:47:56Z",
+  "skill_matrix": {
+    "total_skills": 15,
+    "active_skills": 14,
+    "families": [
+      "story_creative",
+      "video_editing",
+      "animation_2d",
+      "animation_2_5d",
+      "animation_3d",
+      "documentary_collage",
+      "motion_graphics",
+      "voice_language",
+      "music_audio",
+      "lyrics",
+      "visual_effects",
+      "asset_generation",
+      "social_export"
+    ],
+    "capabilities": {
+      "2d_animation": [
+        "stickman-2d-animation"
+      ],
+      "3d_animation": [
+        "begin-cut-3d-studio"
+      ],
+      "3d_environment": [
+        "begin-cut-3d-studio"
+      ],
+      "3d_product": [
+        "begin-cut-3d-studio"
+      ],
+      "3d_typography": [
+        "begin-cut-3d-studio"
+      ],
+      "ai_3d_generation": [
+        "begin-3d-ai-optional"
+      ],
+      "animated_maps": [
+        "documentary-collage"
+      ],
+      "aspect_reframe": [
+        "raw-video-editor"
+      ],
+      "audio_fx": [
+        "music-beat-sync"
+      ],
+      "audio_normalization": [
+        "music-beat-sync"
+      ],
+      "audio_sync": [
+        "music-beat-sync"
+      ],
+      "beat_detection": [
+        "music-beat-sync"
+      ],
+      "blender_export": [
+        "begin-cut-3d-studio"
+      ],
+      "bokeh": [
+        "visual-effects-suite"
+      ],
+      "bpm_analysis": [
+        "music-beat-sync"
+      ],
+      "camera_motion": [
+        "parallax-2-5d"
+      ],
+      "cartoon": [
+        "stickman-2d-animation"
+      ],
+      "character_animation": [
+        "stickman-2d-animation"
+      ],
+      "character_profiles": [
+        "procedural-asset-gen"
+      ],
+      "character_rigging": [
+        "begin-cut-3d-studio"
+      ],
+      "color_grading": [
+        "raw-video-editor",
+        "visual-effects-suite"
+      ],
+      "comedy": [
+        "stickman-2d-animation"
+      ],
+      "compositing": [
+        "visual-effects-suite"
+      ],
+      "crime_investigation": [
+        "documentary-collage"
+      ],
+      "data_visualization": [
+        "motion-graphics-studio"
+      ],
+      "depth_layers": [
+        "parallax-2-5d"
+      ],
+      "dialogue": [
+        "ai-voice-over"
+      ],
+      "documentary": [
+        "documentary-collage"
+      ],
+      "dubbing": [
+        "ai-voice-over"
+      ],
+      "educational_explainer": [
+        "motion-graphics-studio"
+      ],
+      "emotional_analysis": [
+        "creative-director"
+      ],
+      "evidence_board": [
+        "documentary-collage"
+      ],
+      "external_3d_ai": [
+        "begin-3d-ai-optional"
+      ],
+      "film_grain": [
+        "visual-effects-suite"
+      ],
+      "fog": [
+        "visual-effects-suite"
+      ],
+      "footage_edit": [
+        "raw-video-editor"
+      ],
+      "golden_text_animation": [
+        "tamil-lyric-animation"
+      ],
+      "handwriting_reveal": [
+        "tamil-lyric-animation"
+      ],
+      "historical": [
+        "documentary-collage"
+      ],
+      "infographics": [
+        "motion-graphics-studio"
+      ],
+      "instagram_reel": [
+        "social-export-qa"
+      ],
+      "isometric_3d": [
+        "begin-cut-3d-studio"
+      ],
+      "karaoke": [
+        "tamil-lyric-animation"
+      ],
+      "kinetic_typography": [
+        "motion-graphics-studio"
+      ],
+      "light_leak": [
+        "visual-effects-suite"
+      ],
+      "lip_sync": [
+        "ai-voice-over"
+      ],
+      "logo_reveal": [
+        "motion-graphics-studio"
+      ],
+      "lyric_synchronization": [
+        "tamil-lyric-animation"
+      ],
+      "mp4_export": [
+        "social-export-qa"
+      ],
+      "multilingual_tts": [
+        "ai-voice-over"
+      ],
+      "newspaper_collage": [
+        "documentary-collage"
+      ],
+      "paper_collage": [
+        "documentary-collage"
+      ],
+      "parallax_2_5d": [
+        "parallax-2-5d"
+      ],
+      "particles": [
+        "visual-effects-suite"
+      ],
+      "physics_simulation": [
+        "begin-cut-3d-studio"
+      ],
+      "procedural_3d": [
+        "begin-cut-3d-studio"
+      ],
+      "procedural_backgrounds": [
+        "procedural-asset-gen"
+      ],
+      "product_ad": [
+        "motion-graphics-studio"
+      ],
+      "qa_validation": [
+        "social-export-qa"
+      ],
+      "rain": [
+        "visual-effects-suite"
+      ],
+      "reference_analysis": [
+        "tamil-lyric-animation"
+      ],
+      "romantic_animation": [
+        "parallax-2-5d"
+      ],
+      "scene_detection": [
+        "raw-video-editor"
+      ],
+      "scriptwriting": [
+        "creative-director"
+      ],
+      "shot_planning": [
+        "creative-director"
+      ],
+      "smart_trim": [
+        "raw-video-editor"
+      ],
+      "sound_design": [
+        "music-beat-sync"
+      ],
+      "stabilization": [
+        "raw-video-editor"
+      ],
+      "stem_fallback": [
+        "music-beat-sync"
+      ],
+      "stickman": [
+        "stickman-2d-animation"
+      ],
+      "story_generation": [
+        "creative-director"
+      ],
+      "storyboard": [
+        "creative-director"
+      ],
+      "subtitles": [
+        "ai-voice-over",
+        "unicode-text-animation"
+      ],
+      "tamil_tts": [
+        "ai-voice-over"
+      ],
+      "tamil_typography": [
+        "tamil-lyric-animation",
+        "unicode-text-animation"
+      ],
+      "tanglish_conversion": [
+        "ai-voice-over"
+      ],
+      "texture_generation": [
+        "procedural-asset-gen"
+      ],
+      "threejs_preview": [
+        "begin-cut-3d-studio"
+      ],
+      "thumbnail_generation": [
+        "procedural-asset-gen"
+      ],
+      "transitions": [
+        "raw-video-editor"
+      ],
+      "ui_demo": [
+        "motion-graphics-studio"
+      ],
+      "unicode_shaping": [
+        "unicode-text-animation"
+      ],
+      "video_editing": [
+        "raw-video-editor"
+      ],
+      "voice_director": [
+        "ai-voice-over"
+      ],
+      "voice_over": [
+        "ai-voice-over"
+      ],
+      "watercolor": [
+        "parallax-2-5d"
+      ],
+      "whatsapp_status": [
+        "social-export-qa"
+      ],
+      "youtube_landscape": [
+        "social-export-qa"
+      ],
+      "youtube_shorts": [
+        "social-export-qa"
+      ]
+    },
+    "invalid_manifests": []
+  },
+  "engines_probed": {
+    "ffmpeg": {
+      "available": true,
+      "role": "Encoding/decoding/audio/compositing"
+    },
+    "ffprobe": {
+      "available": true,
+      "role": "Media QA & inspection"
+    },
+    "opencv": {
+      "available": true,
+      "role": "Tracking/image processing/video analysis"
+    },
+    "moviepy": {
+      "available": true,
+      "role": "Python clip editing & compositing"
+    },
+    "pyscenedetect": {
+      "available": true,
+      "role": "Automatic shot boundary detection"
+    },
+    "librosa": {
+      "available": true,
+      "role": "Beat/BPM/onset music analysis"
+    },
+    "edge_tts": {
+      "available": true,
+      "role": "Free online multilingual neural TTS"
+    },
+    "threejs": {
+      "available": true,
+      "role": "Interactive WebGL HTML 3D previews"
+    },
+    "remotion": {
+      "available": true,
+      "role": "Scaffold generator (React deps optional)"
+    },
+    "motion_canvas": {
+      "available": true,
+      "role": "Scaffold generator (TS deps optional)"
+    },
+    "manim": {
+      "available": false,
+      "role": "Mathematical/educational vector animation"
+    },
+    "blender": {
+      "available": false,
+      "role": "Primary offline 3D engine (optional install)"
+    },
+    "whisperx": {
+      "available": false,
+      "role": "Neural transcription & forced alignment"
+    },
+    "demucs": {
+      "available": false,
+      "role": "Neural vocal/instrumental separation"
+    },
+    "indic_parler": {
+      "available": false,
+      "role": "Local Indian-language neural TTS"
+    },
+    "comfyui": {
+      "available": false,
+      "role": "Optional external local diffusion server"
+    },
+    "ollama": {
+      "available": false,
+      "role": "Optional local LLM planner"
+    },
+    "kdenlive": {
+      "available": false,
+      "role": "Optional desktop timeline editor"
+    }
+  },
+  "engine_counts": {
+    "total_entries": 18,
+    "available_locally": 10,
+    "optional_not_installed": 8
+  },
+  "studio_3d_counts": {
+    "styles": 40,
+    "characters": 4,
+    "environments": 10,
+    "lighting_presets": 19,
+    "body_actions": 15
+  }
+}

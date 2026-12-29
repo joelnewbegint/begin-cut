@@ -1,0 +1,3 @@
+One prompt triggers intent detection.
+Modular engines render scenes in sequence.
+Automated QA verifies every exported frame.

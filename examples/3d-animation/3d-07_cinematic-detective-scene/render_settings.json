@@ -1,0 +1,31 @@
+{
+  "mode": "ECO",
+  "resolution": [
+    854,
+    480
+  ],
+  "fps": 24,
+  "blender": {
+    "engine": "blender",
+    "available": false,
+    "path": null,
+    "version": null,
+    "mcp_optional": true,
+    "fallback": "python_software_3d",
+    "install_hint": "sudo apt install blender  # or download Blender 4.5 LTS from blender.org",
+    "mcp": {
+      "name": "blender-mcp",
+      "optional": true,
+      "installed": false,
+      "repo": "https://github.com/ahujasid/blender-mcp.git",
+      "note": "Optional MCP bridge — only activate after user installs Blender + blender-mcp."
+    }
+  },
+  "threejs": {
+    "engine": "threejs",
+    "available": true,
+    "node_path": "/home/erjoel/.local/bin/node",
+    "mode": "interactive_html_preview_generator",
+    "note": "Exports standalone Three.js ES-module interactive HTML scenes with OrbitControls, PBR lighting & camera rigs."
+  }
+}

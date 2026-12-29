@@ -1,0 +1,82 @@
+{
+  "title": "Low-Poly 3D Animation",
+  "language": "en",
+  "style": {
+    "id": "low-poly-3d",
+    "num": 12,
+    "name": "Low-Poly 3D",
+    "category": "3d",
+    "palette": [
+      "#141E30",
+      "#22D3EE",
+      "#F59E0B",
+      "#E2E8F0"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal",
+    "camera": "crane_shot",
+    "transition": "3d_rotation",
+    "lighting": "faceted_sun",
+    "motif": "lowpoly_3d",
+    "engines": [
+      "threejs",
+      "python_procedural"
+    ],
+    "perf": "moderate"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Crisp geometry meets bold cinematic color.",
+      "narration": "Crisp geometry meets bold cinematic color.",
+      "duration": 3.333,
+      "motif": "lowpoly_3d",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#141E30",
+        "#22D3EE",
+        "#F59E0B",
+        "#E2E8F0"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Digital towers rise on a rotating plinth.",
+      "narration": "Digital towers rise on a rotating plinth.",
+      "duration": 3.333,
+      "motif": "lowpoly_3d",
+      "camera": "pan",
+      "transition_in": "3d_rotation",
+      "palette": [
+        "#141E30",
+        "#22D3EE",
+        "#F59E0B",
+        "#E2E8F0"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Form and motion in minimal balance.",
+      "narration": "Form and motion in minimal balance.",
+      "duration": 3.334,
+      "motif": "lowpoly_3d",
+      "camera": "push_in",
+      "transition_in": "3d_rotation",
+      "palette": [
+        "#141E30",
+        "#22D3EE",
+        "#F59E0B",
+        "#E2E8F0"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

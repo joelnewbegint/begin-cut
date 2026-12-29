@@ -1,0 +1,17 @@
+{
+  "name": "begin-cut",
+  "version": "1.0.0",
+  "description": "One Skill. Every Story. Endless Creativity. Unified AI video creation and editing master skill.",
+  "author": "Joel New Begin T",
+  "license": "MIT",
+  "scripts": {
+    "doctor": "python3 begin_cut.py doctor",
+    "styles": "python3 begin_cut.py styles",
+    "studio": "python3 begin_cut.py studio",
+    "test": "pytest -q"
+  },
+  "optionalDependencies": {
+    "three": "^0.170.0",
+    "playwright-core": "^1.50.0"
+  }
+}

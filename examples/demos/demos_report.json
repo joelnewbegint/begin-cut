@@ -1,0 +1,43 @@
+{
+  "elapsed_s": 70.9,
+  "demos": [
+    {
+      "id": "demo-01-tamil-mystery-doc",
+      "video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-01-tamil-mystery-doc.mp4",
+      "qa_passed": true,
+      "skipped": true
+    },
+    {
+      "id": "demo-02-paper-collage",
+      "video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-02-paper-collage.mp4",
+      "qa_passed": true,
+      "skipped": true
+    },
+    {
+      "id": "demo-03-stickman-comedy",
+      "video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-03-stickman-comedy.mp4",
+      "qa_passed": true,
+      "elapsed_s": 40.63,
+      "size_bytes": 1156433
+    },
+    {
+      "id": "demo-04-3d-iso-investigation",
+      "video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-04-3d-iso-investigation.mp4",
+      "qa_passed": true,
+      "skipped": true
+    },
+    {
+      "id": "demo-05-tamil-typography",
+      "video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-05-tamil-typography.mp4",
+      "qa_passed": true,
+      "skipped": true
+    },
+    {
+      "id": "demo-06-editing",
+      "source_preserved": true,
+      "edited_vertical": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-06-edited-footage.mp4",
+      "compare_video": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/demos/demo-06-before-after.mp4",
+      "qa_passed": true
+    }
+  ]
+}

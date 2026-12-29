@@ -1,0 +1,212 @@
+{
+  "id": "tl-example-018",
+  "title": "Historical Timeline",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "historical-storytelling",
+  "color_preset": "vintage_film",
+  "language": "en",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "1920: Silent reels flickered in crowded ha",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "timeline",
+        "narration": "1920: Silent reels flickered in crowded halls.",
+        "palette": [
+          "#241A12",
+          "#EADAB8",
+          "#C8963E",
+          "#8B2635"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "1985: Digital nonlinear editing changed ci",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "ink_spread"
+      },
+      "metadata": {
+        "motif": "timeline",
+        "narration": "1985: Digital nonlinear editing changed cinema.",
+        "palette": [
+          "#241A12",
+          "#EADAB8",
+          "#C8963E",
+          "#8B2635"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "2026: One skill directs every frame locall",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "ink_spread"
+      },
+      "metadata": {
+        "motif": "timeline",
+        "narration": "2026: One skill directs every frame locally.",
+        "palette": [
+          "#241A12",
+          "#EADAB8",
+          "#C8963E",
+          "#8B2635"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.29,
+      "text": "1920: Silent reels flickered in crowded halls.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "1920:",
+          "start": 0.3,
+          "end": 0.87
+        },
+        {
+          "text": "Silent",
+          "start": 0.87,
+          "end": 1.44
+        },
+        {
+          "text": "reels",
+          "start": 1.44,
+          "end": 2.01
+        },
+        {
+          "text": "flickered",
+          "start": 2.01,
+          "end": 2.58
+        },
+        {
+          "text": "in",
+          "start": 2.58,
+          "end": 3.15
+        },
+        {
+          "text": "crowded",
+          "start": 3.15,
+          "end": 3.72
+        },
+        {
+          "text": "halls.",
+          "start": 3.72,
+          "end": 4.29
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.35,
+      "end": 7.77,
+      "text": "1985: Digital nonlinear editing changed cinema.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "1985:",
+          "start": 4.35,
+          "end": 4.92
+        },
+        {
+          "text": "Digital",
+          "start": 4.92,
+          "end": 5.49
+        },
+        {
+          "text": "nonlinear",
+          "start": 5.49,
+          "end": 6.06
+        },
+        {
+          "text": "editing",
+          "start": 6.06,
+          "end": 6.63
+        },
+        {
+          "text": "changed",
+          "start": 6.63,
+          "end": 7.2
+        },
+        {
+          "text": "cinema.",
+          "start": 7.2,
+          "end": 7.77
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.83,
+      "end": 11.82,
+      "text": "2026: One skill directs every frame locally.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "2026:",
+          "start": 7.83,
+          "end": 8.4
+        },
+        {
+          "text": "One",
+          "start": 8.4,
+          "end": 8.97
+        },
+        {
+          "text": "skill",
+          "start": 8.97,
+          "end": 9.54
+        },
+        {
+          "text": "directs",
+          "start": 9.54,
+          "end": 10.11
+        },
+        {
+          "text": "every",
+          "start": 10.11,
+          "end": 10.68
+        },
+        {
+          "text": "frame",
+          "start": 10.68,
+          "end": 11.25
+        },
+        {
+          "text": "locally.",
+          "start": 11.25,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

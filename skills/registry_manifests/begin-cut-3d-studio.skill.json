@@ -1,0 +1,44 @@
+{
+  "id": "begin-cut-3d-studio",
+  "name": "BEGIN CUT 3D Studio",
+  "category": "animation_3d",
+  "version": "1.0.0",
+  "capabilities": [
+    "3d_animation",
+    "isometric_3d",
+    "procedural_3d",
+    "character_rigging",
+    "physics_simulation",
+    "3d_product",
+    "3d_environment",
+    "3d_typography",
+    "blender_export",
+    "threejs_preview"
+  ],
+  "inputs": [
+    "prompt",
+    "mesh",
+    "reference"
+  ],
+  "outputs": [
+    "mp4",
+    "obj",
+    "blend_script",
+    "threejs_html"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 90,
+  "fallback": "parallax-2-5d",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

@@ -1,0 +1,30 @@
+{
+  "primary_mesh": "domino",
+  "obj_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-16_rigid-body-domino/assets/domino.obj",
+  "mesh_validation": {
+    "valid": true,
+    "issues": [],
+    "vertex_count": 8,
+    "face_count": 12,
+    "duplicate_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "bbox_min": [
+      -0.25,
+      0.0,
+      -0.08
+    ],
+    "bbox_max": [
+      0.25,
+      1.7,
+      0.08
+    ],
+    "dimensions": [
+      0.5,
+      1.7,
+      0.16
+    ]
+  },
+  "blender_script": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-16_rigid-body-domino/scene_blender.py",
+  "threejs_preview": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-16_rigid-body-domino/preview_threejs.html"
+}

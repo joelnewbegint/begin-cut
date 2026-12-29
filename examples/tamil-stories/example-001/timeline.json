@@ -1,0 +1,207 @@
+{
+  "id": "tl-example-001",
+  "title": "Tamil Psychological Thriller",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "dark-psychological-thriller",
+  "color_preset": "cool_thriller",
+  "language": "ta",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "இரவு மணி பன்னிரண்டு. அந்த அறையில் ஒரு நிழல",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "thriller",
+        "narration": "இரவு மணி பன்னிரண்டு. அந்த அறையில் ஒரு நிழல் நகர்ந்தது.",
+        "palette": [
+          "#090B10",
+          "#94A3B8",
+          "#E11D48",
+          "#F5C842"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "பழைய கடிதத்தில் இருந்த பெயர் யாரையும் அதிர",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "thriller",
+        "narration": "பழைய கடிதத்தில் இருந்த பெயர் யாரையும் அதிர்ச்சிக்குள்ளாக்கியது.",
+        "palette": [
+          "#090B10",
+          "#94A3B8",
+          "#E11D48",
+          "#F5C842"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "கதவு திறந்தபோது உண்மை வெளிச்சத்துக்கு வந்த",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "thriller",
+        "narration": "கதவு திறந்தபோது உண்மை வெளிச்சத்துக்கு வந்தது.",
+        "palette": [
+          "#090B10",
+          "#94A3B8",
+          "#E11D48",
+          "#F5C842"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 5.1,
+      "text": "இரவு மணி பன்னிரண்டு. அந்த அறையில் ஒரு நிழல் நகர்ந்தது.",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "இரவு",
+          "start": 0.3,
+          "end": 0.9
+        },
+        {
+          "text": "மணி",
+          "start": 0.9,
+          "end": 1.5
+        },
+        {
+          "text": "பன்னிரண்டு.",
+          "start": 1.5,
+          "end": 2.1
+        },
+        {
+          "text": "அந்த",
+          "start": 2.1,
+          "end": 2.7
+        },
+        {
+          "text": "அறையில்",
+          "start": 2.7,
+          "end": 3.3
+        },
+        {
+          "text": "ஒரு",
+          "start": 3.3,
+          "end": 3.9
+        },
+        {
+          "text": "நிழல்",
+          "start": 3.9,
+          "end": 4.5
+        },
+        {
+          "text": "நகர்ந்தது.",
+          "start": 4.5,
+          "end": 5.1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 5.16,
+      "end": 8.76,
+      "text": "பழைய கடிதத்தில் இருந்த பெயர் யாரையும் அதிர்ச்சிக்குள்ளாக்கியது.",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "பழைய",
+          "start": 5.16,
+          "end": 5.76
+        },
+        {
+          "text": "கடிதத்தில்",
+          "start": 5.76,
+          "end": 6.36
+        },
+        {
+          "text": "இருந்த",
+          "start": 6.36,
+          "end": 6.96
+        },
+        {
+          "text": "பெயர்",
+          "start": 6.96,
+          "end": 7.56
+        },
+        {
+          "text": "யாரையும்",
+          "start": 7.56,
+          "end": 8.16
+        },
+        {
+          "text": "அதிர்ச்சிக்குள்ளாக்கியது.",
+          "start": 8.16,
+          "end": 8.76
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 8.82,
+      "end": 11.82,
+      "text": "கதவு திறந்தபோது உண்மை வெளிச்சத்துக்கு வந்தது.",
+      "lang": "ta",
+      "words": [
+        {
+          "text": "கதவு",
+          "start": 8.82,
+          "end": 9.42
+        },
+        {
+          "text": "திறந்தபோது",
+          "start": 9.42,
+          "end": 10.02
+        },
+        {
+          "text": "உண்மை",
+          "start": 10.02,
+          "end": 10.62
+        },
+        {
+          "text": "வெளிச்சத்துக்கு",
+          "start": 10.62,
+          "end": 11.22
+        },
+        {
+          "text": "வந்தது.",
+          "start": 11.22,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

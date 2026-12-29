@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.25,
+      "end": 5.432,
+      "text": "Every memory blooms in gentle colour.",
+      "lang": "ta"
+    },
+    {
+      "index": 2,
+      "start": 5.433,
+      "end": 9.75,
+      "text": "Watercolour skies drift into tomorrow.",
+      "lang": "ta"
+    }
+  ]
+}

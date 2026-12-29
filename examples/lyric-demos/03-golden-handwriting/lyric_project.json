@@ -1,0 +1,72 @@
+{
+  "title": "03-golden-handwriting",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 11.0,
+  "bpm": 123.0,
+  "beats_detected": 22,
+  "typography_preset": "floating-tamil-calligraphy",
+  "handwriting": true,
+  "colour_preset": "moonlight_romance",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "மழை நின்ற பின்னும் உன் நினைவு நனைகிறது.",
+      "concept": "rain",
+      "visual_direction": "Scene 1: Atmospheric rain visual composition using railway_mystery motif, smooth slow_push_in, selective rain overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "rain"
+      ],
+      "color_preset": "rainy_night",
+      "camera": "slow_push_in",
+      "transition": "rain_glass_transition"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "காலம் கடந்தாலும் அன்பு என்றும் நிலைக்கும்.",
+      "concept": "love",
+      "visual_direction": "Scene 2: Atmospheric love visual composition using dream motif, smooth dolly_in, selective golden_particles, bokeh overlay.",
+      "motif": "dream",
+      "effects": [
+        "golden_particles",
+        "bokeh"
+      ],
+      "color_preset": "golden_romantic",
+      "camera": "dolly_in",
+      "transition": "cross_dissolve"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 5.977,
+      "text": "மழை நின்ற பின்னும் உன் நினைவு நனைகிறது.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 6.107,
+      "end_s": 10.75,
+      "text": "காலம் கடந்தாலும் அன்பு என்றும் நிலைக்கும்.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/thumbnail.webp",
+  "gif": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/03-golden-handwriting.gif",
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/03-golden-handwriting/03-golden-handwriting.mp4"
+}

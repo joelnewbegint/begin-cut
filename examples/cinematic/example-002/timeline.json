@@ -1,0 +1,222 @@
+{
+  "id": "tl-example-002",
+  "title": "Historical Crime Investigation",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "crime-investigation",
+  "color_preset": "dark_crime",
+  "language": "en",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Case file 1947 reopened after seventy year",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "crime_board",
+        "narration": "Case file 1947 reopened after seventy years.",
+        "palette": [
+          "#0B1018",
+          "#CBD5E1",
+          "#EF4444",
+          "#F5C842"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Three clues linked a quiet harbor to the v",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "glitch"
+      },
+      "metadata": {
+        "motif": "crime_board",
+        "narration": "Three clues linked a quiet harbor to the vault.",
+        "palette": [
+          "#0B1018",
+          "#CBD5E1",
+          "#EF4444",
+          "#F5C842"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "One torn ledger exposed the mastermind.",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "glitch"
+      },
+      "metadata": {
+        "motif": "crime_board",
+        "narration": "One torn ledger exposed the mastermind.",
+        "palette": [
+          "#0B1018",
+          "#CBD5E1",
+          "#EF4444",
+          "#F5C842"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.927,
+      "text": "Case file 1947 reopened after seventy years.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Case",
+          "start": 0.3,
+          "end": 0.818
+        },
+        {
+          "text": "file",
+          "start": 0.818,
+          "end": 1.336
+        },
+        {
+          "text": "1947",
+          "start": 1.336,
+          "end": 1.855
+        },
+        {
+          "text": "reopened",
+          "start": 1.855,
+          "end": 2.373
+        },
+        {
+          "text": "after",
+          "start": 2.373,
+          "end": 2.891
+        },
+        {
+          "text": "seventy",
+          "start": 2.891,
+          "end": 3.409
+        },
+        {
+          "text": "years.",
+          "start": 3.409,
+          "end": 3.927
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.987,
+      "end": 8.651,
+      "text": "Three clues linked a quiet harbor to the vault.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Three",
+          "start": 3.987,
+          "end": 4.505
+        },
+        {
+          "text": "clues",
+          "start": 4.505,
+          "end": 5.024
+        },
+        {
+          "text": "linked",
+          "start": 5.024,
+          "end": 5.542
+        },
+        {
+          "text": "a",
+          "start": 5.542,
+          "end": 6.06
+        },
+        {
+          "text": "quiet",
+          "start": 6.06,
+          "end": 6.578
+        },
+        {
+          "text": "harbor",
+          "start": 6.578,
+          "end": 7.096
+        },
+        {
+          "text": "to",
+          "start": 7.096,
+          "end": 7.615
+        },
+        {
+          "text": "the",
+          "start": 7.615,
+          "end": 8.133
+        },
+        {
+          "text": "vault.",
+          "start": 8.133,
+          "end": 8.651
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 8.711,
+      "end": 11.82,
+      "text": "One torn ledger exposed the mastermind.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "One",
+          "start": 8.711,
+          "end": 9.229
+        },
+        {
+          "text": "torn",
+          "start": 9.229,
+          "end": 9.747
+        },
+        {
+          "text": "ledger",
+          "start": 9.747,
+          "end": 10.265
+        },
+        {
+          "text": "exposed",
+          "start": 10.265,
+          "end": 10.784
+        },
+        {
+          "text": "the",
+          "start": 10.784,
+          "end": 11.302
+        },
+        {
+          "text": "mastermind.",
+          "start": 11.302,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

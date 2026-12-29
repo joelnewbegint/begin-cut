@@ -1,0 +1,19 @@
+{
+  "id": "example-015",
+  "title": "Comic Book Animation",
+  "category": "Animation",
+  "style_id": "comic-book-animation",
+  "prompt": "Bold comic book action frames with radial speed lines",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "golden_hour",
+    "bgm_style": "playful_bounce"
+  }
+}

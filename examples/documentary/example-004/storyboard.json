@@ -1,0 +1,82 @@
+{
+  "title": "Missing Person Documentary",
+  "language": "en",
+  "style": {
+    "id": "vintage-documentary",
+    "num": 3,
+    "name": "Vintage Documentary",
+    "category": "documentary",
+    "palette": [
+      "#2A2218",
+      "#E6D7B9",
+      "#C59B5F",
+      "#7A5C38"
+    ],
+    "typography": "serif_regular",
+    "color_preset": "vintage_film",
+    "bgm_style": "docu_ambient",
+    "camera": "dolly_in",
+    "transition": "film_burn",
+    "lighting": "sepia_key",
+    "motif": "documentary",
+    "engines": [
+      "python_procedural",
+      "ffmpeg"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "On October twelfth, the lighthouse keeper ",
+      "narration": "On October twelfth, the lighthouse keeper vanished.",
+      "duration": 4.0,
+      "motif": "documentary",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#2A2218",
+        "#E6D7B9",
+        "#C59B5F",
+        "#7A5C38"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "His logbook stopped mid-sentence beside th",
+      "narration": "His logbook stopped mid-sentence beside the radio.",
+      "duration": 4.0,
+      "motif": "documentary",
+      "camera": "pan",
+      "transition_in": "film_burn",
+      "palette": [
+        "#2A2218",
+        "#E6D7B9",
+        "#C59B5F",
+        "#7A5C38"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Search teams mapped every cove for a decad",
+      "narration": "Search teams mapped every cove for a decade.",
+      "duration": 4.0,
+      "motif": "documentary",
+      "camera": "push_in",
+      "transition_in": "film_burn",
+      "palette": [
+        "#2A2218",
+        "#E6D7B9",
+        "#C59B5F",
+        "#7A5C38"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

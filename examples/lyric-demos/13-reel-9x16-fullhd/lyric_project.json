@@ -1,0 +1,72 @@
+{
+  "title": "9x16 Full HD Lyric Reel",
+  "aspect": "9:16-fhd",
+  "resolution": "1080x1920",
+  "fps": 24,
+  "duration_s": 8.0,
+  "bpm": 200.0,
+  "beats_detected": 24,
+  "typography_preset": "golden-cinematic-lyrics",
+  "handwriting": true,
+  "colour_preset": "golden_romantic",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "மழை நின்ற பின்னும் உன் நினைவு.",
+      "concept": "rain",
+      "visual_direction": "Scene 1: Atmospheric rain visual composition using railway_mystery motif, smooth slow_push_in, selective rain overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "rain"
+      ],
+      "color_preset": "rainy_night",
+      "camera": "slow_push_in",
+      "transition": "rain_glass_transition"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "பொன் ஒளியில் ஒரு புதிய காட்சி.",
+      "concept": "hope",
+      "visual_direction": "Scene 2: Atmospheric hope visual composition using title_sequence motif, smooth crane_shot, selective light_rays, golden_particles overlay.",
+      "motif": "title_sequence",
+      "effects": [
+        "light_rays",
+        "golden_particles"
+      ],
+      "color_preset": "golden_hour",
+      "camera": "crane_shot",
+      "transition": "golden_light_sweep"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 4.0,
+      "text": "மழை நின்ற பின்னும் உன் நினைவு.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 3.924,
+      "end_s": 7.75,
+      "text": "பொன் ஒளியில் ஒரு புதிய காட்சி.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/13-reel-9x16-fullhd/tamil_lyric_reel_1080x1920.mp4"
+}

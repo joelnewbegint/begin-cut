@@ -1,0 +1,25 @@
+{
+  "ref_id": "REF-01",
+  "url": "https://www.youtube.com/shorts/Z1KFZW1d3Ng",
+  "status": "pending_local_import",
+  "reason": "Automated download/extraction of copyrighted YouTube Shorts audio or footage is intentionally disabled. Import a local authorized MP4 via `begin-cut lyric analyze-ref REF-01 --input clip.mp4` to populate real measured metrics.",
+  "analyzed_at": null,
+  "local_source": null,
+  "confidence": 0.0,
+  "editable_profile": {
+    "editing_techniques": [],
+    "typography_styles": [],
+    "text_placement": null,
+    "camera_movements": [],
+    "zoom_intensity": null,
+    "transition_duration_s": null,
+    "colour_palette": [],
+    "lighting_treatment": null,
+    "background_effects": [],
+    "foreground_effects": [],
+    "avg_scene_duration_s": null,
+    "bpm": null,
+    "beat_timestamps_s": [],
+    "motion_intensity": null
+  }
+}

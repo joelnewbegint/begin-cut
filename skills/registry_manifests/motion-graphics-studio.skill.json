@@ -1,0 +1,37 @@
+{
+  "id": "motion-graphics-studio",
+  "name": "Motion Graphics & Explainer Studio",
+  "category": "motion_graphics",
+  "version": "1.0.0",
+  "capabilities": [
+    "kinetic_typography",
+    "infographics",
+    "data_visualization",
+    "educational_explainer",
+    "product_ad",
+    "ui_demo",
+    "logo_reveal"
+  ],
+  "inputs": [
+    "prompt",
+    "script"
+  ],
+  "outputs": [
+    "mp4"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "ta",
+    "en",
+    "hi"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 87,
+  "fallback": "creative-director",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

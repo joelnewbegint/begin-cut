@@ -1,0 +1,59 @@
+{
+  "preset": "physics_domino",
+  "actions": [
+    "idle",
+    "walk",
+    "wave",
+    "talk"
+  ],
+  "lip_sync": {
+    "method": "heuristic_grapheme_viseme",
+    "optional_upgrade": "rhubarb-lip-sync (MIT) or WhisperX forced alignment",
+    "language": "ta",
+    "duration_s": 4.0,
+    "cues": [
+      {
+        "char": "த",
+        "start_s": 0.0,
+        "end_s": 0.571,
+        "viseme": "LTH"
+      },
+      {
+        "char": "ங்க",
+        "start_s": 0.571,
+        "end_s": 1.143,
+        "viseme": "AA"
+      },
+      {
+        "char": "மே",
+        "start_s": 1.143,
+        "end_s": 1.714,
+        "viseme": "MBP"
+      },
+      {
+        "char": "வ",
+        "start_s": 1.714,
+        "end_s": 2.286,
+        "viseme": "FV"
+      },
+      {
+        "char": "ண",
+        "start_s": 2.286,
+        "end_s": 2.857,
+        "viseme": "LTH"
+      },
+      {
+        "char": "க்க",
+        "start_s": 2.857,
+        "end_s": 3.429,
+        "viseme": "AA"
+      },
+      {
+        "char": "ம்",
+        "start_s": 3.429,
+        "end_s": 4.0,
+        "viseme": "MBP"
+      }
+    ]
+  }
+}

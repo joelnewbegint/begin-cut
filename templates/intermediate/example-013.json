@@ -1,0 +1,19 @@
+{
+  "id": "example-013",
+  "title": "Low-Poly 3D Animation",
+  "category": "Animation",
+  "style_id": "low-poly-3d",
+  "prompt": "Geometric low-poly 3D blocks rising smoothly under faceted light",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "teal_and_orange",
+    "bgm_style": "tech_minimal"
+  }
+}

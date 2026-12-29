@@ -1,0 +1,207 @@
+{
+  "id": "tl-example-013",
+  "title": "Low-Poly 3D Animation",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "low-poly-3d",
+  "color_preset": "teal_and_orange",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Crisp geometry meets bold cinematic color.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "lowpoly_3d",
+        "narration": "Crisp geometry meets bold cinematic color.",
+        "palette": [
+          "#141E30",
+          "#22D3EE",
+          "#F59E0B",
+          "#E2E8F0"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Digital towers rise on a rotating plinth.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "3d_rotation"
+      },
+      "metadata": {
+        "motif": "lowpoly_3d",
+        "narration": "Digital towers rise on a rotating plinth.",
+        "palette": [
+          "#141E30",
+          "#22D3EE",
+          "#F59E0B",
+          "#E2E8F0"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Form and motion in minimal balance.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "3d_rotation"
+      },
+      "metadata": {
+        "motif": "lowpoly_3d",
+        "narration": "Form and motion in minimal balance.",
+        "palette": [
+          "#141E30",
+          "#22D3EE",
+          "#F59E0B",
+          "#E2E8F0"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.268,
+      "text": "Crisp geometry meets bold cinematic color.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Crisp",
+          "start": 0.3,
+          "end": 0.795
+        },
+        {
+          "text": "geometry",
+          "start": 0.795,
+          "end": 1.289
+        },
+        {
+          "text": "meets",
+          "start": 1.289,
+          "end": 1.784
+        },
+        {
+          "text": "bold",
+          "start": 1.784,
+          "end": 2.279
+        },
+        {
+          "text": "cinematic",
+          "start": 2.279,
+          "end": 2.774
+        },
+        {
+          "text": "color.",
+          "start": 2.774,
+          "end": 3.268
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.328,
+      "end": 6.792,
+      "text": "Digital towers rise on a rotating plinth.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Digital",
+          "start": 3.328,
+          "end": 3.823
+        },
+        {
+          "text": "towers",
+          "start": 3.823,
+          "end": 4.318
+        },
+        {
+          "text": "rise",
+          "start": 4.318,
+          "end": 4.813
+        },
+        {
+          "text": "on",
+          "start": 4.813,
+          "end": 5.307
+        },
+        {
+          "text": "a",
+          "start": 5.307,
+          "end": 5.802
+        },
+        {
+          "text": "rotating",
+          "start": 5.802,
+          "end": 6.297
+        },
+        {
+          "text": "plinth.",
+          "start": 6.297,
+          "end": 6.792
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.852,
+      "end": 9.82,
+      "text": "Form and motion in minimal balance.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Form",
+          "start": 6.852,
+          "end": 7.346
+        },
+        {
+          "text": "and",
+          "start": 7.346,
+          "end": 7.841
+        },
+        {
+          "text": "motion",
+          "start": 7.841,
+          "end": 8.336
+        },
+        {
+          "text": "in",
+          "start": 8.336,
+          "end": 8.831
+        },
+        {
+          "text": "minimal",
+          "start": 8.831,
+          "end": 9.325
+        },
+        {
+          "text": "balance.",
+          "start": 9.325,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

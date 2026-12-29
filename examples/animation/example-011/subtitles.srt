@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:04,100
+Room B — 3D spatial reconstruction active.
+
+2
+00:00:04,160 --> 00:00:07,960
+Measure the corridor angle and tower height.
+
+3
+00:00:08,020 --> 00:00:11,820
+Every trajectory aligns to the final clue.

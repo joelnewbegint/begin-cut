@@ -1,0 +1,16 @@
+{
+  "duration_s": 4.0,
+  "fps": 24,
+  "resolution": [
+    854,
+    480
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "preset": "tamil_lyrics_3d"
+    }
+  ]
+}

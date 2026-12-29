@@ -1,0 +1,72 @@
+{
+  "title": "10-wedding-lyrical",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 123.0,
+  "beats_detected": 20,
+  "typography_preset": "traditional-tamil-poetic",
+  "handwriting": true,
+  "colour_preset": "traditional_south_indian_wedding",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "இரு மனங்கள் இணையும் இனிய தருணம்.",
+      "concept": "poetic",
+      "visual_direction": "Scene 1: Atmospheric poetic visual composition using dream motif, smooth dolly_in, selective golden_particles overlay.",
+      "motif": "dream",
+      "effects": [
+        "golden_particles"
+      ],
+      "color_preset": "dark_poetic",
+      "camera": "dolly_in",
+      "transition": "cross_dissolve"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "மங்கள ஒளியில் தொடங்கும் புதிய பயணம்.",
+      "concept": "hope",
+      "visual_direction": "Scene 2: Atmospheric hope visual composition using title_sequence motif, smooth crane_shot, selective light_rays, golden_particles overlay.",
+      "motif": "title_sequence",
+      "effects": [
+        "light_rays",
+        "golden_particles"
+      ],
+      "color_preset": "golden_hour",
+      "camera": "crane_shot",
+      "transition": "golden_light_sweep"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 5.0,
+      "text": "இரு மனங்கள் இணையும் இனிய தருணம்.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 5.155,
+      "end_s": 9.75,
+      "text": "மங்கள ஒளியில் தொடங்கும் புதிய பயணம்.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/10-wedding-lyrical/10-wedding-lyrical.mp4"
+}

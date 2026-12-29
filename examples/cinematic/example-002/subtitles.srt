@@ -1,0 +1,11 @@
+1
+00:00:00,300 --> 00:00:03,927
+Case file 1947 reopened after seventy years.
+
+2
+00:00:03,987 --> 00:00:08,651
+Three clues linked a quiet harbor to the vault.
+
+3
+00:00:08,711 --> 00:00:11,820
+One torn ledger exposed the mastermind.

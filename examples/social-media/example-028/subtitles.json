@@ -1,0 +1,112 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.237,
+      "text": "Three editing tricks pros love!",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Three",
+          "start": 0.3,
+          "end": 0.887
+        },
+        {
+          "text": "editing",
+          "start": 0.887,
+          "end": 1.475
+        },
+        {
+          "text": "tricks",
+          "start": 1.475,
+          "end": 2.062
+        },
+        {
+          "text": "pros",
+          "start": 2.062,
+          "end": 2.65
+        },
+        {
+          "text": "love!",
+          "start": 2.65,
+          "end": 3.237
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.297,
+      "end": 6.235,
+      "text": "J-cuts, smooth zoom, sound risers.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "J-cuts,",
+          "start": 3.297,
+          "end": 3.885
+        },
+        {
+          "text": "smooth",
+          "start": 3.885,
+          "end": 4.473
+        },
+        {
+          "text": "zoom,",
+          "start": 4.473,
+          "end": 5.06
+        },
+        {
+          "text": "sound",
+          "start": 5.06,
+          "end": 5.647
+        },
+        {
+          "text": "risers.",
+          "start": 5.647,
+          "end": 6.235
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.295,
+      "end": 9.82,
+      "text": "Try them all inside BEGIN CUT.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Try",
+          "start": 6.295,
+          "end": 6.882
+        },
+        {
+          "text": "them",
+          "start": 6.882,
+          "end": 7.47
+        },
+        {
+          "text": "all",
+          "start": 7.47,
+          "end": 8.057
+        },
+        {
+          "text": "inside",
+          "start": 8.057,
+          "end": 8.645
+        },
+        {
+          "text": "BEGIN",
+          "start": 8.645,
+          "end": 9.232
+        },
+        {
+          "text": "CUT.",
+          "start": 9.232,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

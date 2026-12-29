@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-12-29T17:47:56Z",
+  "total_prompt_cases": 14,
+  "passed_prompt_cases": 14,
+  "total_plan_time_ms": 770.71,
+  "tanglish_detected": true,
+  "dynamic_manifest_discovery_verified_in_pytest": true,
+  "fixes_applied": [
+    "core/universal_director.py: Reserved case_15_multi_category for cross-engine combos (3+ buckets or 2+ including 3D/lyric) so 'Tamil psychological thriller documentary' routes to case_7_crime_thriller.",
+    "core/universal_director.py: Evaluated lyric-video intent before generic 'song'+'video' check (unless both audio and video files are attached) so 'romantic Tamil lyric video with supplied song and lyrics' routes to case_5_song_and_lyrics."
+  ],
+  "cases": [
+    {
+      "prompt": "Create a Tamil psychological thriller documentary",
+      "expected_case": "case_7_crime_thriller",
+      "actual_case": "case_7_crime_thriller",
+      "passed": true,
+      "language": "ta",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "documentary-collage",
+        "ai-voice-over",
+        "music-beat-sync",
+        "raw-video-editor",
+        "tamil-lyric-animation"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 39.93
+    },
+    {
+      "prompt": "Make a stickman comedy animation",
+      "expected_case": "case_8_cartoon_stickman",
+      "actual_case": "case_8_cartoon_stickman",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "stickman-2d-animation",
+        "ai-voice-over"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 62.27
+    },
+    {
+      "prompt": "Create a 3D isometric crime investigation scene",
+      "expected_case": "case_15_multi_category",
+      "actual_case": "case_15_multi_category",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_software_3d",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "begin-cut-3d-studio",
+        "documentary-collage",
+        "raw-video-editor",
+        "music-beat-sync",
+        "ai-voice-over",
+        "tamil-lyric-animation"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 55.63
+    },
+    {
+      "prompt": "Make a romantic Tamil lyric video with supplied song and lyrics",
+      "expected_case": "case_5_song_and_lyrics",
+      "actual_case": "case_5_song_and_lyrics",
+      "passed": true,
+      "language": "ta",
+      "primary_engine": "lyric_video_studio_ffmpeg",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "music-beat-sync",
+        "tamil-lyric-animation",
+        "parallax-2-5d"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 42.33
+    },
+    {
+      "prompt": "Indha video va cinematic ah edit panni song ku sync pannu",
+      "expected_case": "case_4_song_and_video",
+      "actual_case": "case_4_song_and_video",
+      "passed": true,
+      "language": "tanglish",
+      "primary_engine": "ffmpeg",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "raw-video-editor",
+        "music-beat-sync"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 59.29
+    },
+    {
+      "prompt": "Create a luxury product advertisement",
+      "expected_case": "case_11_product_ad",
+      "actual_case": "case_11_product_ad",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "motion-graphics-studio",
+        "begin-cut-3d-studio"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 69.26
+    },
+    {
+      "prompt": "Explain cloud computing in an educational video",
+      "expected_case": "case_10_educational_explainer",
+      "actual_case": "case_10_educational_explainer",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "motion-graphics-studio",
+        "ai-voice-over"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 41.53
+    },
+    {
+      "prompt": "Create a historical paper collage documentary",
+      "expected_case": "case_6_documentary",
+      "actual_case": "case_6_documentary",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "documentary-collage",
+        "ai-voice-over",
+        "tamil-lyric-animation"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 53.23
+    },
+    {
+      "prompt": "Generate an Instagram Reel about rain",
+      "expected_case": "case_12_social_reel",
+      "actual_case": "case_12_social_reel",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "motion-graphics-studio",
+        "visual-effects-suite"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 53.19
+    },
+    {
+      "prompt": "Replace scene three and make the ending more emotional",
+      "expected_case": "case_13_existing_project_modification",
+      "actual_case": "case_13_existing_project_modification",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "ffmpeg",
+      "selected_skills": [
+        "raw-video-editor",
+        "creative-director",
+        "social-export-qa"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 50.03
+    },
+    {
+      "prompt": "Create a 3D perfume commercial turntable",
+      "expected_case": "case_9_3d_animation",
+      "actual_case": "case_9_3d_animation",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_software_3d",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "begin-cut-3d-studio"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 53.57
+    },
+    {
+      "prompt": "Edit my uploaded raw footage cleanly",
+      "expected_case": "case_3_raw_video_clips",
+      "actual_case": "case_3_raw_video_clips",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "ffmpeg",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "raw-video-editor"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 77.27
+    },
+    {
+      "prompt": "Create a Tamil historical crime documentary with 3D investigation scenes and paper collage",
+      "expected_case": "case_15_multi_category",
+      "actual_case": "case_15_multi_category",
+      "passed": true,
+      "language": "ta",
+      "primary_engine": "python_software_3d",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "begin-cut-3d-studio",
+        "documentary-collage",
+        "raw-video-editor",
+        "music-beat-sync",
+        "ai-voice-over",
+        "tamil-lyric-animation"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 55.0
+    },
+    {
+      "prompt": "An inspiring idea about dreams",
+      "expected_case": "case_1_idea_only",
+      "actual_case": "case_1_idea_only",
+      "passed": true,
+      "language": "en",
+      "primary_engine": "python_procedural",
+      "selected_skills": [
+        "creative-director",
+        "social-export-qa",
+        "motion-graphics-studio",
+        "music-beat-sync"
+      ],
+      "dag_tasks": 5,
+      "plan_time_ms": 57.88
+    }
+  ],
+  "pytest_phase22_tests": [
+    {
+      "classname": "tests.test_phase22_autonomous_director",
+      "name": "test_skill_registry_families_and_manifest_validation",
+      "time_s": 0.001,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase22_autonomous_director",
+      "name": "test_20_autonomous_routing_workflows",
+      "time_s": 1.21,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase22_autonomous_director",
+      "name": "test_17_engines_honest_probe",
+      "time_s": 0.004,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase22_autonomous_director",
+      "name": "test_end_to_end_autonomous_generate_3d_preview",
+      "time_s": 18.589,
+      "status": "passed"
+    }
+  ]
+}

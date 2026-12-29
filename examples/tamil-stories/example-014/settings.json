@@ -1,0 +1,9 @@
+{
+  "aspect": "16:9",
+  "color_preset": "traditional_indian_cinema",
+  "bgm_style": "warm_drone",
+  "effects": [
+    "golden_particles"
+  ],
+  "engine": "python_procedural"
+}

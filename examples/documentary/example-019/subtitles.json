@@ -1,0 +1,117 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.065,
+      "text": "One prompt triggers intent detection.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "One",
+          "start": 0.3,
+          "end": 0.853
+        },
+        {
+          "text": "prompt",
+          "start": 0.853,
+          "end": 1.406
+        },
+        {
+          "text": "triggers",
+          "start": 1.406,
+          "end": 1.959
+        },
+        {
+          "text": "intent",
+          "start": 1.959,
+          "end": 2.512
+        },
+        {
+          "text": "detection.",
+          "start": 2.512,
+          "end": 3.065
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.125,
+      "end": 6.442,
+      "text": "Modular engines render scenes in sequence.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Modular",
+          "start": 3.125,
+          "end": 3.678
+        },
+        {
+          "text": "engines",
+          "start": 3.678,
+          "end": 4.231
+        },
+        {
+          "text": "render",
+          "start": 4.231,
+          "end": 4.784
+        },
+        {
+          "text": "scenes",
+          "start": 4.784,
+          "end": 5.336
+        },
+        {
+          "text": "in",
+          "start": 5.336,
+          "end": 5.889
+        },
+        {
+          "text": "sequence.",
+          "start": 5.889,
+          "end": 6.442
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.502,
+      "end": 9.82,
+      "text": "Automated QA verifies every exported frame.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Automated",
+          "start": 6.502,
+          "end": 7.055
+        },
+        {
+          "text": "QA",
+          "start": 7.055,
+          "end": 7.608
+        },
+        {
+          "text": "verifies",
+          "start": 7.608,
+          "end": 8.161
+        },
+        {
+          "text": "every",
+          "start": 8.161,
+          "end": 8.714
+        },
+        {
+          "text": "exported",
+          "start": 8.714,
+          "end": 9.267
+        },
+        {
+          "text": "frame.",
+          "start": 9.267,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

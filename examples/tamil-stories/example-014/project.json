@@ -1,0 +1,19 @@
+{
+  "id": "example-014",
+  "title": "Shadow Puppet Animation",
+  "category": "Animation",
+  "style_id": "shadow-puppetry",
+  "prompt": "தோல் பாவை கூத்து — Tamil shadow puppet folklore animation",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "traditional_indian_cinema",
+    "bgm_style": "warm_drone"
+  }
+}

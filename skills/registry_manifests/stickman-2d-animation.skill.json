@@ -1,0 +1,37 @@
+{
+  "id": "stickman-2d-animation",
+  "name": "2D Stickman & Cartoon Animation",
+  "category": "animation_2d",
+  "version": "1.0.0",
+  "capabilities": [
+    "stickman",
+    "cartoon",
+    "2d_animation",
+    "character_animation",
+    "comedy"
+  ],
+  "inputs": [
+    "prompt",
+    "script"
+  ],
+  "outputs": [
+    "mp4",
+    "frames"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish",
+    "hi"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 86,
+  "fallback": "creative-director",
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

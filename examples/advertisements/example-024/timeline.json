@@ -1,0 +1,197 @@
+{
+  "id": "tl-example-024",
+  "title": "Fashion Promotional Video",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "mixed-media-animation",
+  "color_preset": "cinematic_warm",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Autumn textures meet bold geometry.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "Autumn textures meet bold geometry.",
+        "palette": [
+          "#F3EAD7",
+          "#111827",
+          "#E11D48",
+          "#0EA5E9"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Layered silhouettes in golden motion.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "paper_tear"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "Layered silhouettes in golden motion.",
+        "palette": [
+          "#F3EAD7",
+          "#111827",
+          "#E11D48",
+          "#0EA5E9"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Wear the story you want to tell.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "paper_tear"
+      },
+      "metadata": {
+        "motif": "collage",
+        "narration": "Wear the story you want to tell.",
+        "palette": [
+          "#F3EAD7",
+          "#111827",
+          "#E11D48",
+          "#0EA5E9"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.065,
+      "text": "Autumn textures meet bold geometry.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Autumn",
+          "start": 0.3,
+          "end": 0.853
+        },
+        {
+          "text": "textures",
+          "start": 0.853,
+          "end": 1.406
+        },
+        {
+          "text": "meet",
+          "start": 1.406,
+          "end": 1.959
+        },
+        {
+          "text": "bold",
+          "start": 1.959,
+          "end": 2.512
+        },
+        {
+          "text": "geometry.",
+          "start": 2.512,
+          "end": 3.065
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.125,
+      "end": 5.889,
+      "text": "Layered silhouettes in golden motion.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Layered",
+          "start": 3.125,
+          "end": 3.678
+        },
+        {
+          "text": "silhouettes",
+          "start": 3.678,
+          "end": 4.231
+        },
+        {
+          "text": "in",
+          "start": 4.231,
+          "end": 4.784
+        },
+        {
+          "text": "golden",
+          "start": 4.784,
+          "end": 5.336
+        },
+        {
+          "text": "motion.",
+          "start": 5.336,
+          "end": 5.889
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 5.949,
+      "end": 9.82,
+      "text": "Wear the story you want to tell.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Wear",
+          "start": 5.949,
+          "end": 6.502
+        },
+        {
+          "text": "the",
+          "start": 6.502,
+          "end": 7.055
+        },
+        {
+          "text": "story",
+          "start": 7.055,
+          "end": 7.608
+        },
+        {
+          "text": "you",
+          "start": 7.608,
+          "end": 8.161
+        },
+        {
+          "text": "want",
+          "start": 8.161,
+          "end": 8.714
+        },
+        {
+          "text": "to",
+          "start": 8.714,
+          "end": 9.267
+        },
+        {
+          "text": "tell.",
+          "start": 9.267,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

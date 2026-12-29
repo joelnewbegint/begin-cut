@@ -1,0 +1,217 @@
+{
+  "id": "tl-example-012",
+  "title": "Hand-Drawn Cartoon Animation",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "hand-drawn-animation",
+  "color_preset": "natural_daylight",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Once upon a sunny hill stood a paper tree.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "sketch",
+        "narration": "Once upon a sunny hill stood a paper tree.",
+        "palette": [
+          "#FFFDF5",
+          "#27272A",
+          "#F97316",
+          "#0D9488"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Two curious friends followed the melody.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "page_turn"
+      },
+      "metadata": {
+        "motif": "sketch",
+        "narration": "Two curious friends followed the melody.",
+        "palette": [
+          "#FFFDF5",
+          "#27272A",
+          "#F97316",
+          "#0D9488"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Laughter echoed across the painted sky.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "page_turn"
+      },
+      "metadata": {
+        "motif": "sketch",
+        "narration": "Laughter echoed across the painted sky.",
+        "palette": [
+          "#FFFDF5",
+          "#27272A",
+          "#F97316",
+          "#0D9488"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.329,
+      "text": "Once upon a sunny hill stood a paper tree.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Once",
+          "start": 0.3,
+          "end": 0.748
+        },
+        {
+          "text": "upon",
+          "start": 0.748,
+          "end": 1.195
+        },
+        {
+          "text": "a",
+          "start": 1.195,
+          "end": 1.643
+        },
+        {
+          "text": "sunny",
+          "start": 1.643,
+          "end": 2.09
+        },
+        {
+          "text": "hill",
+          "start": 2.09,
+          "end": 2.538
+        },
+        {
+          "text": "stood",
+          "start": 2.538,
+          "end": 2.986
+        },
+        {
+          "text": "a",
+          "start": 2.986,
+          "end": 3.433
+        },
+        {
+          "text": "paper",
+          "start": 3.433,
+          "end": 3.881
+        },
+        {
+          "text": "tree.",
+          "start": 3.881,
+          "end": 4.329
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.389,
+      "end": 7.074,
+      "text": "Two curious friends followed the melody.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Two",
+          "start": 4.389,
+          "end": 4.836
+        },
+        {
+          "text": "curious",
+          "start": 4.836,
+          "end": 5.284
+        },
+        {
+          "text": "friends",
+          "start": 5.284,
+          "end": 5.731
+        },
+        {
+          "text": "followed",
+          "start": 5.731,
+          "end": 6.179
+        },
+        {
+          "text": "the",
+          "start": 6.179,
+          "end": 6.627
+        },
+        {
+          "text": "melody.",
+          "start": 6.627,
+          "end": 7.074
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.134,
+      "end": 9.82,
+      "text": "Laughter echoed across the painted sky.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Laughter",
+          "start": 7.134,
+          "end": 7.582
+        },
+        {
+          "text": "echoed",
+          "start": 7.582,
+          "end": 8.03
+        },
+        {
+          "text": "across",
+          "start": 8.03,
+          "end": 8.477
+        },
+        {
+          "text": "the",
+          "start": 8.477,
+          "end": 8.925
+        },
+        {
+          "text": "painted",
+          "start": 8.925,
+          "end": 9.372
+        },
+        {
+          "text": "sky.",
+          "start": 9.372,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "example-003",
+  "title": "Midnight Railway Station Mystery",
+  "category": "Cinematic Storytelling",
+  "style_id": "cinematic-mystery",
+  "prompt": "Midnight railway station mystery with converging tracks and headlights",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cool_thriller",
+    "bgm_style": "suspense_pulse"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "tl-example-022",
+  "title": "Product Advertisement",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "product-commercial",
+  "color_preset": "teal_and_orange",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Engineered for effortless precision.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "product",
+        "narration": "Engineered for effortless precision.",
+        "palette": [
+          "#0A0A0E",
+          "#F5C842",
+          "#FFFFFF",
+          "#334155"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Crafted in matte obsidian and brushed gold",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "light_leak"
+      },
+      "metadata": {
+        "motif": "product",
+        "narration": "Crafted in matte obsidian and brushed gold.",
+        "palette": [
+          "#0A0A0E",
+          "#F5C842",
+          "#FFFFFF",
+          "#334155"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "BEGIN CUT. Create beyond limits.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "light_leak"
+      },
+      "metadata": {
+        "motif": "product",
+        "narration": "BEGIN CUT. Create beyond limits.",
+        "palette": [
+          "#0A0A0E",
+          "#F5C842",
+          "#FFFFFF",
+          "#334155"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 2.65,
+      "text": "Engineered for effortless precision.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Engineered",
+          "start": 0.3,
+          "end": 0.887
+        },
+        {
+          "text": "for",
+          "start": 0.887,
+          "end": 1.475
+        },
+        {
+          "text": "effortless",
+          "start": 1.475,
+          "end": 2.062
+        },
+        {
+          "text": "precision.",
+          "start": 2.062,
+          "end": 2.65
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 2.71,
+      "end": 6.822,
+      "text": "Crafted in matte obsidian and brushed gold.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Crafted",
+          "start": 2.71,
+          "end": 3.297
+        },
+        {
+          "text": "in",
+          "start": 3.297,
+          "end": 3.885
+        },
+        {
+          "text": "matte",
+          "start": 3.885,
+          "end": 4.473
+        },
+        {
+          "text": "obsidian",
+          "start": 4.473,
+          "end": 5.06
+        },
+        {
+          "text": "and",
+          "start": 5.06,
+          "end": 5.647
+        },
+        {
+          "text": "brushed",
+          "start": 5.647,
+          "end": 6.235
+        },
+        {
+          "text": "gold.",
+          "start": 6.235,
+          "end": 6.822
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.882,
+      "end": 9.82,
+      "text": "BEGIN CUT. Create beyond limits.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "BEGIN",
+          "start": 6.882,
+          "end": 7.47
+        },
+        {
+          "text": "CUT.",
+          "start": 7.47,
+          "end": 8.057
+        },
+        {
+          "text": "Create",
+          "start": 8.057,
+          "end": 8.645
+        },
+        {
+          "text": "beyond",
+          "start": 8.645,
+          "end": 9.232
+        },
+        {
+          "text": "limits.",
+          "start": 9.232,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Cinematic Horror Introduction",
+  "language": "en",
+  "style": {
+    "id": "horror-storytelling",
+    "num": 35,
+    "name": "Horror Storytelling",
+    "category": "cinematic",
+    "palette": [
+      "#060608",
+      "#9CA3AF",
+      "#991B1B",
+      "#D1D5DB"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "dark_crime",
+    "bgm_style": "suspense_pulse",
+    "camera": "handheld",
+    "transition": "smoke_reveal",
+    "lighting": "flicker_shadow",
+    "motif": "horror",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Never knock twice after the wind stops.",
+      "narration": "Never knock twice after the wind stops.",
+      "duration": 3.333,
+      "motif": "horror",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#060608",
+        "#9CA3AF",
+        "#991B1B",
+        "#D1D5DB"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "The hallway remembers every footstep.",
+      "narration": "The hallway remembers every footstep.",
+      "duration": 3.333,
+      "motif": "horror",
+      "camera": "pan",
+      "transition_in": "smoke_reveal",
+      "palette": [
+        "#060608",
+        "#9CA3AF",
+        "#991B1B",
+        "#D1D5DB"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Turn around before the lamp goes out.",
+      "narration": "Turn around before the lamp goes out.",
+      "duration": 3.334,
+      "motif": "horror",
+      "camera": "push_in",
+      "transition_in": "smoke_reveal",
+      "palette": [
+        "#060608",
+        "#9CA3AF",
+        "#991B1B",
+        "#D1D5DB"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

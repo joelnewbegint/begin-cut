@@ -1,0 +1,82 @@
+{
+  "title": "Animated Statistical Visualization",
+  "language": "en",
+  "style": {
+    "id": "animated-infographics",
+    "num": 19,
+    "name": "Animated Infographics",
+    "category": "documentary",
+    "palette": [
+      "#111827",
+      "#F8FAFC",
+      "#10B981",
+      "#F59E0B"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "natural_daylight",
+    "bgm_style": "editorial_pulse",
+    "camera": "zoom_in",
+    "transition": "slide_transition",
+    "lighting": "studio_clean",
+    "motif": "infographic",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Local CPU pipelines run at zero API cost.",
+      "narration": "Local CPU pipelines run at zero API cost.",
+      "duration": 3.333,
+      "motif": "infographic",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#111827",
+        "#F8FAFC",
+        "#10B981",
+        "#F59E0B"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Render times drop sharply with smart cachi",
+      "narration": "Render times drop sharply with smart caching.",
+      "duration": 3.333,
+      "motif": "infographic",
+      "camera": "pan",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#111827",
+        "#F8FAFC",
+        "#10B981",
+        "#F59E0B"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Six distinct formats ship from one timelin",
+      "narration": "Six distinct formats ship from one timeline.",
+      "duration": 3.334,
+      "motif": "infographic",
+      "camera": "push_in",
+      "transition_in": "slide_transition",
+      "palette": [
+        "#111827",
+        "#F8FAFC",
+        "#10B981",
+        "#F59E0B"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

@@ -1,0 +1,30 @@
+{
+  "primary_mesh": "house_tiled_tamil",
+  "obj_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-05_historical-south-indian-street/assets/house_tiled_tamil.obj",
+  "mesh_validation": {
+    "valid": true,
+    "issues": [],
+    "vertex_count": 56,
+    "face_count": 84,
+    "duplicate_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "bbox_min": [
+      -2.15,
+      0.0,
+      -1.65
+    ],
+    "bbox_max": [
+      2.15,
+      3.145,
+      2.2
+    ],
+    "dimensions": [
+      4.3,
+      3.145,
+      3.85
+    ]
+  },
+  "blender_script": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-05_historical-south-indian-street/scene_blender.py",
+  "threejs_preview": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-05_historical-south-indian-street/preview_threejs.html"
+}

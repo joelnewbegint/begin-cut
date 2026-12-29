@@ -1,0 +1,182 @@
+{
+  "id": "tl-example-023",
+  "title": "Automobile Commercial",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "cyberpunk",
+  "color_preset": "teal_and_orange",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Silence meets electric torque.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "cyberpunk",
+        "narration": "Silence meets electric torque.",
+        "palette": [
+          "#09031A",
+          "#00F5D4",
+          "#FF006E",
+          "#FEE440"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Built to carve midnight highways.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "glitch"
+      },
+      "metadata": {
+        "motif": "cyberpunk",
+        "narration": "Built to carve midnight highways.",
+        "palette": [
+          "#09031A",
+          "#00F5D4",
+          "#FF006E",
+          "#FEE440"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Arrive before the echo fades.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "glitch"
+      },
+      "metadata": {
+        "motif": "cyberpunk",
+        "narration": "Arrive before the echo fades.",
+        "palette": [
+          "#09031A",
+          "#00F5D4",
+          "#FF006E",
+          "#FEE440"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 2.986,
+      "text": "Silence meets electric torque.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Silence",
+          "start": 0.3,
+          "end": 0.971
+        },
+        {
+          "text": "meets",
+          "start": 0.971,
+          "end": 1.643
+        },
+        {
+          "text": "electric",
+          "start": 1.643,
+          "end": 2.314
+        },
+        {
+          "text": "torque.",
+          "start": 2.314,
+          "end": 2.986
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.046,
+      "end": 6.403,
+      "text": "Built to carve midnight highways.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Built",
+          "start": 3.046,
+          "end": 3.717
+        },
+        {
+          "text": "to",
+          "start": 3.717,
+          "end": 4.389
+        },
+        {
+          "text": "carve",
+          "start": 4.389,
+          "end": 5.06
+        },
+        {
+          "text": "midnight",
+          "start": 5.06,
+          "end": 5.731
+        },
+        {
+          "text": "highways.",
+          "start": 5.731,
+          "end": 6.403
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.463,
+      "end": 9.82,
+      "text": "Arrive before the echo fades.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Arrive",
+          "start": 6.463,
+          "end": 7.134
+        },
+        {
+          "text": "before",
+          "start": 7.134,
+          "end": 7.806
+        },
+        {
+          "text": "the",
+          "start": 7.806,
+          "end": 8.477
+        },
+        {
+          "text": "echo",
+          "start": 8.477,
+          "end": 9.149
+        },
+        {
+          "text": "fades.",
+          "start": 9.149,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

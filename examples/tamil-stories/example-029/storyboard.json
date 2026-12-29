@@ -1,0 +1,82 @@
+{
+  "title": "Animated Tamil Typography",
+  "language": "ta",
+  "style": {
+    "id": "golden-kinetic-typography",
+    "num": 24,
+    "name": "Golden Kinetic Typography",
+    "category": "typography",
+    "palette": [
+      "#0C0A08",
+      "#F5C842",
+      "#FBF3DC",
+      "#9A6B16"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "golden_hour",
+    "bgm_style": "warm_drone",
+    "camera": "dolly_in",
+    "transition": "light_leak",
+    "lighting": "gold_rim",
+    "motif": "golden_type",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "கனவுகளுக்கு உருவம் கொடுப்போம்",
+      "narration": "கனவுகளுக்கு உருவம் கொடுப்போம்",
+      "duration": 4.0,
+      "motif": "golden_type",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0C0A08",
+        "#F5C842",
+        "#FBF3DC",
+        "#9A6B16"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "ஒவ்வொரு சொல்லும் ஒரு காட்சி",
+      "narration": "ஒவ்வொரு சொல்லும் ஒரு காட்சி",
+      "duration": 4.0,
+      "motif": "golden_type",
+      "camera": "pan",
+      "transition_in": "light_leak",
+      "palette": [
+        "#0C0A08",
+        "#F5C842",
+        "#FBF3DC",
+        "#9A6B16"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "பிகின் கட் — எல்லையில்லா படைப்பு",
+      "narration": "பிகின் கட் — எல்லையில்லா படைப்பு",
+      "duration": 4.0,
+      "motif": "golden_type",
+      "camera": "push_in",
+      "transition_in": "light_leak",
+      "palette": [
+        "#0C0A08",
+        "#F5C842",
+        "#FBF3DC",
+        "#9A6B16"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

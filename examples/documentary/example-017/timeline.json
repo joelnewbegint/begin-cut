@@ -1,0 +1,202 @@
+{
+  "id": "tl-example-017",
+  "title": "Animated Geographical Map",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "cinematic-map-animation",
+  "color_preset": "muted_documentary",
+  "language": "en",
+  "duration": 12.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "From Madras to Madurai and beyond.",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "map",
+        "narration": "From Madras to Madurai and beyond.",
+        "palette": [
+          "#0E1F2F",
+          "#E6D7B4",
+          "#F59E0B",
+          "#38BDF8"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Trace the ancient trade arc across coastli",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_in"
+      },
+      "metadata": {
+        "motif": "map",
+        "narration": "Trace the ancient trade arc across coastlines.",
+        "palette": [
+          "#0E1F2F",
+          "#E6D7B4",
+          "#F59E0B",
+          "#38BDF8"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Geography shapes every turning point.",
+      "duration": 4.0,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "zoom_in"
+      },
+      "metadata": {
+        "motif": "map",
+        "narration": "Geography shapes every turning point.",
+        "palette": [
+          "#0E1F2F",
+          "#E6D7B4",
+          "#F59E0B",
+          "#38BDF8"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 4.1,
+      "text": "From Madras to Madurai and beyond.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "From",
+          "start": 0.3,
+          "end": 0.933
+        },
+        {
+          "text": "Madras",
+          "start": 0.933,
+          "end": 1.567
+        },
+        {
+          "text": "to",
+          "start": 1.567,
+          "end": 2.2
+        },
+        {
+          "text": "Madurai",
+          "start": 2.2,
+          "end": 2.833
+        },
+        {
+          "text": "and",
+          "start": 2.833,
+          "end": 3.467
+        },
+        {
+          "text": "beyond.",
+          "start": 3.467,
+          "end": 4.1
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.16,
+      "end": 8.593,
+      "text": "Trace the ancient trade arc across coastlines.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Trace",
+          "start": 4.16,
+          "end": 4.793
+        },
+        {
+          "text": "the",
+          "start": 4.793,
+          "end": 5.427
+        },
+        {
+          "text": "ancient",
+          "start": 5.427,
+          "end": 6.06
+        },
+        {
+          "text": "trade",
+          "start": 6.06,
+          "end": 6.693
+        },
+        {
+          "text": "arc",
+          "start": 6.693,
+          "end": 7.327
+        },
+        {
+          "text": "across",
+          "start": 7.327,
+          "end": 7.96
+        },
+        {
+          "text": "coastlines.",
+          "start": 7.96,
+          "end": 8.593
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 8.653,
+      "end": 11.82,
+      "text": "Geography shapes every turning point.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Geography",
+          "start": 8.653,
+          "end": 9.287
+        },
+        {
+          "text": "shapes",
+          "start": 9.287,
+          "end": 9.92
+        },
+        {
+          "text": "every",
+          "start": 9.92,
+          "end": 10.553
+        },
+        {
+          "text": "turning",
+          "start": 10.553,
+          "end": 11.187
+        },
+        {
+          "text": "point.",
+          "start": 11.187,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

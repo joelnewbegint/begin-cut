@@ -1,0 +1,7 @@
+{
+  "aspect": "16:9",
+  "color_preset": "muted_documentary",
+  "bgm_style": "docu_ambient",
+  "effects": [],
+  "engine": "python_procedural"
+}

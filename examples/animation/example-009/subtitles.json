@@ -1,0 +1,132 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.12,
+      "text": "Soft pigment flows across cotton paper.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Soft",
+          "start": 0.3,
+          "end": 0.77
+        },
+        {
+          "text": "pigment",
+          "start": 0.77,
+          "end": 1.24
+        },
+        {
+          "text": "flows",
+          "start": 1.24,
+          "end": 1.71
+        },
+        {
+          "text": "across",
+          "start": 1.71,
+          "end": 2.18
+        },
+        {
+          "text": "cotton",
+          "start": 2.18,
+          "end": 2.65
+        },
+        {
+          "text": "paper.",
+          "start": 2.65,
+          "end": 3.12
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.18,
+      "end": 6.47,
+      "text": "Mountains emerge beneath a quiet amber moon.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Mountains",
+          "start": 3.18,
+          "end": 3.65
+        },
+        {
+          "text": "emerge",
+          "start": 3.65,
+          "end": 4.12
+        },
+        {
+          "text": "beneath",
+          "start": 4.12,
+          "end": 4.59
+        },
+        {
+          "text": "a",
+          "start": 4.59,
+          "end": 5.06
+        },
+        {
+          "text": "quiet",
+          "start": 5.06,
+          "end": 5.53
+        },
+        {
+          "text": "amber",
+          "start": 5.53,
+          "end": 6.0
+        },
+        {
+          "text": "moon.",
+          "start": 6.0,
+          "end": 6.47
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.53,
+      "end": 9.82,
+      "text": "Every frame breathes like a living painting.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Every",
+          "start": 6.53,
+          "end": 7.0
+        },
+        {
+          "text": "frame",
+          "start": 7.0,
+          "end": 7.47
+        },
+        {
+          "text": "breathes",
+          "start": 7.47,
+          "end": 7.94
+        },
+        {
+          "text": "like",
+          "start": 7.94,
+          "end": 8.41
+        },
+        {
+          "text": "a",
+          "start": 8.41,
+          "end": 8.88
+        },
+        {
+          "text": "living",
+          "start": 8.88,
+          "end": 9.35
+        },
+        {
+          "text": "painting.",
+          "start": 9.35,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "example-011",
+  "title": "3D Isometric Investigation",
+  "category": "Animation",
+  "style_id": "3d-isometric-animation",
+  "prompt": "3D isometric investigation diorama with orbiting scanner ring",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cool_thriller",
+    "bgm_style": "tech_minimal"
+  }
+}

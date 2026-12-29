@@ -1,0 +1,17 @@
+[Script Info]
+Title: BEGIN CUT Subtitles
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans,28,&H00E8F4F8,&H0042C8F5,&H000A0A0E,&HAA0A0A0E,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,72,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.06,Default,,0,0,0,,{\k55}Stop {\k55}scrolling {\k55}for {\k55}10 {\k55}seconds!
+Dialogue: 0,0:00:03.12,0:00:06.44,Default,,0,0,0,,{\k55}One {\k55}skill {\k55}builds {\k55}every {\k55}visual {\k55}style.
+Dialogue: 0,0:00:06.50,0:00:09.82,Default,,0,0,0,,{\k55}Save {\k55}this {\k55}reel {\k55}and {\k55}start {\k55}creating.

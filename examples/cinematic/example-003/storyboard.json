@@ -1,0 +1,83 @@
+{
+  "title": "Midnight Railway Station Mystery",
+  "language": "en",
+  "style": {
+    "id": "cinematic-mystery",
+    "num": 6,
+    "name": "Cinematic Mystery",
+    "category": "cinematic",
+    "palette": [
+      "#0D1520",
+      "#DCE4F0",
+      "#38BDF8",
+      "#F5C842"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "cool_thriller",
+    "bgm_style": "suspense_pulse",
+    "camera": "dramatic_reveal",
+    "transition": "cross_dissolve",
+    "lighting": "moonlit_rim",
+    "motif": "railway_mystery",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "ffmpeg"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "The last train arrived forty minutes late.",
+      "narration": "The last train arrived forty minutes late.",
+      "duration": 4.0,
+      "motif": "railway_mystery",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0D1520",
+        "#DCE4F0",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Platform four stood completely empty in th",
+      "narration": "Platform four stood completely empty in the fog.",
+      "duration": 4.0,
+      "motif": "railway_mystery",
+      "camera": "pan",
+      "transition_in": "cross_dissolve",
+      "palette": [
+        "#0D1520",
+        "#DCE4F0",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Only a ticking pocket watch remained on th",
+      "narration": "Only a ticking pocket watch remained on the bench.",
+      "duration": 4.0,
+      "motif": "railway_mystery",
+      "camera": "push_in",
+      "transition_in": "cross_dissolve",
+      "palette": [
+        "#0D1520",
+        "#DCE4F0",
+        "#38BDF8",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

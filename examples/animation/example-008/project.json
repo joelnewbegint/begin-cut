@@ -1,0 +1,19 @@
+{
+  "id": "example-008",
+  "title": "Paper Collage Animation",
+  "category": "Animation",
+  "style_id": "paper-collage",
+  "prompt": "Editorial Vox-style paper collage animation with torn cards and tape",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "vintage_film",
+    "bgm_style": "editorial_pulse"
+  }
+}

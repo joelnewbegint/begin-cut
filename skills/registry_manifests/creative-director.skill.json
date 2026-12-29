@@ -1,0 +1,39 @@
+{
+  "id": "creative-director",
+  "name": "Universal Creative Director",
+  "category": "story_creative",
+  "version": "1.0.0",
+  "capabilities": [
+    "story_generation",
+    "scriptwriting",
+    "storyboard",
+    "shot_planning",
+    "emotional_analysis"
+  ],
+  "inputs": [
+    "prompt",
+    "script"
+  ],
+  "outputs": [
+    "storyboard",
+    "script",
+    "timeline"
+  ],
+  "dependencies": [],
+  "supported_languages": [
+    "ta",
+    "en",
+    "tanglish",
+    "hi",
+    "te",
+    "ml",
+    "kn"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 95,
+  "fallback": null,
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

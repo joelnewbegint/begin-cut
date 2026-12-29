@@ -1,0 +1,82 @@
+{
+  "title": "Emotional Short Story",
+  "language": "ta",
+  "style": {
+    "id": "dream-sequence",
+    "num": 36,
+    "name": "Dream Sequence",
+    "category": "stylized",
+    "palette": [
+      "#1B1734",
+      "#C4B5FD",
+      "#FBCFE8",
+      "#FEF3C7"
+    ],
+    "typography": "serif_regular",
+    "color_preset": "golden_hour",
+    "bgm_style": "warm_drone",
+    "camera": "vertigo_dolly_zoom",
+    "transition": "lens_blur",
+    "lighting": "soft_bloom",
+    "motif": "dream",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "அந்த மழை மாலையில் பழைய புத்தகம் திறந்தது.",
+      "narration": "அந்த மழை மாலையில் பழைய புத்தகம் திறந்தது.",
+      "duration": 4.0,
+      "motif": "dream",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#1B1734",
+        "#C4B5FD",
+        "#FBCFE8",
+        "#FEF3C7"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "அதனுள் அம்மாவின் கையெழுத்து சிரித்தது.",
+      "narration": "அதனுள் அம்மாவின் கையெழுத்து சிரித்தது.",
+      "duration": 4.0,
+      "motif": "dream",
+      "camera": "pan",
+      "transition_in": "lens_blur",
+      "palette": [
+        "#1B1734",
+        "#C4B5FD",
+        "#FBCFE8",
+        "#FEF3C7"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "காலம் கடந்தாலும் அன்பு மறையாது.",
+      "narration": "காலம் கடந்தாலும் அன்பு மறையாது.",
+      "duration": 4.0,
+      "motif": "dream",
+      "camera": "push_in",
+      "transition_in": "lens_blur",
+      "palette": [
+        "#1B1734",
+        "#C4B5FD",
+        "#FBCFE8",
+        "#FEF3C7"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

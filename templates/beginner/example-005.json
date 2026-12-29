@@ -1,0 +1,19 @@
+{
+  "id": "example-005",
+  "title": "Cinematic Horror Introduction",
+  "category": "Cinematic Storytelling",
+  "style_id": "horror-storytelling",
+  "prompt": "Cinematic horror intro with flickering shadows and dark crimson highlights",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "dark_crime",
+    "bgm_style": "suspense_pulse"
+  }
+}

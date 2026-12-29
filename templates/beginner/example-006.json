@@ -1,0 +1,19 @@
+{
+  "id": "example-006",
+  "title": "Emotional Short Story",
+  "category": "Cinematic Storytelling",
+  "style_id": "dream-sequence",
+  "prompt": "அம்மாவின் பழைய கடிதம் — emotional Tamil short story",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "golden_hour",
+    "bgm_style": "warm_drone"
+  }
+}

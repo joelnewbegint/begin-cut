@@ -1,0 +1,19 @@
+{
+  "id": "example-004",
+  "title": "Missing Person Documentary",
+  "category": "Cinematic Storytelling",
+  "style_id": "vintage-documentary",
+  "prompt": "Missing person documentary with archival paper tones and film scratches",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "vintage_film",
+    "bgm_style": "docu_ambient"
+  }
+}

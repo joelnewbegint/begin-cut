@@ -1,0 +1,82 @@
+{
+  "title": "Historical Timeline",
+  "language": "en",
+  "style": {
+    "id": "historical-storytelling",
+    "num": 20,
+    "name": "Historical Storytelling",
+    "category": "documentary",
+    "palette": [
+      "#241A12",
+      "#EADAB8",
+      "#C8963E",
+      "#8B2635"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "vintage_film",
+    "bgm_style": "warm_drone",
+    "camera": "pan",
+    "transition": "ink_spread",
+    "lighting": "torch_warm",
+    "motif": "timeline",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "1920: Silent reels flickered in crowded ha",
+      "narration": "1920: Silent reels flickered in crowded halls.",
+      "duration": 4.0,
+      "motif": "timeline",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#241A12",
+        "#EADAB8",
+        "#C8963E",
+        "#8B2635"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "1985: Digital nonlinear editing changed ci",
+      "narration": "1985: Digital nonlinear editing changed cinema.",
+      "duration": 4.0,
+      "motif": "timeline",
+      "camera": "pan",
+      "transition_in": "ink_spread",
+      "palette": [
+        "#241A12",
+        "#EADAB8",
+        "#C8963E",
+        "#8B2635"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "2026: One skill directs every frame locall",
+      "narration": "2026: One skill directs every frame locally.",
+      "duration": 4.0,
+      "motif": "timeline",
+      "camera": "push_in",
+      "transition_in": "ink_spread",
+      "palette": [
+        "#241A12",
+        "#EADAB8",
+        "#C8963E",
+        "#8B2635"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

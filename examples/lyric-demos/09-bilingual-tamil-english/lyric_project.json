@@ -1,0 +1,73 @@
+{
+  "title": "09-bilingual-tamil-english",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 123.0,
+  "beats_detected": 20,
+  "typography_preset": "golden-cinematic-lyrics",
+  "handwriting": true,
+  "colour_preset": "golden_hour",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "வானம் முழுவதும் பொன்னிற நினைவுகள்.",
+      "concept": "memories",
+      "visual_direction": "Scene 1: Atmospheric memories visual composition using collage motif, smooth parallax_movement, selective dust, film_scratches overlay.",
+      "motif": "collage",
+      "effects": [
+        "dust",
+        "film_scratches"
+      ],
+      "color_preset": "vintage_tamil_cinema",
+      "camera": "parallax_movement",
+      "transition": "photo_flip"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "உன் புன்னகை என் புதிய விடியல்.",
+      "concept": "hope",
+      "visual_direction": "Scene 2: Atmospheric hope visual composition using title_sequence motif, smooth crane_shot, selective light_rays, golden_particles overlay.",
+      "motif": "title_sequence",
+      "effects": [
+        "light_rays",
+        "golden_particles"
+      ],
+      "color_preset": "golden_hour",
+      "camera": "crane_shot",
+      "transition": "golden_light_sweep"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 4.472,
+      "text": "வானம் முழுவதும் பொன்னிற நினைவுகள்.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 4.481,
+      "end_s": 9.75,
+      "text": "உன் புன்னகை என் புதிய விடியல்.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/09-bilingual-tamil-english/09-bilingual-tamil-english.mp4"
+}

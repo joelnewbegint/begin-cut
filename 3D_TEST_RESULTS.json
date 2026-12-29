@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-29T17:47:56Z",
+  "module": "BEGIN CUT 3D STUDIO",
+  "suite": "tests/test_phase21_3d_studio.py",
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "tests": [
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_3d_catalog_and_styles",
+      "time_s": 0.002,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_mesh_generation_validation_and_export",
+      "time_s": 0.039,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_rig_validation_and_body_actions",
+      "time_s": 0.0,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_tamil_lip_sync_and_fallback",
+      "time_s": 0.0,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_physics_simulations",
+      "time_s": 0.002,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_blender_and_threejs_generators",
+      "time_s": 0.001,
+      "status": "passed"
+    },
+    {
+      "classname": "tests.test_phase21_3d_studio",
+      "name": "test_3d_director_plan_and_real_mp4_render",
+      "time_s": 1.123,
+      "status": "passed"
+    }
+  ],
+  "visual_contact_sheet_inspected": true,
+  "visual_inspection_notes": [
+    "3d-01 tamil-village-morning: Tiled house, temple gopuram, two articulated figures, warm floor grid and golden particles visible.",
+    "3d-06 isometric-crime-investigation: Dark navy grid, evidence blocks, red marker, yellow detective figure visible.",
+    "3d-08 character-walk-run: Yellow articulated figure beside golden stepped tower visible.",
+    "3d-16 rigid-body-domino: Blue and gold domino chain toppling smoothly via Newtonian rigid-body sim.",
+    "3d-21 luxury-perfume-ad: Golden bottle turntable on dark plinth with warm particles visible.",
+    "3d-25 golden-tamil-3d-lyrics: HarfBuzz Tamil text '\u0ba4\u0b99\u0bcd\u0b95\u0bae\u0bc7' rendered cleanly without broken vowel clusters."
+  ]
+}

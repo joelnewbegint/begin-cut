@@ -1,0 +1,30 @@
+{
+  "primary_mesh": "temple_gopuram",
+  "obj_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-25_golden-tamil-3d-lyrics/assets/temple_gopuram.obj",
+  "mesh_validation": {
+    "valid": true,
+    "issues": [],
+    "vertex_count": 48,
+    "face_count": 72,
+    "duplicate_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "bbox_min": [
+      -1.6,
+      0.0,
+      -1.2
+    ],
+    "bbox_max": [
+      1.6,
+      4.3,
+      1.2
+    ],
+    "dimensions": [
+      3.2,
+      4.3,
+      2.4
+    ]
+  },
+  "blender_script": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-25_golden-tamil-3d-lyrics/scene_blender.py",
+  "threejs_preview": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-25_golden-tamil-3d-lyrics/preview_threejs.html"
+}

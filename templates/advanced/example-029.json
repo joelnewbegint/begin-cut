@@ -1,0 +1,19 @@
+{
+  "id": "example-029",
+  "title": "Animated Tamil Typography",
+  "category": "Social Media",
+  "style_id": "golden-kinetic-typography",
+  "prompt": "தங்க நிற தமிழ் எழுத்தோவியம் — golden kinetic Tamil typography",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "golden_hour",
+    "bgm_style": "warm_drone"
+  }
+}

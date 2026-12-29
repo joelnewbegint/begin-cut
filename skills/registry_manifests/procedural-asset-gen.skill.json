@@ -1,0 +1,31 @@
+{
+  "id": "procedural-asset-gen",
+  "name": "Procedural Visual & Thumbnail Assets",
+  "category": "asset_generation",
+  "version": "1.0.0",
+  "capabilities": [
+    "procedural_backgrounds",
+    "thumbnail_generation",
+    "character_profiles",
+    "texture_generation"
+  ],
+  "inputs": [
+    "prompt"
+  ],
+  "outputs": [
+    "png",
+    "webp",
+    "obj"
+  ],
+  "dependencies": [],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "local",
+  "requires_gpu": false,
+  "priority": 82,
+  "fallback": null,
+  "status": "active",
+  "cost_inr": 0,
+  "license": "MIT"
+}

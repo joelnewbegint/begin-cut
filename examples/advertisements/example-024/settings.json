@@ -1,0 +1,9 @@
+{
+  "aspect": "16:9",
+  "color_preset": "cinematic_warm",
+  "bgm_style": "editorial_pulse",
+  "effects": [
+    "bokeh"
+  ],
+  "engine": "python_procedural"
+}

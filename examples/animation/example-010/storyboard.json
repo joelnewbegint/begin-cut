@@ -1,0 +1,82 @@
+{
+  "title": "2.5D Parallax Storytelling",
+  "language": "en",
+  "style": {
+    "id": "2-5d-parallax",
+    "num": 10,
+    "name": "2.5D Parallax",
+    "category": "animation",
+    "palette": [
+      "#101828",
+      "#F2E9D8",
+      "#F5C842",
+      "#3B82F6"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "cinematic_warm",
+    "bgm_style": "editorial_pulse",
+    "camera": "parallax_movement",
+    "transition": "parallax_reveal",
+    "lighting": "layered_depth",
+    "motif": "parallax",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Foreground silhouettes glide ahead of dist",
+      "narration": "Foreground silhouettes glide ahead of distant peaks.",
+      "duration": 3.333,
+      "motif": "parallax",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#101828",
+        "#F2E9D8",
+        "#F5C842",
+        "#3B82F6"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Depth turns a flat illustration into cinem",
+      "narration": "Depth turns a flat illustration into cinema.",
+      "duration": 3.333,
+      "motif": "parallax",
+      "camera": "pan",
+      "transition_in": "parallax_reveal",
+      "palette": [
+        "#101828",
+        "#F2E9D8",
+        "#F5C842",
+        "#3B82F6"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Step gently through the story layers.",
+      "narration": "Step gently through the story layers.",
+      "duration": 3.334,
+      "motif": "parallax",
+      "camera": "push_in",
+      "transition_in": "parallax_reveal",
+      "palette": [
+        "#101828",
+        "#F2E9D8",
+        "#F5C842",
+        "#3B82F6"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

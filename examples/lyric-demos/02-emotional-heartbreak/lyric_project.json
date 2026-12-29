@@ -1,0 +1,72 @@
+{
+  "title": "02-emotional-heartbreak",
+  "aspect": "16:9",
+  "resolution": "1280x720",
+  "fps": 20,
+  "duration_s": 10.0,
+  "bpm": 87.6,
+  "beats_detected": 15,
+  "typography_preset": "smoke-dissolve-text",
+  "handwriting": false,
+  "colour_preset": "heartbreak_desaturation",
+  "audio_fx_preset": null,
+  "audio_fx_info": null,
+  "timing_precision": "line_level_estimated_beat_snapped",
+  "storyboard": [
+    {
+      "scene_index": 1,
+      "lyric": "பிரிவின் நிழலில் காலம் நின்றது.",
+      "concept": "waiting",
+      "visual_direction": "Scene 1: Atmospheric waiting visual composition using railway_mystery motif, smooth slow_push_in, selective mist, bokeh overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "mist",
+        "bokeh"
+      ],
+      "color_preset": "moody_blue",
+      "camera": "slow_push_in",
+      "transition": "lens_blur"
+    },
+    {
+      "scene_index": 2,
+      "lyric": "கண்ணீர் துளிகளில் பழைய கனவுகள்.",
+      "concept": "rain",
+      "visual_direction": "Scene 2: Atmospheric rain visual composition using railway_mystery motif, smooth slow_push_in, selective rain overlay.",
+      "motif": "railway_mystery",
+      "effects": [
+        "rain"
+      ],
+      "color_preset": "rainy_night",
+      "camera": "slow_push_in",
+      "transition": "rain_glass_transition"
+    }
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "start_s": 0.25,
+      "end_s": 5.0,
+      "text": "பிரிவின் நிழலில் காலம் நின்றது.",
+      "words": [],
+      "timestamps_authentic": false
+    },
+    {
+      "index": 2,
+      "start_s": 4.876,
+      "end_s": 9.75,
+      "text": "கண்ணீர் துளிகளில் பழைய கனவுகள்.",
+      "words": [],
+      "timestamps_authentic": false
+    }
+  ],
+  "subtitles": {
+    "srt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/lyrics.srt",
+    "ass": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/lyrics.ass",
+    "vtt": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/lyrics.vtt",
+    "json": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/lyrics.json"
+  },
+  "lrc": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/lyrics.lrc",
+  "thumbnail": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/thumbnail.webp",
+  "gif": null,
+  "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/lyric-demos/02-emotional-heartbreak/02-emotional-heartbreak.mp4"
+}

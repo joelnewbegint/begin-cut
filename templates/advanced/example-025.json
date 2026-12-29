@@ -1,0 +1,19 @@
+{
+  "id": "example-025",
+  "title": "Website Showcase",
+  "category": "Professional Editing",
+  "style_id": "minimal-vector-animation",
+  "prompt": "Clean minimal vector SaaS website showcase",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "natural_daylight",
+    "bgm_style": "tech_minimal"
+  }
+}

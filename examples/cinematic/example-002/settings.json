@@ -1,0 +1,10 @@
+{
+  "aspect": "16:9",
+  "color_preset": "dark_crime",
+  "bgm_style": "suspense_pulse",
+  "effects": [
+    "dust",
+    "cinematic_black_bars"
+  ],
+  "engine": "python_procedural"
+}

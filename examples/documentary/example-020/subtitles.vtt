@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:03.718
+Local CPU pipelines run at zero API cost.
+
+2
+00:00:03.778 --> 00:00:06.769
+Render times drop sharply with smart caching.
+
+3
+00:00:06.829 --> 00:00:09.820
+Six distinct formats ship from one timeline.

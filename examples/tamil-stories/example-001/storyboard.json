@@ -1,0 +1,83 @@
+{
+  "title": "Tamil Psychological Thriller",
+  "language": "ta",
+  "style": {
+    "id": "dark-psychological-thriller",
+    "num": 5,
+    "name": "Dark Psychological Thriller",
+    "category": "cinematic",
+    "palette": [
+      "#090B10",
+      "#94A3B8",
+      "#E11D48",
+      "#F5C842"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "cool_thriller",
+    "bgm_style": "suspense_pulse",
+    "camera": "dutch_angle",
+    "transition": "fade",
+    "lighting": "low_key",
+    "motif": "thriller",
+    "engines": [
+      "python_procedural",
+      "canvas",
+      "ffmpeg"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "இரவு மணி பன்னிரண்டு. அந்த அறையில் ஒரு நிழல",
+      "narration": "இரவு மணி பன்னிரண்டு. அந்த அறையில் ஒரு நிழல் நகர்ந்தது.",
+      "duration": 4.0,
+      "motif": "thriller",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#090B10",
+        "#94A3B8",
+        "#E11D48",
+        "#F5C842"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "பழைய கடிதத்தில் இருந்த பெயர் யாரையும் அதிர",
+      "narration": "பழைய கடிதத்தில் இருந்த பெயர் யாரையும் அதிர்ச்சிக்குள்ளாக்கியது.",
+      "duration": 4.0,
+      "motif": "thriller",
+      "camera": "pan",
+      "transition_in": "fade",
+      "palette": [
+        "#090B10",
+        "#94A3B8",
+        "#E11D48",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "கதவு திறந்தபோது உண்மை வெளிச்சத்துக்கு வந்த",
+      "narration": "கதவு திறந்தபோது உண்மை வெளிச்சத்துக்கு வந்தது.",
+      "duration": 4.0,
+      "motif": "thriller",
+      "camera": "push_in",
+      "transition_in": "fade",
+      "palette": [
+        "#090B10",
+        "#94A3B8",
+        "#E11D48",
+        "#F5C842"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

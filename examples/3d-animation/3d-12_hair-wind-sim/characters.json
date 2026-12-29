@@ -1,0 +1,82 @@
+{
+  "characters": [
+    {
+      "id": "meera",
+      "name": "Meera",
+      "archetype": "stylized_cinematic",
+      "age": 23,
+      "skin_tone": "#b57c56",
+      "hair": "long_braid_with_jasmine",
+      "eyes": "large_dark_expressive",
+      "clothing": "maroon_silk_half_saree_gold_zari",
+      "jewellery": [
+        "gold_jhumkas",
+        "bangles",
+        "small_black_bindi"
+      ],
+      "voice_id": "ta-IN-PallaviNeural",
+      "height_m": 1.63,
+      "expressions": [
+        "neutral",
+        "shy_smile",
+        "joyful",
+        "emotional",
+        "surprised",
+        "sad"
+      ],
+      "turnaround_views": [
+        "front",
+        "side_left",
+        "side_right",
+        "back",
+        "three_quarter",
+        "facial_closeup",
+        "expression_sheet",
+        "costume_sheet"
+      ]
+    },
+    {
+      "id": "arin",
+      "name": "Arin",
+      "archetype": "stylized_cinematic",
+      "age": 25,
+      "skin_tone": "#ab734e",
+      "hair": "short_wavy_black",
+      "beard": "light_trim",
+      "clothing": "cream_cotton_shirt_white_veshti_gold_border",
+      "jewellery": [],
+      "voice_id": "ta-IN-ValluvarNeural",
+      "height_m": 1.76,
+      "expressions": [
+        "neutral",
+        "warm_smile",
+        "caring",
+        "serious",
+        "surprised",
+        "emotional"
+      ],
+      "turnaround_views": [
+        "front",
+        "side_left",
+        "side_right",
+        "back",
+        "three_quarter",
+        "facial_closeup",
+        "expression_sheet",
+        "costume_sheet"
+      ]
+    }
+  ],
+  "rig_validation": {
+    "valid": true,
+    "bone_count": 18,
+    "feet_grounded": true,
+    "symmetry_ok": true,
+    "issues": [],
+    "visual_review_required": [
+      "weight_painting_deformation",
+      "cloth_interpenetration",
+      "facial_micro_expressions"
+    ]
+  }
+}

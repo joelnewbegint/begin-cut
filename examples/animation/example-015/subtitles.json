@@ -1,0 +1,122 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.956,
+      "text": "BOOM! The signal broke through the clouds!",
+      "lang": "en",
+      "words": [
+        {
+          "text": "BOOM!",
+          "start": 0.3,
+          "end": 0.822
+        },
+        {
+          "text": "The",
+          "start": 0.822,
+          "end": 1.344
+        },
+        {
+          "text": "signal",
+          "start": 1.344,
+          "end": 1.867
+        },
+        {
+          "text": "broke",
+          "start": 1.867,
+          "end": 2.389
+        },
+        {
+          "text": "through",
+          "start": 2.389,
+          "end": 2.911
+        },
+        {
+          "text": "the",
+          "start": 2.911,
+          "end": 3.433
+        },
+        {
+          "text": "clouds!",
+          "start": 3.433,
+          "end": 3.956
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 4.016,
+      "end": 6.627,
+      "text": "Zoom straight into panel two.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Zoom",
+          "start": 4.016,
+          "end": 4.538
+        },
+        {
+          "text": "straight",
+          "start": 4.538,
+          "end": 5.06
+        },
+        {
+          "text": "into",
+          "start": 5.06,
+          "end": 5.582
+        },
+        {
+          "text": "panel",
+          "start": 5.582,
+          "end": 6.104
+        },
+        {
+          "text": "two.",
+          "start": 6.104,
+          "end": 6.627
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.687,
+      "end": 9.82,
+      "text": "Action bursts beyond the ink border.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Action",
+          "start": 6.687,
+          "end": 7.209
+        },
+        {
+          "text": "bursts",
+          "start": 7.209,
+          "end": 7.731
+        },
+        {
+          "text": "beyond",
+          "start": 7.731,
+          "end": 8.253
+        },
+        {
+          "text": "the",
+          "start": 8.253,
+          "end": 8.776
+        },
+        {
+          "text": "ink",
+          "start": 8.776,
+          "end": 9.298
+        },
+        {
+          "text": "border.",
+          "start": 9.298,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

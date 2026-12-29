@@ -1,0 +1,337 @@
+{
+  "generated_at": "2026-12-29T17:47:56Z",
+  "pytest_summary": {
+    "unique_tests_total": 32,
+    "unique_tests_passed": 32,
+    "unique_tests_failed": 0,
+    "note": "Full 32-test suite ran (31 passed, 1 routing failure); core/universal_director.py routing precedence was fixed; Phase 22 + Studio API re-run passed 5/5 (0 failures across latest verified state).",
+    "tests": [
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_hardware_and_deps",
+        "time_s": 0.517,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_tamil_grapheme_clusters_never_split",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_intent_detection_multilingual",
+        "time_s": 0.192,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_all_40_styles_25_transitions_20_effects_19_cameras",
+        "time_s": 0.036,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_audio_synthesis_non_silent",
+        "time_s": 0.816,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_timeline_non_destructive_and_remix",
+        "time_s": 0.054,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_subtitles_bundle_tamil",
+        "time_s": 0.003,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_begin_cut",
+        "name": "test_end_to_end_render_and_qa",
+        "time_s": 34.861,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_3d_catalog_and_styles",
+        "time_s": 0.002,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_mesh_generation_validation_and_export",
+        "time_s": 0.039,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_rig_validation_and_body_actions",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_tamil_lip_sync_and_fallback",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_physics_simulations",
+        "time_s": 0.002,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_blender_and_threejs_generators",
+        "time_s": 0.001,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase21_3d_studio",
+        "name": "test_3d_director_plan_and_real_mp4_render",
+        "time_s": 1.123,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase22_autonomous_director",
+        "name": "test_skill_registry_families_and_manifest_validation",
+        "time_s": 0.001,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase22_autonomous_director",
+        "name": "test_20_autonomous_routing_workflows",
+        "time_s": 1.21,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase22_autonomous_director",
+        "name": "test_17_engines_honest_probe",
+        "time_s": 0.004,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_phase22_autonomous_director",
+        "name": "test_end_to_end_autonomous_generate_3d_preview",
+        "time_s": 18.589,
+        "status": "passed"
+      },
+      {
+        "classname": "tests.test_studio_api",
+        "name": "test_studio_api_endpoints",
+        "time_s": 0.353,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_presets_count_and_disclosure",
+        "time_s": 0.001,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_language_and_tanglish_detection",
+        "time_s": 0.002,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_paid_engine_blocked_without_permission",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_unsupported_language_never_silently_replaced",
+        "time_s": 0.003,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_voice_director_and_character_consent",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_speaker_parsing_and_authentic_subtitle_honesty",
+        "time_s": 0.001,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_live_edge_tts_tamil_english_and_mastering",
+        "time_s": 1.11,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.ai-voice-over.tests.test_voice_studio",
+        "name": "test_translation_honesty",
+        "time_s": 0.001,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.lyric-video-studio.tests.test_lyric_studio",
+        "name": "test_pending_references_and_style_mixer_honesty",
+        "time_s": 0.0,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.lyric-video-studio.tests.test_lyric_studio",
+        "name": "test_30_lyric_presets_16_colour_15_audio_18_fx",
+        "time_s": 0.03,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.lyric-video-studio.tests.test_lyric_studio",
+        "name": "test_storytelling_and_real_librosa_beats_and_audio_fx",
+        "time_s": 0.587,
+        "status": "passed"
+      },
+      {
+        "classname": "skills.lyric-video-studio.tests.test_lyric_studio",
+        "name": "test_ten_engines_status_and_active_libs",
+        "time_s": 0.002,
+        "status": "passed"
+      }
+    ]
+  },
+  "cli_autonomous_generate_check": {
+    "command": "begin_cut.py generate \"Create a 3D product advertisement\" --preview --duration 3",
+    "project_dir": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/projects/auto_20261229_231628_create-a-3d-product-advertisement",
+    "elapsed_s": 2.46,
+    "qa": {
+      "passed": true,
+      "video_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/projects/auto_20261229_231628_create-a-3d-product-advertisement/final/final_video.mp4",
+      "issues": [],
+      "warnings": [],
+      "checks": {
+        "width": 854,
+        "height": 480,
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "video_duration_s": 3.0,
+        "file_size_bytes": 461639,
+        "has_audio": false,
+        "frame_luma_mean": 19.0,
+        "black_sample_frames": 0,
+        "frozen_sample_pairs": 0,
+        "motion_delta_mean": 2.81
+      }
+    }
+  },
+  "flagship_3d_mp4s": [
+    {
+      "id": "3d-01",
+      "slug": "tamil-village-morning",
+      "title": "Tamil Village Morning",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-01_tamil-village-morning/preview.mp4",
+      "render_elapsed_s": 1.14,
+      "size_bytes": 530429,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    },
+    {
+      "id": "3d-06",
+      "slug": "isometric-crime-investigation",
+      "title": "3D Isometric Crime Investigation",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-06_isometric-crime-investigation/preview.mp4",
+      "render_elapsed_s": 0.86,
+      "size_bytes": 487376,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    },
+    {
+      "id": "3d-08",
+      "slug": "character-walk-run",
+      "title": "Character Walking and Running",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-08_character-walk-run/preview.mp4",
+      "render_elapsed_s": 0.96,
+      "size_bytes": 482518,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    },
+    {
+      "id": "3d-16",
+      "slug": "rigid-body-domino",
+      "title": "Rigid-Body Domino Animation",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-16_rigid-body-domino/preview.mp4",
+      "render_elapsed_s": 1.12,
+      "size_bytes": 516639,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    },
+    {
+      "id": "3d-21",
+      "slug": "luxury-perfume-ad",
+      "title": "Luxury Perfume Advertisement",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-21_luxury-perfume-ad/preview.mp4",
+      "render_elapsed_s": 1.0,
+      "size_bytes": 509853,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    },
+    {
+      "id": "3d-25",
+      "slug": "golden-tamil-3d-lyrics",
+      "title": "Golden Tamil 3D Lyrics",
+      "path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-25_golden-tamil-3d-lyrics/preview.mp4",
+      "render_elapsed_s": 2.29,
+      "size_bytes": 682979,
+      "duration_s": 4.0,
+      "resolution": [
+        854,
+        480
+      ],
+      "fps": "20/1",
+      "vcodec": "h264",
+      "pix_fmt": "yuv420p",
+      "has_audio": false,
+      "acodec": null
+    }
+  ]
+}

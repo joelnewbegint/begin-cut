@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.25,
+      "end": 4.568,
+      "text": "Depth awakens every floating verse.",
+      "lang": "ta"
+    },
+    {
+      "index": 2,
+      "start": 4.598,
+      "end": 9.75,
+      "text": "Moving smoothly through light and shadow.",
+      "lang": "ta"
+    }
+  ]
+}

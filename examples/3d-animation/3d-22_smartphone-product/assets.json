@@ -1,0 +1,30 @@
+{
+  "primary_mesh": "perfume_bottle",
+  "obj_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-22_smartphone-product/assets/perfume_bottle.obj",
+  "mesh_validation": {
+    "valid": true,
+    "issues": [],
+    "vertex_count": 32,
+    "face_count": 48,
+    "duplicate_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "bbox_min": [
+      -0.575,
+      0.1,
+      -0.34
+    ],
+    "bbox_max": [
+      0.575,
+      2.41,
+      0.37
+    ],
+    "dimensions": [
+      1.15,
+      2.31,
+      0.71
+    ]
+  },
+  "blender_script": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-22_smartphone-product/scene_blender.py",
+  "threejs_preview": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-22_smartphone-product/preview_threejs.html"
+}

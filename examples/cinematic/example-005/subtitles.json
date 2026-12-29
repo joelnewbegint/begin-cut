@@ -1,0 +1,127 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.763,
+      "text": "Never knock twice after the wind stops.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Never",
+          "start": 0.3,
+          "end": 0.795
+        },
+        {
+          "text": "knock",
+          "start": 0.795,
+          "end": 1.289
+        },
+        {
+          "text": "twice",
+          "start": 1.289,
+          "end": 1.784
+        },
+        {
+          "text": "after",
+          "start": 1.784,
+          "end": 2.279
+        },
+        {
+          "text": "the",
+          "start": 2.279,
+          "end": 2.774
+        },
+        {
+          "text": "wind",
+          "start": 2.774,
+          "end": 3.268
+        },
+        {
+          "text": "stops.",
+          "start": 3.268,
+          "end": 3.763
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.823,
+      "end": 6.297,
+      "text": "The hallway remembers every footstep.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "The",
+          "start": 3.823,
+          "end": 4.318
+        },
+        {
+          "text": "hallway",
+          "start": 4.318,
+          "end": 4.813
+        },
+        {
+          "text": "remembers",
+          "start": 4.813,
+          "end": 5.307
+        },
+        {
+          "text": "every",
+          "start": 5.307,
+          "end": 5.802
+        },
+        {
+          "text": "footstep.",
+          "start": 5.802,
+          "end": 6.297
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.357,
+      "end": 9.82,
+      "text": "Turn around before the lamp goes out.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Turn",
+          "start": 6.357,
+          "end": 6.852
+        },
+        {
+          "text": "around",
+          "start": 6.852,
+          "end": 7.346
+        },
+        {
+          "text": "before",
+          "start": 7.346,
+          "end": 7.841
+        },
+        {
+          "text": "the",
+          "start": 7.841,
+          "end": 8.336
+        },
+        {
+          "text": "lamp",
+          "start": 8.336,
+          "end": 8.831
+        },
+        {
+          "text": "goes",
+          "start": 8.831,
+          "end": 9.325
+        },
+        {
+          "text": "out.",
+          "start": 9.325,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

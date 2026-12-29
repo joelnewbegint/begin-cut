@@ -1,0 +1,15 @@
+{
+  "mcp_server": "blender-mcp",
+  "command": "/home/erjoel/.local/bin/blender-mcp",
+  "args": [],
+  "addon_path": "/home/erjoel/.local/opt/blender-mcp/addon.py",
+  "blender_binary": "/home/erjoel/.local/bin/blender",
+  "upstream_repo": "https://github.com/ahujasid/blender-mcp.git",
+  "license": "MIT",
+  "setup_steps": [
+    "1. Open Blender 4.5 LTS: ~/.local/bin/blender",
+    "2. Go to Edit -> Preferences -> Add-ons -> Install from Disk -> select /home/erjoel/.local/opt/blender-mcp/addon.py",
+    "3. Enable 'Interface: Blender MCP', press N in the 3D Viewport -> BlenderMCP tab -> click 'Connect to Claude/MCP'.",
+    "4. Add {\"blender\": {\"command\": \"/home/erjoel/.local/bin/blender-mcp\", \"args\": []}} to your MCP client config when ready."
+  ]
+}

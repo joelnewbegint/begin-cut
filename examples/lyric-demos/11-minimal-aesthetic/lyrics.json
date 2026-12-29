@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.25,
+      "end": 3.792,
+      "text": "quiet coffee. soft morning light.",
+      "lang": "ta"
+    },
+    {
+      "index": 2,
+      "start": 3.924,
+      "end": 8.75,
+      "text": "just stay right here for a moment.",
+      "lang": "ta"
+    }
+  ]
+}

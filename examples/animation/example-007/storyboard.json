@@ -1,0 +1,82 @@
+{
+  "title": "Stickman Comedy",
+  "language": "en",
+  "style": {
+    "id": "stickman-animation",
+    "num": 7,
+    "name": "Stickman Animation",
+    "category": "animation",
+    "palette": [
+      "#FAF6EE",
+      "#18181B",
+      "#2563EB",
+      "#F59E0B"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "natural_daylight",
+    "bgm_style": "playful_bounce",
+    "camera": "wide_establishing",
+    "transition": "whip_pan",
+    "lighting": "daylight_clean",
+    "motif": "stickman",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Monday morning: time to conquer the inbox!",
+      "narration": "Monday morning: time to conquer the inbox!",
+      "duration": 4.0,
+      "motif": "stickman",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#FAF6EE",
+        "#18181B",
+        "#2563EB",
+        "#F59E0B"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Wait... why are there 412 unread messages?",
+      "narration": "Wait... why are there 412 unread messages?",
+      "duration": 4.0,
+      "motif": "stickman",
+      "camera": "pan",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#FAF6EE",
+        "#18181B",
+        "#2563EB",
+        "#F59E0B"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Coffee activated. Strategy aborted!",
+      "narration": "Coffee activated. Strategy aborted!",
+      "duration": 4.0,
+      "motif": "stickman",
+      "camera": "push_in",
+      "transition_in": "whip_pan",
+      "palette": [
+        "#FAF6EE",
+        "#18181B",
+        "#2563EB",
+        "#F59E0B"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

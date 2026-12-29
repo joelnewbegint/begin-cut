@@ -1,0 +1,142 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.927,
+      "text": "On October twelfth, the lighthouse keeper vanished.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "On",
+          "start": 0.3,
+          "end": 0.818
+        },
+        {
+          "text": "October",
+          "start": 0.818,
+          "end": 1.336
+        },
+        {
+          "text": "twelfth,",
+          "start": 1.336,
+          "end": 1.855
+        },
+        {
+          "text": "the",
+          "start": 1.855,
+          "end": 2.373
+        },
+        {
+          "text": "lighthouse",
+          "start": 2.373,
+          "end": 2.891
+        },
+        {
+          "text": "keeper",
+          "start": 2.891,
+          "end": 3.409
+        },
+        {
+          "text": "vanished.",
+          "start": 3.409,
+          "end": 3.927
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.987,
+      "end": 7.615,
+      "text": "His logbook stopped mid-sentence beside the radio.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "His",
+          "start": 3.987,
+          "end": 4.505
+        },
+        {
+          "text": "logbook",
+          "start": 4.505,
+          "end": 5.024
+        },
+        {
+          "text": "stopped",
+          "start": 5.024,
+          "end": 5.542
+        },
+        {
+          "text": "mid-sentence",
+          "start": 5.542,
+          "end": 6.06
+        },
+        {
+          "text": "beside",
+          "start": 6.06,
+          "end": 6.578
+        },
+        {
+          "text": "the",
+          "start": 6.578,
+          "end": 7.096
+        },
+        {
+          "text": "radio.",
+          "start": 7.096,
+          "end": 7.615
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.675,
+      "end": 11.82,
+      "text": "Search teams mapped every cove for a decade.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Search",
+          "start": 7.675,
+          "end": 8.193
+        },
+        {
+          "text": "teams",
+          "start": 8.193,
+          "end": 8.711
+        },
+        {
+          "text": "mapped",
+          "start": 8.711,
+          "end": 9.229
+        },
+        {
+          "text": "every",
+          "start": 9.229,
+          "end": 9.747
+        },
+        {
+          "text": "cove",
+          "start": 9.747,
+          "end": 10.265
+        },
+        {
+          "text": "for",
+          "start": 10.265,
+          "end": 10.784
+        },
+        {
+          "text": "a",
+          "start": 10.784,
+          "end": 11.302
+        },
+        {
+          "text": "decade.",
+          "start": 11.302,
+          "end": 11.82
+        }
+      ]
+    }
+  ]
+}

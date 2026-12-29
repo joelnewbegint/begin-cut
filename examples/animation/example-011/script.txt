@@ -1,0 +1,3 @@
+Room B — 3D spatial reconstruction active.
+Measure the corridor angle and tower height.
+Every trajectory aligns to the final clue.

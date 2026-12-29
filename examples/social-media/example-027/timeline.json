@@ -1,0 +1,197 @@
+{
+  "id": "tl-example-027",
+  "title": "Instagram Reel",
+  "width": 540,
+  "height": 960,
+  "fps": 20,
+  "aspect": "9:16",
+  "style_id": "social-media-motion-graphics",
+  "color_preset": "teal_and_orange",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Stop scrolling for 10 seconds!",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "Stop scrolling for 10 seconds!",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "One skill builds every visual style.",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "One skill builds every visual style.",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Save this reel and start creating.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "whip_pan"
+      },
+      "metadata": {
+        "motif": "social_pop",
+        "narration": "Save this reel and start creating.",
+        "palette": [
+          "#0F0F14",
+          "#F5C842",
+          "#FB7185",
+          "#22D3EE"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.065,
+      "text": "Stop scrolling for 10 seconds!",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Stop",
+          "start": 0.3,
+          "end": 0.853
+        },
+        {
+          "text": "scrolling",
+          "start": 0.853,
+          "end": 1.406
+        },
+        {
+          "text": "for",
+          "start": 1.406,
+          "end": 1.959
+        },
+        {
+          "text": "10",
+          "start": 1.959,
+          "end": 2.512
+        },
+        {
+          "text": "seconds!",
+          "start": 2.512,
+          "end": 3.065
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.125,
+      "end": 6.442,
+      "text": "One skill builds every visual style.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "One",
+          "start": 3.125,
+          "end": 3.678
+        },
+        {
+          "text": "skill",
+          "start": 3.678,
+          "end": 4.231
+        },
+        {
+          "text": "builds",
+          "start": 4.231,
+          "end": 4.784
+        },
+        {
+          "text": "every",
+          "start": 4.784,
+          "end": 5.336
+        },
+        {
+          "text": "visual",
+          "start": 5.336,
+          "end": 5.889
+        },
+        {
+          "text": "style.",
+          "start": 5.889,
+          "end": 6.442
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.502,
+      "end": 9.82,
+      "text": "Save this reel and start creating.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Save",
+          "start": 6.502,
+          "end": 7.055
+        },
+        {
+          "text": "this",
+          "start": 7.055,
+          "end": 7.608
+        },
+        {
+          "text": "reel",
+          "start": 7.608,
+          "end": 8.161
+        },
+        {
+          "text": "and",
+          "start": 8.161,
+          "end": 8.714
+        },
+        {
+          "text": "start",
+          "start": 8.714,
+          "end": 9.267
+        },
+        {
+          "text": "creating.",
+          "start": 9.267,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

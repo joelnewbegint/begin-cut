@@ -1,0 +1,82 @@
+{
+  "title": "Cinematic Logo Reveal",
+  "language": "en",
+  "style": {
+    "id": "cinematic-title-sequence",
+    "num": 33,
+    "name": "Cinematic Title Sequence",
+    "category": "cinematic",
+    "palette": [
+      "#070709",
+      "#F5C842",
+      "#F4EFE2",
+      "#5C471E"
+    ],
+    "typography": "serif_bold",
+    "color_preset": "cinematic_warm",
+    "bgm_style": "suspense_pulse",
+    "camera": "dramatic_reveal",
+    "transition": "cinematic_shutter",
+    "lighting": "anamorphic_rim",
+    "motif": "title_sequence",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "fast"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "ONE SKILL",
+      "narration": "ONE SKILL",
+      "duration": 3.333,
+      "motif": "title_sequence",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#070709",
+        "#F5C842",
+        "#F4EFE2",
+        "#5C471E"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "EVERY STORY",
+      "narration": "EVERY STORY",
+      "duration": 3.333,
+      "motif": "title_sequence",
+      "camera": "pan",
+      "transition_in": "cinematic_shutter",
+      "palette": [
+        "#070709",
+        "#F5C842",
+        "#F4EFE2",
+        "#5C471E"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "BEGIN CUT",
+      "narration": "BEGIN CUT",
+      "duration": 3.334,
+      "motif": "title_sequence",
+      "camera": "push_in",
+      "transition_in": "cinematic_shutter",
+      "palette": [
+        "#070709",
+        "#F5C842",
+        "#F4EFE2",
+        "#5C471E"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

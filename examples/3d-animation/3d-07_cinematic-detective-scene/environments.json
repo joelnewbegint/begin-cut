@@ -1,0 +1,30 @@
+{
+  "category": "general",
+  "lighting": "dramatic",
+  "ground_color": [
+    42,
+    48,
+    58
+  ],
+  "props": [
+    "desk",
+    "evidence_board",
+    "lamp",
+    "chair"
+  ],
+  "id": "crime_investigation_room",
+  "lighting_cfg": {
+    "key_dir": [
+      0.95,
+      0.45,
+      0.2
+    ],
+    "key_color": [
+      1.0,
+      0.84,
+      0.65
+    ],
+    "ambient": 0.12,
+    "bg": "#08090e"
+  }
+}

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+projects/
+dist/
+studio/studio.db
+*.tmp
+cache/
+node_modules/
+.env
+.env.*
+# Keep scripts, JSON manifests, Blender/Three.js scaffolds & OBJ meshes; ignore heavy rendered media binaries
+examples/**/*.mp4
+examples/**/*.webm
+examples/**/*.mov
+examples/**/*.wav
+examples/**/*.mp3
+output/
+*.bak
+*.bak-*

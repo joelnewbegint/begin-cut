@@ -1,0 +1,82 @@
+{
+  "title": "Traditional Watercolor Animation",
+  "language": "en",
+  "style": {
+    "id": "traditional-watercolor",
+    "num": 9,
+    "name": "Traditional Watercolor",
+    "category": "animation",
+    "palette": [
+      "#F7F3EA",
+      "#1D4E89",
+      "#E07A5F",
+      "#81B29A"
+    ],
+    "typography": "serif_regular",
+    "color_preset": "cinematic_warm",
+    "bgm_style": "warm_drone",
+    "camera": "dolly_out",
+    "transition": "watercolor_reveal",
+    "lighting": "diffused_wash",
+    "motif": "watercolor",
+    "engines": [
+      "python_procedural",
+      "canvas"
+    ],
+    "perf": "balanced"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Soft pigment flows across cotton paper.",
+      "narration": "Soft pigment flows across cotton paper.",
+      "duration": 3.333,
+      "motif": "watercolor",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#F7F3EA",
+        "#1D4E89",
+        "#E07A5F",
+        "#81B29A"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Mountains emerge beneath a quiet amber moo",
+      "narration": "Mountains emerge beneath a quiet amber moon.",
+      "duration": 3.333,
+      "motif": "watercolor",
+      "camera": "pan",
+      "transition_in": "watercolor_reveal",
+      "palette": [
+        "#F7F3EA",
+        "#1D4E89",
+        "#E07A5F",
+        "#81B29A"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Every frame breathes like a living paintin",
+      "narration": "Every frame breathes like a living painting.",
+      "duration": 3.334,
+      "motif": "watercolor",
+      "camera": "push_in",
+      "transition_in": "watercolor_reveal",
+      "palette": [
+        "#F7F3EA",
+        "#1D4E89",
+        "#E07A5F",
+        "#81B29A"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 10.0
+}

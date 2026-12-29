@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-29T17:47:56Z",
+  "module": "BEGIN CUT 3D STUDIO",
+  "budget_inr": 0,
+  "source_redistribution_policy": "No third-party repository source or restricted AI weights are bundled or auto-installed.",
+  "repositories_evaluated": 26,
+  "repositories": [
+    {
+      "id": "blender",
+      "category": "core_engine",
+      "url": "https://github.com/blender/blender.git",
+      "license": "GPL-3.0",
+      "role": "Primary offline 3D production, Rigify, Cycles/EEVEE, cloth/fluid physics",
+      "integration": "optional_cli_subprocess_bpy",
+      "redistribute_source": false
+    },
+    {
+      "id": "blender-mcp",
+      "category": "core_engine",
+      "url": "https://github.com/ahujasid/blender-mcp.git",
+      "license": "MIT",
+      "role": "Optional MCP bridge controlling local Blender interactively",
+      "integration": "optional_mcp_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "three.js",
+      "category": "core_engine",
+      "url": "https://github.com/mrdoob/three.js.git",
+      "license": "MIT",
+      "role": "Lightweight interactive WebGL 3D previews",
+      "integration": "html_preview_generator",
+      "redistribute_source": false
+    },
+    {
+      "id": "react-three-fiber",
+      "category": "core_engine",
+      "url": "https://github.com/pmndrs/react-three-fiber.git",
+      "license": "MIT",
+      "role": "Optional React 3D viewport bindings",
+      "integration": "optional_frontend_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "drei",
+      "category": "core_engine",
+      "url": "https://github.com/pmndrs/drei.git",
+      "license": "MIT",
+      "role": "Optional R3F camera/lighting helpers",
+      "integration": "optional_frontend_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "Babylon.js",
+      "category": "core_engine",
+      "url": "https://github.com/BabylonJS/Babylon.js.git",
+      "license": "Apache-2.0",
+      "role": "Alternative web 3D engine",
+      "integration": "evaluated_optional_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "godot",
+      "category": "core_engine",
+      "url": "https://github.com/godotengine/godot.git",
+      "license": "MIT",
+      "role": "Optional real-time 3D rendering adapter",
+      "integration": "optional_cli_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "mediapipe",
+      "category": "character_motion",
+      "url": "https://github.com/google-ai-edge/mediapipe.git",
+      "license": "Apache-2.0",
+      "role": "Optional webcam/video pose, hand & facial landmark capture",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "openpose",
+      "category": "character_motion",
+      "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose.git",
+      "license": "Academic Non-Commercial (Restricted)",
+      "role": "Multi-person pose estimation (restricted commercial licence)",
+      "integration": "excluded_by_default_optional_hook",
+      "redistribute_source": false
+    },
+    {
+      "id": "freemocap",
+      "category": "character_motion",
+      "url": "https://github.com/freemocap/freemocap.git",
+      "license": "AGPL-3.0",
+      "role": "Optional markerless motion capture export importer (BVH/JSON)",
+      "integration": "optional_data_importer",
+      "redistribute_source": false
+    },
+    {
+      "id": "rhubarb-lip-sync",
+      "category": "character_motion",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync.git",
+      "license": "MIT",
+      "role": "Optional automated 2D/3D viseme lip-sync cue generator",
+      "integration": "optional_cli_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "makehuman",
+      "category": "character_motion",
+      "url": "https://github.com/makehumancommunity/makehuman.git",
+      "license": "AGPL-3.0 (models CC0)",
+      "role": "Optional humanoid base mesh importer",
+      "integration": "optional_asset_importer",
+      "redistribute_source": false
+    },
+    {
+      "id": "VRM-Addon-for-Blender",
+      "category": "character_motion",
+      "url": "https://github.com/saturday06/VRM-Addon-for-Blender.git",
+      "license": "MIT",
+      "role": "Optional VRM avatar import/export inside Blender",
+      "integration": "optional_blender_addon",
+      "redistribute_source": false
+    },
+    {
+      "id": "TripoSR",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/VAST-AI-Research/TripoSR.git",
+      "license": "MIT (check weights card)",
+      "role": "Optional fast single-image-to-3D (~6GB VRAM borderline)",
+      "integration": "optional_adapter_not_auto_installed",
+      "redistribute_source": false
+    },
+    {
+      "id": "stable-fast-3d",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/Stability-AI/stable-fast-3d.git",
+      "license": "Stability AI Community License (Restricted)",
+      "role": "Optional image-to-3D (commercial threshold applies)",
+      "integration": "excluded_by_default_optional_hook",
+      "redistribute_source": false
+    },
+    {
+      "id": "Hunyuan3D-2",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.git",
+      "license": "Tencent Hunyuan Community License (Restricted)",
+      "role": "Optional high-detail AI 3D (>6GB VRAM typical)",
+      "integration": "optional_external_hook_only",
+      "redistribute_source": false
+    },
+    {
+      "id": "TRELLIS",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/microsoft/TRELLIS.git",
+      "license": "MIT",
+      "role": "Optional structured latent 3D gen (>12GB VRAM typical)",
+      "integration": "optional_external_hook_only",
+      "redistribute_source": false
+    },
+    {
+      "id": "InstantMesh",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/TencentARC/InstantMesh.git",
+      "license": "Apache-2.0",
+      "role": "Optional multi-view sparse 3D mesh reconstruction",
+      "integration": "optional_external_hook_only",
+      "redistribute_source": false
+    },
+    {
+      "id": "Open3D",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/isl-org/Open3D.git",
+      "license": "MIT",
+      "role": "Optional point-cloud & mesh processing library",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "trimesh",
+      "category": "ai_3d_generation",
+      "url": "https://github.com/mikedh/trimesh.git",
+      "license": "MIT",
+      "role": "Optional mesh I/O & validation (active local fallback included)",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "bullet3",
+      "category": "physics",
+      "url": "https://github.com/bulletphysics/bullet3.git",
+      "license": "zlib",
+      "role": "Optional rigid-body engine via PyBullet",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "rapier",
+      "category": "physics",
+      "url": "https://github.com/dimforge/rapier.git",
+      "license": "Apache-2.0",
+      "role": "Optional Rust/WASM physics for web previews",
+      "integration": "evaluated_optional_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "cannon-es",
+      "category": "physics",
+      "url": "https://github.com/pmndrs/cannon-es.git",
+      "license": "MIT",
+      "role": "Optional JS physics paired with Three.js",
+      "integration": "evaluated_optional_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "taichi",
+      "category": "physics",
+      "url": "https://github.com/taichi-dev/taichi.git",
+      "license": "Apache-2.0",
+      "role": "Optional GPU fluid/cloth simulation",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "warp",
+      "category": "physics",
+      "url": "https://github.com/NVIDIA/warp.git",
+      "license": "Apache-2.0",
+      "role": "Optional NVIDIA CUDA simulation kernels",
+      "integration": "optional_python_adapter",
+      "redistribute_source": false
+    },
+    {
+      "id": "openvdb",
+      "category": "physics",
+      "url": "https://github.com/AcademySoftwareFoundation/openvdb.git",
+      "license": "MPL-2.0",
+      "role": "Optional sparse volumetric smoke/fire/cloud grids",
+      "integration": "optional_blender_builtin",
+      "redistribute_source": false
+    }
+  ],
+  "original_local_assets": {
+    "procedural_meshes": [
+      "cube",
+      "cylinder",
+      "sphere",
+      "house_tiled_tamil",
+      "temple_gopuram",
+      "perfume_bottle",
+      "smartphone",
+      "domino",
+      "terrain"
+    ],
+    "characters": [
+      "meera",
+      "arin",
+      "detective_rajan",
+      "chibi_robo"
+    ],
+    "license": "MIT (BEGIN CUT original procedural implementations)"
+  },
+  "fonts_used_in_3d_text": [
+    "Noto Sans Tamil / Noto Serif Tamil (SIL OFL 1.1)"
+  ]
+}

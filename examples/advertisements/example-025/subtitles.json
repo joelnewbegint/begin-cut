@@ -1,0 +1,122 @@
+{
+  "lang": "en",
+  "cues": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.433,
+      "text": "Fast, responsive, and built for creators.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Fast,",
+          "start": 0.3,
+          "end": 0.822
+        },
+        {
+          "text": "responsive,",
+          "start": 0.822,
+          "end": 1.344
+        },
+        {
+          "text": "and",
+          "start": 1.344,
+          "end": 1.867
+        },
+        {
+          "text": "built",
+          "start": 1.867,
+          "end": 2.389
+        },
+        {
+          "text": "for",
+          "start": 2.389,
+          "end": 2.911
+        },
+        {
+          "text": "creators.",
+          "start": 2.911,
+          "end": 3.433
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.493,
+      "end": 6.627,
+      "text": "Drag clips, remix scenes, export MP4.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Drag",
+          "start": 3.493,
+          "end": 4.016
+        },
+        {
+          "text": "clips,",
+          "start": 4.016,
+          "end": 4.538
+        },
+        {
+          "text": "remix",
+          "start": 4.538,
+          "end": 5.06
+        },
+        {
+          "text": "scenes,",
+          "start": 5.06,
+          "end": 5.582
+        },
+        {
+          "text": "export",
+          "start": 5.582,
+          "end": 6.104
+        },
+        {
+          "text": "MP4.",
+          "start": 6.104,
+          "end": 6.627
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 6.687,
+      "end": 9.82,
+      "text": "Launch your vision in one workspace.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Launch",
+          "start": 6.687,
+          "end": 7.209
+        },
+        {
+          "text": "your",
+          "start": 7.209,
+          "end": 7.731
+        },
+        {
+          "text": "vision",
+          "start": 7.731,
+          "end": 8.253
+        },
+        {
+          "text": "in",
+          "start": 8.253,
+          "end": 8.776
+        },
+        {
+          "text": "one",
+          "start": 8.776,
+          "end": 9.298
+        },
+        {
+          "text": "workspace.",
+          "start": 9.298,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}

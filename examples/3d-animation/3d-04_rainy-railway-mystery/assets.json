@@ -1,0 +1,30 @@
+{
+  "primary_mesh": "cube",
+  "obj_path": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-04_rainy-railway-mystery/assets/cube.obj",
+  "mesh_validation": {
+    "valid": true,
+    "issues": [],
+    "vertex_count": 8,
+    "face_count": 12,
+    "duplicate_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "bbox_min": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "bbox_max": [
+      0.5,
+      1.0,
+      0.5
+    ],
+    "dimensions": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "blender_script": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-04_rainy-railway-mystery/scene_blender.py",
+  "threejs_preview": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/examples/3d-animation/3d-04_rainy-railway-mystery/preview_threejs.html"
+}

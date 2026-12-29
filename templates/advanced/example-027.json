@@ -1,0 +1,19 @@
+{
+  "id": "example-027",
+  "title": "Instagram Reel",
+  "category": "Social Media",
+  "style_id": "social-media-motion-graphics",
+  "prompt": "Punchy vertical Instagram Reel with bold kinetic headlines",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "advanced",
+  "plan": {
+    "render_profile": {
+      "width": 540,
+      "height": 960,
+      "fps": 20
+    },
+    "color_preset": "teal_and_orange",
+    "bgm_style": "playful_bounce"
+  }
+}

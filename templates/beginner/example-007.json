@@ -1,0 +1,19 @@
+{
+  "id": "example-007",
+  "title": "Stickman Comedy",
+  "category": "Animation",
+  "style_id": "stickman-animation",
+  "prompt": "Funny stickman comedy skit with expressive 2-bone IK character poses",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "natural_daylight",
+    "bgm_style": "playful_bounce"
+  }
+}

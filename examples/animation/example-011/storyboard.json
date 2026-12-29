@@ -1,0 +1,82 @@
+{
+  "title": "3D Isometric Investigation",
+  "language": "en",
+  "style": {
+    "id": "3d-isometric-animation",
+    "num": 11,
+    "name": "3D Isometric Animation",
+    "category": "3d",
+    "palette": [
+      "#0C1624",
+      "#72E6FF",
+      "#FFAA42",
+      "#EF4444"
+    ],
+    "typography": "sans_bold",
+    "color_preset": "cool_thriller",
+    "bgm_style": "tech_minimal",
+    "camera": "orbit",
+    "transition": "zoom_in",
+    "lighting": "iso_maquette",
+    "motif": "isometric_3d",
+    "engines": [
+      "threejs",
+      "python_procedural"
+    ],
+    "perf": "moderate"
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "scene_id": "scene-01",
+      "title": "Room B — 3D spatial reconstruction active.",
+      "narration": "Room B — 3D spatial reconstruction active.",
+      "duration": 4.0,
+      "motif": "isometric_3d",
+      "camera": "dolly_in",
+      "transition_in": "fade",
+      "palette": [
+        "#0C1624",
+        "#72E6FF",
+        "#FFAA42",
+        "#EF4444"
+      ],
+      "sfx": "boom"
+    },
+    {
+      "index": 2,
+      "scene_id": "scene-02",
+      "title": "Measure the corridor angle and tower heigh",
+      "narration": "Measure the corridor angle and tower height.",
+      "duration": 4.0,
+      "motif": "isometric_3d",
+      "camera": "pan",
+      "transition_in": "zoom_in",
+      "palette": [
+        "#0C1624",
+        "#72E6FF",
+        "#FFAA42",
+        "#EF4444"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "index": 3,
+      "scene_id": "scene-03",
+      "title": "Every trajectory aligns to the final clue.",
+      "narration": "Every trajectory aligns to the final clue.",
+      "duration": 4.0,
+      "motif": "isometric_3d",
+      "camera": "push_in",
+      "transition_in": "zoom_in",
+      "palette": [
+        "#0C1624",
+        "#72E6FF",
+        "#FFAA42",
+        "#EF4444"
+      ],
+      "sfx": "whoosh"
+    }
+  ],
+  "duration_seconds": 12.0
+}

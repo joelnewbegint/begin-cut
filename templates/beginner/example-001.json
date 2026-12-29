@@ -1,0 +1,19 @@
+{
+  "id": "example-001",
+  "title": "Tamil Psychological Thriller",
+  "category": "Cinematic Storytelling",
+  "style_id": "dark-psychological-thriller",
+  "prompt": "கடந்த இரவின் மர்மம்: மழையில் மறைந்திருக்கும் உண்மை — Tamil psychological thriller",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cool_thriller",
+    "bgm_style": "suspense_pulse"
+  }
+}

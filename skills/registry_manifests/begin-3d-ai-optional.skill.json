@@ -1,0 +1,29 @@
+{
+  "id": "begin-3d-ai-optional",
+  "name": "BEGIN 3D AI (Optional External Adapter)",
+  "category": "animation_3d",
+  "version": "0.1.0",
+  "capabilities": [
+    "external_3d_ai",
+    "ai_3d_generation"
+  ],
+  "inputs": [
+    "prompt",
+    "images"
+  ],
+  "outputs": [
+    "glb",
+    "mp4"
+  ],
+  "dependencies": [],
+  "supported_languages": [
+    "*"
+  ],
+  "execution_mode": "optional_external",
+  "requires_gpu": true,
+  "priority": 40,
+  "fallback": "begin-cut-3d-studio",
+  "status": "optional_not_installed",
+  "cost_inr": 0,
+  "license": "external"
+}

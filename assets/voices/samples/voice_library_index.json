@@ -1,0 +1,377 @@
+{
+  "generated_at": "2026-12-29T15:07:08Z",
+  "preset_samples": [
+    {
+      "id": "deep-cinematic-trailer",
+      "name": "Deep Cinematic Trailer",
+      "language": "en",
+      "file": "assets/voices/samples/preset_01_deep-cinematic-trailer.mp3",
+      "cached": true
+    },
+    {
+      "id": "crime-investigation-doc",
+      "name": "Crime Investigation Documentary",
+      "language": "en",
+      "file": "assets/voices/samples/preset_02_crime-investigation-doc.mp3",
+      "cached": true
+    },
+    {
+      "id": "dark-psychological-thriller",
+      "name": "Dark Psychological Thriller",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_03_dark-psychological-thriller.mp3",
+      "cached": true
+    },
+    {
+      "id": "historical-documentary",
+      "name": "Historical Documentary",
+      "language": "en",
+      "file": "assets/voices/samples/preset_04_historical-documentary.mp3",
+      "cached": true
+    },
+    {
+      "id": "horror-whisper",
+      "name": "Horror Whisper",
+      "language": "en",
+      "file": "assets/voices/samples/preset_05_horror-whisper.mp3",
+      "cached": true
+    },
+    {
+      "id": "emotional-storytelling",
+      "name": "Emotional Storytelling",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_06_emotional-storytelling.mp3",
+      "cached": true
+    },
+    {
+      "id": "romantic-narration",
+      "name": "Romantic Narration",
+      "language": "en",
+      "file": "assets/voices/samples/preset_07_romantic-narration.mp3",
+      "cached": true
+    },
+    {
+      "id": "motivational-speech",
+      "name": "Motivational Speech",
+      "language": "en",
+      "file": "assets/voices/samples/preset_08_motivational-speech.mp3",
+      "cached": true
+    },
+    {
+      "id": "professional-news-reporting",
+      "name": "Professional News Reporting",
+      "language": "en",
+      "file": "assets/voices/samples/preset_09_professional-news-reporting.mp3",
+      "cached": true
+    },
+    {
+      "id": "youtube-explainer",
+      "name": "YouTube Explainer",
+      "language": "en",
+      "file": "assets/voices/samples/preset_10_youtube-explainer.mp3",
+      "cached": true
+    },
+    {
+      "id": "documentary-collage-narration",
+      "name": "Documentary Collage Narration",
+      "language": "en",
+      "file": "assets/voices/samples/preset_11_documentary-collage-narration.mp3",
+      "cached": true
+    },
+    {
+      "id": "educational-presentation",
+      "name": "Educational Presentation",
+      "language": "en",
+      "file": "assets/voices/samples/preset_12_educational-presentation.mp3",
+      "cached": true
+    },
+    {
+      "id": "luxury-advertisement",
+      "name": "Luxury Advertisement",
+      "language": "en",
+      "file": "assets/voices/samples/preset_13_luxury-advertisement.mp3",
+      "cached": true
+    },
+    {
+      "id": "technology-advertisement",
+      "name": "Technology Advertisement",
+      "language": "hi",
+      "file": "assets/voices/samples/preset_14_technology-advertisement.mp3",
+      "cached": true
+    },
+    {
+      "id": "natural-tamil-storytelling",
+      "name": "Natural Tamil Storytelling",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_15_natural-tamil-storytelling.mp3",
+      "cached": true
+    },
+    {
+      "id": "village-storytelling",
+      "name": "Village Storytelling",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_16_village-storytelling.mp3",
+      "cached": true
+    },
+    {
+      "id": "suspense-investigation",
+      "name": "Suspense Investigation",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_17_suspense-investigation.mp3",
+      "cached": true
+    },
+    {
+      "id": "epic-historical-narration",
+      "name": "Epic Historical Narration",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_18_epic-historical-narration.mp3",
+      "cached": true
+    },
+    {
+      "id": "comedy-conversation",
+      "name": "Comedy Conversation",
+      "language": "en",
+      "file": "assets/voices/samples/preset_19_comedy-conversation.mp3",
+      "cached": true
+    },
+    {
+      "id": "podcast-discussion",
+      "name": "Podcast Discussion",
+      "language": "en",
+      "file": "assets/voices/samples/preset_20_podcast-discussion.mp3",
+      "cached": true
+    },
+    {
+      "id": "childrens-storytelling",
+      "name": "Children's Storytelling",
+      "language": "en",
+      "file": "assets/voices/samples/preset_21_childrens-storytelling.mp3",
+      "cached": true
+    },
+    {
+      "id": "spiritual-narration",
+      "name": "Spiritual Narration",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_22_spiritual-narration.mp3",
+      "cached": true
+    },
+    {
+      "id": "corporate-presentation",
+      "name": "Corporate Presentation",
+      "language": "en",
+      "file": "assets/voices/samples/preset_23_corporate-presentation.mp3",
+      "cached": true
+    },
+    {
+      "id": "mysterious-narrator",
+      "name": "Mysterious Narrator",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_24_mysterious-narrator.mp3",
+      "cached": true
+    },
+    {
+      "id": "breaking-news",
+      "name": "Breaking News",
+      "language": "en",
+      "file": "assets/voices/samples/preset_25_breaking-news.mp3",
+      "cached": true
+    },
+    {
+      "id": "science-documentary",
+      "name": "Science Documentary",
+      "language": "en",
+      "file": "assets/voices/samples/preset_26_science-documentary.mp3",
+      "cached": true
+    },
+    {
+      "id": "social-media-reel",
+      "name": "Social Media Reel Narration",
+      "language": "en",
+      "file": "assets/voices/samples/preset_27_social-media-reel.mp3",
+      "cached": true
+    },
+    {
+      "id": "slow-poetic-narration",
+      "name": "Slow Poetic Narration",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_28_slow-poetic-narration.mp3",
+      "cached": true
+    },
+    {
+      "id": "natural-conversational-dialogue",
+      "name": "Natural Conversational Dialogue",
+      "language": "en",
+      "file": "assets/voices/samples/preset_29_natural-conversational-dialogue.mp3",
+      "cached": true
+    },
+    {
+      "id": "emotional-climax-narration",
+      "name": "Emotional Climax Narration",
+      "language": "ta",
+      "file": "assets/voices/samples/preset_30_emotional-climax-narration.mp3",
+      "cached": true
+    }
+  ],
+  "multilingual_samples": [
+    {
+      "id": "tamil_male",
+      "language": "ta",
+      "gender": "male",
+      "voice_id": "ta-IN-ValluvarNeural",
+      "duration_s": 6.216,
+      "file": "assets/voices/samples/lang_tamil_male.mp3"
+    },
+    {
+      "id": "tamil_female",
+      "language": "ta",
+      "gender": "female",
+      "voice_id": "ta-IN-PallaviNeural",
+      "duration_s": 4.056,
+      "file": "assets/voices/samples/lang_tamil_female.mp3"
+    },
+    {
+      "id": "hindi",
+      "language": "hi",
+      "gender": "male",
+      "voice_id": "hi-IN-MadhurNeural",
+      "duration_s": 7.512,
+      "file": "assets/voices/samples/lang_hindi.mp3"
+    },
+    {
+      "id": "telugu",
+      "language": "te",
+      "gender": "male",
+      "voice_id": "te-IN-MohanNeural",
+      "duration_s": 5.448,
+      "file": "assets/voices/samples/lang_telugu.mp3"
+    },
+    {
+      "id": "malayalam",
+      "language": "ml",
+      "gender": "female",
+      "voice_id": "ml-IN-SobhanaNeural",
+      "duration_s": 5.712,
+      "file": "assets/voices/samples/lang_malayalam.mp3"
+    },
+    {
+      "id": "kannada",
+      "language": "kn",
+      "gender": "male",
+      "voice_id": "kn-IN-GaganNeural",
+      "duration_s": 5.904,
+      "file": "assets/voices/samples/lang_kannada.mp3"
+    },
+    {
+      "id": "bengali",
+      "language": "bn",
+      "gender": "female",
+      "voice_id": "bn-IN-TanishaaNeural",
+      "duration_s": 6.672,
+      "file": "assets/voices/samples/lang_bengali.mp3"
+    },
+    {
+      "id": "marathi",
+      "language": "mr",
+      "gender": "male",
+      "voice_id": "mr-IN-ManoharNeural",
+      "duration_s": 7.392,
+      "file": "assets/voices/samples/lang_marathi.mp3"
+    },
+    {
+      "id": "french",
+      "language": "fr",
+      "gender": "female",
+      "voice_id": "fr-BE-CharlineNeural",
+      "duration_s": 4.944,
+      "file": "assets/voices/samples/lang_french.mp3"
+    },
+    {
+      "id": "spanish",
+      "language": "es",
+      "gender": "male",
+      "voice_id": "es-ES-AlvaroNeural",
+      "duration_s": 5.232,
+      "file": "assets/voices/samples/lang_spanish.mp3"
+    },
+    {
+      "id": "japanese",
+      "language": "ja",
+      "gender": "female",
+      "voice_id": "ja-JP-NanamiNeural",
+      "duration_s": 6.552,
+      "file": "assets/voices/samples/lang_japanese.mp3"
+    }
+  ],
+  "examples": [
+    {
+      "id": "tamil-thriller-30s-voiced",
+      "video": "output/rendered/demo_30s_tamil_thriller_voiced.mp4",
+      "duration_s": 43.3,
+      "voice_id": "ta-IN-ValluvarNeural",
+      "qa_passed": true,
+      "subtitles": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/output/previews/demo_30s_tamil_thriller/subtitles.srt",
+      "authentic_timestamps": true
+    },
+    {
+      "id": "english-cinematic-trailer",
+      "video": "output/rendered/english-cinematic-trailer.mp4",
+      "duration_s": 11.998,
+      "voice_id": "en-US-ChristopherNeural",
+      "qa_passed": true,
+      "subtitles": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/output/previews/english-cinematic-trailer/subtitles.srt",
+      "authentic_timestamps": true
+    },
+    {
+      "id": "hindi-commercial-ad",
+      "video": "output/rendered/hindi-commercial-ad.mp4",
+      "duration_s": 8.132,
+      "voice_id": "hi-IN-MadhurNeural",
+      "qa_passed": true,
+      "subtitles": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/output/previews/hindi-commercial-ad/subtitles.srt",
+      "authentic_timestamps": true
+    },
+    {
+      "id": "tamil-emotional-story",
+      "video": "output/rendered/tamil-emotional-story.mp4",
+      "duration_s": 8.252,
+      "voice_id": "ta-IN-PallaviNeural",
+      "qa_passed": true,
+      "subtitles": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/output/previews/tamil-emotional-story/subtitles.srt",
+      "authentic_timestamps": true
+    },
+    {
+      "id": "collage-documentary-voiced",
+      "video": "output/rendered/collage-documentary-voiced.mp4",
+      "duration_s": 7.58,
+      "voice_id": "en-US-ChristopherNeural",
+      "qa_passed": true,
+      "subtitles": "/home/erjoel/Documents/Applications/VIDEO .AI/begin-cut/output/previews/collage-documentary-voiced/subtitles.srt",
+      "authentic_timestamps": true
+    }
+  ],
+  "audio_before_after": {
+    "raw": "assets/voices/samples/before_after_raw.wav",
+    "before": {
+      "input_lufs": -20.02,
+      "input_tp": -5.02,
+      "input_lra": 2.0
+    },
+    "mastered": "assets/voices/samples/before_after_mastered.wav",
+    "after": {
+      "input_lufs": -13.3,
+      "input_tp": -0.0,
+      "input_lra": 2.0
+    }
+  },
+  "dialogue_demo": {
+    "speakers": 2,
+    "duration_s": 15.712,
+    "wav": "output/dialogues/demo_conversation/conversation_full.wav",
+    "tracks": 3
+  },
+  "tanglish_demo": {
+    "source": "Vanakkam makkale, intha iravu oru marma kathai solla pogiren!",
+    "converted": "வணக்கம் மக்களே, இந்த இரவு ஒரு மர்ம கதை solla pogiren!",
+    "file": "assets/voices/samples/tanglish_converted_tamil.mp3"
+  }
+}

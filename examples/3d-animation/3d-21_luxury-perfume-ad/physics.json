@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "backend": {
+    "engine": "physics_local",
+    "available": true,
+    "optional_backends": {
+      "pybullet": false,
+      "taichi": false,
+      "warp": false
+    }
+  }
+}

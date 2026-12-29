@@ -1,0 +1,68 @@
+{
+  "Narrator": {
+    "voice_id": "ta-IN-ValluvarNeural",
+    "language": "ta",
+    "gender": "male",
+    "rate": "-10%",
+    "pitch": "-5Hz",
+    "volume": "+0%",
+    "description": "Deep Tamil documentary narrator",
+    "cloned": false,
+    "consent_verified": true
+  },
+  "Narrator_EN": {
+    "voice_id": "en-US-ChristopherNeural",
+    "language": "en",
+    "gender": "male",
+    "rate": "-8%",
+    "pitch": "-5Hz",
+    "volume": "+0%",
+    "description": "Deep cinematic English narrator",
+    "cloned": false,
+    "consent_verified": true
+  },
+  "Investigator": {
+    "voice_id": "en-GB-RyanNeural",
+    "language": "en",
+    "gender": "male",
+    "rate": "-6%",
+    "pitch": "-3Hz",
+    "volume": "+2%",
+    "description": "Serious adult male detective",
+    "cloned": false,
+    "consent_verified": true
+  },
+  "Meera": {
+    "voice_id": "ta-IN-PallaviNeural",
+    "language": "ta",
+    "gender": "female",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "description": "Natural adult Tamil female voice",
+    "cloned": false,
+    "consent_verified": true
+  },
+  "Arin": {
+    "voice_id": "en-IN-PrabhatNeural",
+    "language": "en",
+    "gender": "male",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "volume": "+0%",
+    "description": "Warm adult male voice",
+    "cloned": false,
+    "consent_verified": true
+  },
+  "Newsreader": {
+    "voice_id": "en-IN-NeerjaNeural",
+    "language": "en",
+    "gender": "female",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "volume": "+2%",
+    "description": "Professional news anchor",
+    "cloned": false,
+    "consent_verified": true
+  }
+}

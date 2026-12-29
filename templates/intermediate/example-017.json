@@ -1,0 +1,19 @@
+{
+  "id": "example-017",
+  "title": "Animated Geographical Map",
+  "category": "Documentary",
+  "style_id": "cinematic-map-animation",
+  "prompt": "Animated cartographic route map connecting historic ports",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "intermediate",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "muted_documentary",
+    "bgm_style": "docu_ambient"
+  }
+}

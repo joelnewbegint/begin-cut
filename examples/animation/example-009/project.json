@@ -1,0 +1,19 @@
+{
+  "id": "example-009",
+  "title": "Traditional Watercolor Animation",
+  "category": "Animation",
+  "style_id": "traditional-watercolor",
+  "prompt": "Soft traditional watercolor hills drifting under a glowing dusk moon",
+  "license": "MIT (100% original procedural asset by BEGIN CUT)",
+  "local_only": true,
+  "difficulty": "beginner",
+  "plan": {
+    "render_profile": {
+      "width": 1280,
+      "height": 720,
+      "fps": 20
+    },
+    "color_preset": "cinematic_warm",
+    "bgm_style": "warm_drone"
+  }
+}

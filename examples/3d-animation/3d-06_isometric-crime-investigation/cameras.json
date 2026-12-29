@@ -1,0 +1,8 @@
+{
+  "rig": "isometric",
+  "composition": [
+    "rule_of_thirds",
+    "eyeline_safe",
+    "180_degree_rule"
+  ]
+}

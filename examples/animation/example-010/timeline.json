@@ -1,0 +1,212 @@
+{
+  "id": "tl-example-010",
+  "title": "2.5D Parallax Storytelling",
+  "width": 1280,
+  "height": 720,
+  "fps": 20,
+  "aspect": "16:9",
+  "style_id": "2-5d-parallax",
+  "color_preset": "cinematic_warm",
+  "language": "en",
+  "duration": 10.0,
+  "clips": [
+    {
+      "id": "scene-01",
+      "label": "Foreground silhouettes glide ahead of dist",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "dolly_in"
+        }
+      ],
+      "transition_in": {
+        "type": "fade"
+      },
+      "metadata": {
+        "motif": "parallax",
+        "narration": "Foreground silhouettes glide ahead of distant peaks.",
+        "palette": [
+          "#101828",
+          "#F2E9D8",
+          "#F5C842",
+          "#3B82F6"
+        ]
+      }
+    },
+    {
+      "id": "scene-02",
+      "label": "Depth turns a flat illustration into cinem",
+      "duration": 3.333,
+      "camera": [
+        {
+          "movement": "pan"
+        }
+      ],
+      "transition_in": {
+        "type": "parallax_reveal"
+      },
+      "metadata": {
+        "motif": "parallax",
+        "narration": "Depth turns a flat illustration into cinema.",
+        "palette": [
+          "#101828",
+          "#F2E9D8",
+          "#F5C842",
+          "#3B82F6"
+        ]
+      }
+    },
+    {
+      "id": "scene-03",
+      "label": "Step gently through the story layers.",
+      "duration": 3.334,
+      "camera": [
+        {
+          "movement": "push_in"
+        }
+      ],
+      "transition_in": {
+        "type": "parallax_reveal"
+      },
+      "metadata": {
+        "motif": "parallax",
+        "narration": "Step gently through the story layers.",
+        "palette": [
+          "#101828",
+          "#F2E9D8",
+          "#F5C842",
+          "#3B82F6"
+        ]
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "index": 1,
+      "start": 0.3,
+      "end": 3.59,
+      "text": "Foreground silhouettes glide ahead of distant peaks.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Foreground",
+          "start": 0.3,
+          "end": 0.77
+        },
+        {
+          "text": "silhouettes",
+          "start": 0.77,
+          "end": 1.24
+        },
+        {
+          "text": "glide",
+          "start": 1.24,
+          "end": 1.71
+        },
+        {
+          "text": "ahead",
+          "start": 1.71,
+          "end": 2.18
+        },
+        {
+          "text": "of",
+          "start": 2.18,
+          "end": 2.65
+        },
+        {
+          "text": "distant",
+          "start": 2.65,
+          "end": 3.12
+        },
+        {
+          "text": "peaks.",
+          "start": 3.12,
+          "end": 3.59
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "start": 3.65,
+      "end": 6.94,
+      "text": "Depth turns a flat illustration into cinema.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Depth",
+          "start": 3.65,
+          "end": 4.12
+        },
+        {
+          "text": "turns",
+          "start": 4.12,
+          "end": 4.59
+        },
+        {
+          "text": "a",
+          "start": 4.59,
+          "end": 5.06
+        },
+        {
+          "text": "flat",
+          "start": 5.06,
+          "end": 5.53
+        },
+        {
+          "text": "illustration",
+          "start": 5.53,
+          "end": 6.0
+        },
+        {
+          "text": "into",
+          "start": 6.0,
+          "end": 6.47
+        },
+        {
+          "text": "cinema.",
+          "start": 6.47,
+          "end": 6.94
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "start": 7.0,
+      "end": 9.82,
+      "text": "Step gently through the story layers.",
+      "lang": "en",
+      "words": [
+        {
+          "text": "Step",
+          "start": 7.0,
+          "end": 7.47
+        },
+        {
+          "text": "gently",
+          "start": 7.47,
+          "end": 7.94
+        },
+        {
+          "text": "through",
+          "start": 7.94,
+          "end": 8.41
+        },
+        {
+          "text": "the",
+          "start": 8.41,
+          "end": 8.88
+        },
+        {
+          "text": "story",
+          "start": 8.88,
+          "end": 9.35
+        },
+        {
+          "text": "layers.",
+          "start": 9.35,
+          "end": 9.82
+        }
+      ]
+    }
+  ]
+}
