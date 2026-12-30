@@ -8,13 +8,13 @@ STRICT POLICY:
 
 from __future__ import annotations
 
+import json
 import os
 import subprocess
 import tempfile
 import time
+import urllib.request
 from typing import Any, Dict, List, Optional
-
-import requests
 
 from .base import VoiceEngine, VoiceInfo, VoiceRequest, VoiceResult
 
@@ -50,10 +50,15 @@ class ElevenLabsEngine(VoiceEngine):
         if not self.is_available():
             return []
         try:
-            r = requests.get(f"{self.API_BASE}/voices", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}, timeout=10)
-            r.raise_for_status()
+            http_req = urllib.request.Request(
+                f"{self.API_BASE}/voices",
+                headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
+                method="GET",
+            )
+            with urllib.request.urlopen(http_req, timeout=10) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
             out = []
-            for v in r.json().get("voices", []):
+            for v in data.get("voices", []):
                 out.append(VoiceInfo(v["voice_id"], v["name"], self.name, "multi", language or "multi", v.get("labels", {}).get("gender", "Unknown"), is_paid=True, is_local=False))
             return out
         except Exception:
@@ -75,12 +80,18 @@ class ElevenLabsEngine(VoiceEngine):
             "model_id": "eleven_multilingual_v2",
             "voice_settings": {"stability": 0.45, "similarity_boost": 0.78, "style": 0.35},
         }
-        r = requests.post(url, headers={"xi-api-key": api_key, "Content-Type": "application/json"}, json=payload, timeout=45)
-        r.raise_for_status()
+        http_req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"xi-api-key": api_key, "Content-Type": "application/json"},
+            method="POST",
+        )
+        with urllib.request.urlopen(http_req, timeout=45) as resp:
+            audio_bytes = resp.read()
         out_path = req.output_path or os.path.abspath(f"output/narration/eleven_{int(time.time()*1000)}.{req.output_format}")
         os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
         with tempfile.NamedTemporaryFile(suffix=".mp3", delete=False) as tf:
-            tf.write(r.content)
+            tf.write(audio_bytes)
             tmp_mp3 = tf.name
         try:
             subprocess.run(
